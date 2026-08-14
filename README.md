@@ -62,6 +62,7 @@ by the reflexive loop.
 | Where does function reside, and how does the field become a participant? | [Arc of Participation](arc-of-participation/README.md) |
 | What might agency, sentience, and existence mean from inside such a field? | [Essays](essays/README.md) |
 | How can contextual function, shared media, formation, scale, and temporal history be engineered together? | [Engineering Reflexive Coherence Ecologies](essays/2026-07-EngineeringReflexiveCoherenceEcologies.md) |
+| How can research itself become participatory without requiring one authoritative continuation? | [Research as Participation](docs/2026-08-ResearchAsParticipation.md) |
 
 ## Choose A Reading Path
 
@@ -132,6 +133,24 @@ observe -> classify -> probe -> withdraw -> naturalize -> integrate
 Begin with the [Arc of Becoming](arc-of-becoming/README.md), then continue into
 [Reflexive Coherence Development](reflexive-coherence-development/README.md).
 
+### Research Participation Path
+
+```text
+participation and read-back
+  -> formative plurality
+  -> research as participation
+  -> local research worlds
+  -> distributed research ecologies
+  -> possible multi-ecology worlds
+```
+
+Read
+[Formative Plurality](https://github.com/urosj/reflexive-coherence-agentic-ecology/blob/main/papers/2026-08-FormativePlurality.md)
+as the ecological precursor, then
+[Research as Participation](docs/2026-08-ResearchAsParticipation.md) for the
+wider participation model. See [CONTRIBUTING.md](CONTRIBUTING.md) for how this
+repository realizes that orientation locally.
+
 ## One Research Program
 
 The repository branches because each result creates another question. The
@@ -199,6 +218,11 @@ engineering work asks how those relations can be made observable and
 constructible without reducing them to isolated components or predefined
 roles.
 
+At the program level, [`docs/`](docs/README.md) asks how the research process
+itself can become participatory: how locally governed research continuations
+can remain independent, become consequential to one another, and form wider
+research ecologies without requiring one authoritative continuation.
+
 ## How To Read Claims
 
 Documents in this repository do not all make the same kind of claim.
@@ -225,6 +249,7 @@ establish the experiential or ecological interpretation proposed for it.
 | Directory | Purpose |
 | --- | --- |
 | [`orientation/`](orientation/README.md) | Program-level introductions and research entry points |
+| [`docs/`](docs/README.md) | Cross-program orientation for participation, continuation, and the research ecology |
 | [`core/`](core/README.md) | ROM, RC, identity and abundance, FRC, continuation, and read-back foundations |
 | [`investigations/`](investigations/README.md) | Distance, support-derived space, and typed experience constructions |
 | [`substrates/`](substrates/README.md) | PDE, graph, GRC, GRC9, LGRC, and LGRC9V3 papers |
@@ -262,11 +287,18 @@ The project welcomes mathematical corrections, critical investigations,
 replications, alternative substrates, implementation experiments, and careful
 reports of where a claim overreaches or a mechanism remains underspecified.
 
-Substantive work usually begins in [`basin/`](basin/README.md), where
-propositions, implementations, validations, interpretations, tensions, and
-promotions can retain their history. See [CONTRIBUTING.md](CONTRIBUTING.md) for
-the contribution path and [basin/INDEX.md](basin/INDEX.md) for the current
-artifact map.
+Participation does not require convergence into this repository. Independent
+theoretical continuations, implementations, validations, critiques, and
+derivative research worlds can remain external and still become consequential
+to this lineage. See
+[Research as Participation](docs/2026-08-ResearchAsParticipation.md) for the
+wider participation model and [CONTRIBUTING.md](CONTRIBUTING.md) for this
+repository's local participation and admission boundary.
+
+Substantive direct work in this repository usually begins in
+[`basin/`](basin/README.md), where propositions, implementations, validations,
+interpretations, tensions, and promotions can retain their history. See
+[basin/INDEX.md](basin/INDEX.md) for the current artifact map.
 
 ## Citation And License
 

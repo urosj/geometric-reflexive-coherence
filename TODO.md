@@ -3,11 +3,12 @@
 This list tracks repository-level improvements for preparing
 `geometric-reflexive-coherence` as a public open laboratory.
 
-The current collaboration direction is basin-based and human-centered. GitHub
-issues and pull requests can still be useful, but they are routing and transport
-surfaces. The conceptual collaboration history should live in `basin/` as
-propositions, implementations, validations, interpretations, refinement
-subbasins, tensions, and promoted snapshots.
+The current participation direction is locally governed and ecology-aware.
+Direct contributions can enter this repository through its admitted process,
+with `basin/` available when substantial work needs a recoverable formation
+history. Independent continuations and external returns may remain in their own
+spaces and still become consequential here. GitHub issues, pull requests, or
+other direct channels are local couplings, not the definition of participation.
 
 ## P0
 
@@ -18,9 +19,12 @@ subbasins, tensions, and promoted snapshots.
     `reflexive-coherence-agentic-protocol`.
 
 - [x] Add human-centered `CONTRIBUTING.md`.
-  - Explain that collaboration should usually start in `basin/`, not as direct
-    edits to stable papers.
-  - Define the expected movement:
+  - Distinguish direct contribution, independent continuation, external return,
+    and independent use.
+  - Define this repository's local admission and claim boundaries.
+  - Retain `basin/` for substantial direct work whose reasoning history should
+    remain recoverable.
+  - Preserve the movement:
     `proposition -> implementation -> validation -> interpretation -> promotion`.
   - Explain how to preserve tensions, resonance, alternative branches, and
     unresolved questions.
@@ -65,12 +69,13 @@ subbasins, tensions, and promoted snapshots.
   - Prefer Mermaid diagrams where possible because GitHub renders them
     directly.
 
-- [ ] Add GitHub pull request template as a routing surface.
-  - Make `basin/` the default target for collaborative work.
-  - Ask whether the PR adds a proposition, implementation, validation,
-    interpretation, promotion, or refinement subbasin.
-  - Ask which tensions remain unresolved.
-  - Ask which artifacts support any direct paper changes.
+- [ ] Decide whether to add a GitHub pull request template for direct admission.
+  - State that a pull request seeks entry into this repository rather than
+    defining participation in the wider research ecology.
+  - Distinguish small direct corrections from substantial work that uses a
+    basin.
+  - Ask which evidence, basin artifacts, or external results support the change.
+  - Ask for the claim ceiling and unresolved tensions.
 
 ## P2
 
@@ -92,15 +97,15 @@ subbasins, tensions, and promoted snapshots.
     implementation milestones, and philosophical open questions.
   - Tag items with difficulty and suggested starting papers.
 
-- [ ] Add GitHub issue templates as routing surfaces.
-  - [ ] `critique.md` should ask which basin artifact or paper claim is under
-    pressure.
-  - [ ] `proposition.md` should guide contributors toward creating a basin
-    proposition artifact.
-  - [ ] `observation.md` should guide contributors toward an observation or
-    validation artifact.
-  - [ ] `question.md` should distinguish quick clarification from basin-worthy
-    tension.
+- [ ] Decide whether to expose GitHub issues as an opt-in direct channel.
+  - Define which notifications, questions, critiques, or proposals this
+    repository is prepared to receive before enabling templates.
+  - Keep publication in the participant's own space as the default external
+    return surface.
+  - If external-return notifications are accepted, request one bounded pointer
+    with source, evidence, claim ceiling, and proposed relation.
+  - Do not treat issue creation as automatic admission, endorsement, or local
+    semantic mutation.
 
 - [ ] Add `SUPPORT.md` or discussion guidance.
   - Explain where to ask theory questions.
@@ -118,12 +123,13 @@ subbasins, tensions, and promoted snapshots.
   - Track title, date, claim level, dependencies, topics, and abstract.
   - Use metadata later for generated indexes or filtering.
 
-- [ ] Consider a `docs/` directory for supplementary material.
-  - Possible contents:
-    - `FAQ.md`
-    - `OPEN_QUESTIONS.md`
-    - `figures/`
-  - Revisit only if the repository root becomes too crowded.
+- [x] Add `docs/` as a cross-program research-orientation surface.
+  - Define its claim and authority boundary in `docs/README.md`.
+  - Add `Research as Participation` as its first document.
+  - Connect the wider participation model to the root README and this
+    repository's local `CONTRIBUTING.md`.
+  - Keep ordinary supplementary and repository-specific documentation in the
+    surfaces that own it.
 
 - [ ] Consider `.github/dependabot.yml`.
   - Only useful if `utils/` becomes maintained tooling rather than crude local
@@ -131,8 +137,8 @@ subbasins, tensions, and promoted snapshots.
 
 ## Notes
 
-The repository already has strong onboarding, provenance, claim discipline,
-governance foundations, and structured sidecar guides. The main collaboration
-improvement is to make the living artifact field explicit, so outside
-participation can preserve propositions, pressure, resonance, tension, and
-promotion history instead of appearing only as finished paper edits.
+The repository now distinguishes its local admission process from participation
+in the wider research ecology. The remaining collaboration work is to learn
+from actual use: when direct work benefits from basin history, which opt-in
+notification channels are sustainable, and how external continuations can
+remain discoverable without being required to converge here.

@@ -1,12 +1,13 @@
 # Basin
 
-This directory is the collaboration artifact space for the repository.
+This directory is the collaboration artifact space for substantial direct work
+whose formation history should remain recoverable.
 
-The stable paper directories (`core/`, `substrates/`, `arc-of-becoming/`,
-`investigations/`, and `observations/`) should usually be treated as snapshots
-of work that first becomes visible here. In other words, collaboration should
-not only submit finished edits to papers. It should preserve the path by which
-an edit, critique, implementation, validation, or refinement became coherent.
+When basin work is promoted, the stable paper directories are snapshots of the
+result while the basin preserves the path by which the edit, critique,
+implementation, validation, or refinement became coherent. Small corrections
+may go directly to their target files. Independent continuations and external
+returns do not need to enter a basin in this repository.
 
 ## Purpose
 
@@ -26,11 +27,12 @@ goal is not only to complete tasks, but to preserve why something was proposed,
 where it was pressured, what survived, what remained open, and what was finally
 integrated.
 
-## Expected Contribution Path
+## Direct Contribution Path
 
-Most pull requests should begin by adding or extending basin artifacts. Direct
-paper edits are still possible, but they should normally reference the basin
-activity that justifies them.
+Use a basin when a direct contribution changes a substantial claim,
+interpretation, evidence boundary, or repository explanation and its reasoning
+history would help later participants re-enter the work. Direct edits remain
+appropriate for small corrections and bounded maintenance.
 
 A typical path is:
 
@@ -45,7 +47,7 @@ that made the snapshot meaningful.
 
 ## Suggested Basin Shape
 
-New collaboration threads should use a dated, named basin:
+A new basin uses a dated, named directory:
 
 ```text
 basin/

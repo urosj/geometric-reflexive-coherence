@@ -178,6 +178,10 @@ If you are interested in agency, cognition, or phenomenology, follow Identity,
 Choice, and Abundance into the Arc of Becoming, Arc of Participation, and
 essays.
 
-If you want to contribute, the most useful contributions are clear critiques,
-replications, better formalizations, implementation experiments, and careful
-reports of where the theory overclaims or underspecifies a mechanism.
+If you want to participate after the first pass, see
+[Research as Participation](docs/2026-08-ResearchAsParticipation.md) for the
+wider model and [CONTRIBUTING.md](CONTRIBUTING.md) for this repository's local
+boundary. Useful direct contributions and independent continuations include
+clear critiques, replications, better formalizations, implementation
+experiments, and careful reports of where the theory overclaims or
+underspecifies a mechanism.
