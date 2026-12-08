@@ -118,6 +118,11 @@ carrier profile. Even knowing all vertex distances leaves some edge geometry
 undetermined. Adding $cc^\top$ to $H$ leaves $BHB^\top$ unchanged whenever
 $Bc=0$ and the resulting form is admitted. [Exact geometric checks](example/README.md)
 
+What *can* we recover if we measure every pair? On a connected component
+the full table gives the energy cost of every scalar field. The energy
+investigation starts with these same two bonds and derives that result.
+[Geometric energy in GRC-v4](../2026-12-GRC-V4-Geometric-Energy/2026-12-GRC-V4-Geometric-Energy.md#2-what-the-full-distance-table-determines)
+
 Changes in geometry on a fixed graph also admit an exact comparison. Write
 $L_{\pm}=BH_{\pm}B^\top$, $q_{\pm}=B^\top L_{\pm}^+ b$, and
 $R_{\pm}=b^\top L_{\pm}^+ b$ for a fixed component-balanced demand. The

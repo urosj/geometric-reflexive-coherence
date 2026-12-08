@@ -10,6 +10,7 @@ This file is a compressed concept map for the `investigations/` directory.
 | [RC Geometry (January)](2026-01-RC-Distance-v4.md) | How does coherence determine where a path can exist and how long it is? | Support, induced metric, geodesics, travel time, basin graphs | Derives distance from a coherence field and gives three ways to weight a graph of its basins. |
 | [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md) | How do distance, proper time, and growth emerge from RC? | Basin clocks, hierarchical distance, flux shortcuts, spacetime refinement, FRC extension | Provides the narrative bridge from RC distance to proper time and scale. |
 | [Distances in GRC-v4 (December)](2026-12-GRC-V4-Distances/2026-12-GRC-V4-Distances.md) | Which sites are close by geometry, by flow, or by timed response? | Structural Hodge, occupied-edge paths, accumulated current, sampled intervention response | Computes all three on one admitted graph and exhibits a reversal of the geometric and functional rankings. |
+| [Geometric energy in GRC-v4](2026-12-GRC-V4-Geometric-Energy/2026-12-GRC-V4-Geometric-Energy.md) | What does it cost to maintain a difference between two sites, and where does that cost fall? | Scalar energy, endpoint contrast, local energy budgets, nine-port row readings | Recovers scalar energy from all pairwise Hodge distances and shows how the local allocation changes the largest contrast allowed by per-site budgets. |
 
 ## Distance in the field and on the graph
 
@@ -34,6 +35,9 @@ January lets current contribute to the field's metric. December follows that fee
 | Graph distance bridge | [RC Distance v4](2026-01-RC-Distance-v4.md) |
 | Hodge distance and occupied-edge length in GRC-v4 | [Geometric distance from the structural Hodge](2026-12-GRC-V4-Distances/2026-12-GRC-V4-Distances.md#2-geometric-distance-from-the-structural-hodge) |
 | Inverse-throughput distance and threshold response on one graph | [Nine-port worked example](2026-12-GRC-V4-Distances/2026-12-GRC-V4-Distances.md#5-worked-example-on-one-nine-port-graph) |
+| Recovering scalar energy from all pairwise Hodge distances | [What the full distance table determines](2026-12-GRC-V4-Geometric-Energy/2026-12-GRC-V4-Geometric-Energy.md#2-what-the-full-distance-table-determines) |
+| Energy budgets at individual sites | [Where the energy is assigned](2026-12-GRC-V4-Geometric-Energy/2026-12-GRC-V4-Geometric-Energy.md#3-where-the-energy-is-assigned) |
+| Which nine-port row readings a scalar field can realize | [Directional probes and their costs](2026-12-GRC-V4-Geometric-Energy/2026-12-GRC-V4-Geometric-Energy.md#6-which-row-readings-a-scalar-field-can-realize) |
 | Basin-local clocks | [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md) |
 | Hierarchical distances | [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md) |
 | Flux-induced shortcuts | [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md) |
@@ -49,6 +53,7 @@ For a **geometry first pass**:
 1. [RC Distance v4](2026-01-RC-Distance-v4.md)
 2. [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md)
 3. [Distances in GRC-v4](2026-12-GRC-V4-Distances/2026-12-GRC-V4-Distances.md)
+4. [Geometric energy in GRC-v4](2026-12-GRC-V4-Geometric-Energy/2026-12-GRC-V4-Geometric-Energy.md)
 
 For a **typed-experience first pass**:
 

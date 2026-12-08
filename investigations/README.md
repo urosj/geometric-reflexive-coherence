@@ -8,7 +8,7 @@ precise.
 The current investigations focus on two themes:
 
 ```text
-support-derived space and distance
+support-derived space, distance, and geometric energy
 typed experience and operational language
 ```
 
@@ -29,6 +29,14 @@ fifteen-site GRC-v4 graph. With every bond held fixed, one target is closer
 by geometry and the other by the current carried during a beat. To measure
 response, the paper moves a little resource and observes when a change
 registers at the target. [Geometric, functional, and operational distance in GRC-v4](2026-12-GRC-V4-Distances/2026-12-GRC-V4-Distances.md)
+
+**Set a test field to zero at one end of a path and one at the other. Can
+you tell the least energy this requires from the lengths of the bonds?**
+The energy paper takes up a two-bond example from the distance paper.
+The bonds have the same lengths in two geometries, yet the minimum energy
+differs. Knowing the direct Hodge distance between *every pair*
+of sites is enough to recover the cost of any scalar test field on the
+component. [Geometric energy in GRC-v4](2026-12-GRC-V4-Geometric-Energy/2026-12-GRC-V4-Geometric-Energy.md)
 
 For basin clocks, shortcuts, and growth by refinement, see [Distance and Spacetime in Reflexive Coherence](2026-01-RC-Distance-Spacetime.md).
 For the observations that qualify a pattern as an identity, spark, or split, see [RCL: A Minimal Calculus for Typed Experience](2025-12-22-RCL-iteration3.md).
@@ -74,6 +82,14 @@ beat, bringing a pair of sites measurably closer at the next read.
 Whether these graph distances approach January's continuum geodesic distance
 under refinement remains open. [Worked example and code](2026-12-GRC-V4-Distances/example/README.md) · [Geometric feedback and limits](2026-12-GRC-V4-Distances/2026-12-GRC-V4-Distances.md#6-what-these-distances-can-tell-us)
 
+### [Geometric energy in GRC-v4](2026-12-GRC-V4-Geometric-Energy/2026-12-GRC-V4-Geometric-Energy.md)
+
+The paper asks how the cost of a scalar difference is shared among sites.
+Its worked example follows one beat on a three-site path. The current changes
+the geometry, making the same endpoint difference more costly on the next
+read. When the paper divides the energy among sites and gives each site a
+unit budget, the middle site sets the limit. [One beat on a three-site path](2026-12-GRC-V4-Geometric-Energy/2026-12-GRC-V4-Geometric-Energy.md#5-one-beat-on-a-three-site-path)
+
 ## Conceptual Progression
 
 The investigations can be read as support material for public readers who ask:
@@ -81,6 +97,7 @@ The investigations can be read as support material for public readers who ask:
 - How can RC define space without assuming a fixed container?
 - What kind of distance is being measured?
 - Why are geodesic, operational, and graph distance different?
+- When a current changes the geometry, which site sets the cost of the same contrast on the next beat?
 - How can experience labels become operationally recognizable?
 - How can GRC traces instantiate typed RC phenomena?
 
