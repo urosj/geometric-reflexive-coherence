@@ -20,6 +20,7 @@ For distance and self-defined space:
 
 1. Construct the space on which distance is measured from the region where coherence is positive. [RC Geometry: Induced Distance and Support-Derived Space](2026-01-RC-Distance-v4.md#22-emergent-spatial-support)
 2. Follow the implications for travel time, shortcuts, and refinement. [Distance and Spacetime in Reflexive Coherence](2026-01-RC-Distance-Spacetime.md)
+3. Measure three kinds of separation on one graph and see which site each ranks closer. [Geometric, functional, and operational distance in GRC-v4](2026-12-GRC-V4-Distances/README.md)
 
 For typed experience and operational language:
 
@@ -60,6 +61,14 @@ showing how scale-expanding hierarchies extend the picture.
 Its main contribution is an accessible conceptual bridge: distance, proper
 time, and growth are not independent primitives, but consequences of coherence,
 support, flux, and basin hierarchy.
+
+### [Geometric, functional, and operational distance in GRC-v4](2026-12-GRC-V4-Distances/README.md)
+
+On a fifteen-site graph, one target is closer by structural geometry and
+another is closer by the current carried during a single beat. A third
+measurement asks how soon a small transfer of resource registers at a target.
+Changing which site supplies the transfer reverses the detected direction.
+The [worked example](2026-12-GRC-V4-Distances/example/README.md) reproduces the comparison in standard-library Python.
 
 ## Conceptual Progression
 
