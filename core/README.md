@@ -15,30 +15,20 @@ geometry, experience choice locally, and remain coherent across scale?
 
 ## Suggested Reading Order
 
-For a compressed concept index before reading the papers, see
-[PAPER_CONCEPTS.md](PAPER_CONCEPTS.md).
+For the field theory, start with the question that interests you.
 
-For a section-level digest of what each paper contains, see
-[PAPER_CONTENT.md](PAPER_CONTENT.md).
+1. How does a field generate the geometry that guides its own flow? [Reflexive Coherence](2025-11-ReflexiveCoherence.md)
+2. How can that field sustain an identity or resolve a choice? [Identity, Choice, and Abundance](2025-11-RC-IdentityChoiceAbundance.md)
+3. How can an identity persist across scales? [Fractal Reflexive Coherence](2025-11-FractalReflexiveCoherence.md)
+4. Which small changes does a formed state resist, and how quickly do disturbances decay or grow? [The Continuation Spectrum](2026-08-TheContinuationSpectrum.md)
+5. How can a retained trace change present flow, and when does flow change the trace? [Read-Back](2026-08-ReadBack.md)
 
-For the shortest route into the theory:
-
-1. [2025-11-ReflexiveCoherence.md](2025-11-ReflexiveCoherence.md)
-2. [2025-11-RC-IdentityChoiceAbundance.md](2025-11-RC-IdentityChoiceAbundance.md)
-3. [2025-11-FractalReflexiveCoherence.md](2025-11-FractalReflexiveCoherence.md)
-4. [2026-08-TheContinuationSpectrum.md](2026-08-TheContinuationSpectrum.md)
-5. [2026-08-ReadBack.md](2026-08-ReadBack.md)
-
-For the developmental route:
-
-1. [2025-08-ReflexiveOrganismModel.md](2025-08-ReflexiveOrganismModel.md)
-2. [2025-11-SeedsOfLife.md](2025-11-SeedsOfLife.md)
-3. [2025-11-Coherence.md](2025-11-Coherence.md)
-4. [2025-11-ReflexiveCoherence.md](2025-11-ReflexiveCoherence.md)
-5. [2025-11-RC-IdentityChoiceAbundance.md](2025-11-RC-IdentityChoiceAbundance.md)
-6. [2025-11-FractalReflexiveCoherence.md](2025-11-FractalReflexiveCoherence.md)
-7. [2026-08-TheContinuationSpectrum.md](2026-08-TheContinuationSpectrum.md)
-8. [2026-08-ReadBack.md](2026-08-ReadBack.md)
+To follow how the theory developed, begin with nested organisms in the
+[Reflexive Organism Model](2025-08-ReflexiveOrganismModel.md), then read about
+reusable patterns in [Seeds of Life](2025-11-SeedsOfLife.md) and the move to a
+single conserved field in [Coherence in Reflexive Organism Model](2025-11-Coherence.md).
+Continue with the five papers above. To locate one term or derivation, use the
+[concept index](PAPER_CONCEPTS.md) or the [section-by-section guide](PAPER_CONTENT.md).
 
 ## Paper Summaries
 
@@ -223,12 +213,7 @@ Or as a set of questions:
 
 ## Where To Go Next
 
-After the core papers:
-
-- Read `investigations/` for support-derived space, distance, and formal
-  refinements.
-- Read `observations/` for the PDE observations and limits that motivated
-  discrete graph substrates.
-- Read `substrates/` for GRC, GRC-v3, GRC-9, LGRC, and LGRC9V3.
-- Read `arc-of-becoming/` for the phenomenological and methodological
-  interpretation of the geometry.
+- Derive the distance between two points on the support of a coherence field. [RC Geometry: Induced Distance and Support-Derived Space](../investigations/2026-01-RC-Distance-v4.md)
+- See why the early simulations led to graphs whose connections can change. [PDE observations and graph-based resolution](../observations/2025-12-Observations.md)
+- Trace the Read-Back contribution to one current on a four-node graph, then explore how other graphs implement the field theory. [Quick Start · Can a Path Remember?](../QUICK_START.md) · [Substrate reading order](../substrates/README.md#suggested-reading-order)
+- Explore how an observer inside the system can study a pattern they did not anticipate. [Classification of Becoming](../arc-of-becoming/2026-05-ClassificationOfBecoming.md)

@@ -6,8 +6,8 @@ ecosystem, flock, plant, and insect observations that motivated the move from
 local-agent explanations toward questions of coherence, thresholds, support,
 collective memory, and identity across scale.
 
-For a technical first pass, start with `QUICK_START.md` or the papers in
-`core/`.
+To see the idea in a working model, [follow one edge through two graph updates](QUICK_START.md).
+For the field equations, start with [Reflexive Coherence](core/2025-11-ReflexiveCoherence.md#reflexive-coherence-1).
 
 I've always been fascinated by ants. The way they organize to achieve some collective goal. Their voting process leading to emergence of paths or of how the nests are built, or any other kind of collective decision-making. Even though our models assumed local interactions and randomness as the principles of their organization, the effect of collective direction and the rapid adaptation to changes always excited me. How much order from so little!
 

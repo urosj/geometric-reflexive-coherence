@@ -50,7 +50,7 @@ $$
 \mathscr A_{\rho,\ast}^{1/2}.
 $$
 
-Here $\mathscr H_{\rho,\ast}$ is the continuation quadratic form represented in the conserved-density coordinate. Its relaxation eigenvalues $\gamma_n$ determine decay or growth. The map from a physical coherence perturbation $u$ to the self-adjoint representation is denoted by $w=T_{\ast}u$ and includes both the moving-volume kinematics and mobility. In the fixed-volume limit, $T_{\ast}=\mathscr A_{\ast}^{-1/2}$ and the earlier formula $\widetilde{\mathscr G}\sb{\ast}=\mathscr A\sb{\ast}\sp{1/2}\mathscr H\sb{\ast}\mathscr A\sb{\ast}\sp{1/2}$ is recovered. In the homogeneous commuting limit,
+Here $\mathscr H_{\rho,\ast}$ is the continuation quadratic form represented in the conserved-density coordinate. Its relaxation eigenvalues $\gamma_n$ determine decay or growth. The map from a physical coherence perturbation $u$ to the self-adjoint representation is denoted by $w=T_{\ast}u$ and includes both the moving-volume kinematics and mobility. In the fixed-volume limit, $T_{\ast}=\mathscr A_{\ast}^{-1/2}$ and the product $\mathscr A_{\ast}^{1/2}\mathscr H_{\ast}\mathscr A_{\ast}^{1/2}$ gives the relaxation operator $\widetilde{\mathscr G}_{\ast}$. In the homogeneous commuting limit,
 
 $$
 \gamma_k =
@@ -1061,7 +1061,7 @@ T_{\ast}=\mathscr A_{\ast}^{-1/2},
 \mathscr A_{\ast}^{1/2}\mathscr H_{\ast}\mathscr A_{\ast}^{1/2}.
 $$
 
-The formula used in the earlier draft is therefore retained as a diagnostic limit, not as the general moving-volume relaxation operator.
+Section 5.4 uses this fixed-volume specialization. When the induced volume varies, the map $r=L_{\ast}u$ accounts for that variation in the conserved-density perturbation.
 
 ## 5.4 The fixed-volume homogeneous diagnostic
 
@@ -1203,7 +1203,7 @@ T_{\ast}.
 }
 $$
 
-In the fixed-volume case, $T_{\ast}=\mathscr A_{\ast}^{-1/2}$ and this reduces to the conjugation used in the earlier draft. The projector remains distinct from the inherited field-level spatial projector
+In the fixed-volume case, $T_{\ast}=\mathscr A_{\ast}^{-1/2}$ gives $P_{M,u}=\mathscr A_{\ast}^{1/2}\widetilde P_M\mathscr A_{\ast}^{-1/2}$. The projector remains distinct from the inherited field-level spatial projector
 
 $$
 P_M^{(\Delta)} =

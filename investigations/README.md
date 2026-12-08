@@ -14,16 +14,16 @@ typed experience and operational language
 
 ## Suggested Reading Order
 
-For a compressed concept index, see [PAPER_CONCEPTS.md](PAPER_CONCEPTS.md).
+For a quick comparison of the constructions, see the [concept index](PAPER_CONCEPTS.md).
 
 For distance and self-defined space:
 
-1. [2026-01-RC-Distance-v4.md](2026-01-RC-Distance-v4.md)
-2. [2026-01-RC-Distance-Spacetime.md](2026-01-RC-Distance-Spacetime.md)
+1. Construct the space on which distance is measured from the region where coherence is positive. [RC Geometry: Induced Distance and Support-Derived Space](2026-01-RC-Distance-v4.md#22-emergent-spatial-support)
+2. Follow the implications for travel time, shortcuts, and refinement. [Distance and Spacetime in Reflexive Coherence](2026-01-RC-Distance-Spacetime.md)
 
 For typed experience and operational language:
 
-1. [2025-12-22-RCL-iteration3.md](2025-12-22-RCL-iteration3.md)
+See what graph observations would qualify as an identity, spark, or split. [RCL: A Minimal Calculus for Typed Experience](2025-12-22-RCL-iteration3.md)
 
 ## Paper Summaries
 
@@ -73,11 +73,6 @@ The investigations can be read as support material for public readers who ask:
 
 ## Where To Go Next
 
-After `investigations/`:
-
-- Read `../core/2025-11-ReflexiveCoherence.md` for the field formulation these
-  investigations refine.
-- Read `../substrates/` for graph implementations of distance, basins, sparks,
-  and typed experience witnesses.
-- Read `../arc-of-becoming/` for the phenomenological and methodological use of
-  classification, probes, and naturalization.
+- Return to the field formulation that gives rise to the induced metric. [Reflexive Coherence](../core/2025-11-ReflexiveCoherence.md)
+- See how a graph distinguishes geometric length, propagation delay, and flux coupling on the same edge. [GRC-v3’s three analytic edge labels](../substrates/2026-02-GRC-V3.md#three-analytic-edge-labels)
+- Follow an observed pattern with a controlled probe. [Interrogation of Becoming](../arc-of-becoming/2026-05-InterrogationofBecoming.md)

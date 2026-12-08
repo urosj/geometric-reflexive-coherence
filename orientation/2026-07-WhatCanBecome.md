@@ -53,7 +53,11 @@ Imagine two travelers crossing open ground.
 
 The first searches for an existing path. This is exploration: the path may be unknown to the traveler, but it is already there.
 
-The second repeatedly crosses ground where no path yet functions as a path. Passage compresses the soil, removes obstacles, and leaves a visible trace. Later travelers now move differently because of what earlier movement changed.
+The second repeatedly crosses ground where no path yet functions as a path. Passage compresses the soil, removes obstacles, and leaves a visible trace. The track guides later footsteps, and where those footsteps land shapes how the track develops.
+
+Take the travelers and the ground together and the loop closes. In the
+[field model](#4-the-reflexive-loop), coherence flows through a geometry that
+its own movement can reshape.
 
 Nothing logically unimaginable has appeared. An external mathematical description could always have included both "ground without a path" and "ground with a path." But for an embedded traveler, something important has changed:
 
@@ -408,14 +412,13 @@ Or, more simply:
 
 Choose an entry point based on the question that brought you here.
 
-- **For the relationship to neighbouring research traditions:** read
-  [*Why Reflexive Coherence? Eight Research Entry Points*](2026-07-WhyReflexiveCoherence-EightResearchEntryPoints.md).
-- **For the full conceptual argument:** read [*The Formation of Possibility: An Orientation to Reflexive Coherence*](2026-07-TheFormationOfPossibility.md).
-- **For the formal ontology:** begin with the core Reflexive Coherence papers on coherence, identity, choice, scale, and self-defined geometry.
-- **For executable evidence:** enter through Graph Reflexive Coherence and the LGRC experiment catalog.
-- **For observation and interpretation:** read the Arc of Becoming.
-- **For aims, conditions, and developmental practice:** read Reflexive Coherence Development.
-- **For shared media, agency, niche formation, and ecological composition:** enter through Reflexive Coherence Agentic Ecology.
+- Find the question closest to your own research, from ecology and control to philosophy of science. [Eight research entry points](README.md#find-your-research-field)
+- Follow the full argument from changing paths to agency and shared worlds. [The Formation of Possibility](2026-07-TheFormationOfPossibility.md)
+- See how a coherence field generates geometry, how geometry shapes flow, and how flow updates the field. [The core equations](../core/2025-11-ReflexiveCoherence.md)
+- Inspect one edge across two recorded graph updates to see how its history enters the next current. [Worked four-node example](../QUICK_START.md)
+- Follow an unexpected result from a failed prediction to a new classification. [Classification of Becoming](../arc-of-becoming/2026-05-ClassificationOfBecoming.md)
+- Choose a capacity you want to cultivate and ask what would let it persist after support is withdrawn. [Development user’s guide](../reflexive-coherence-development/2026-06-ReflexiveCoherenceDevelopment-UsersGuide.md)
+- Explore how one participant can leave a trace that changes what another can do. [The Shared Medium](https://github.com/urosj/reflexive-coherence-agentic-ecology/blob/c276309e3fb67efc0dd1af764fc42492572e7394/papers/2026-06-TheSharedMedium.md)
 
 The question to carry forward is not only:
 

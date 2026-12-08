@@ -1,160 +1,72 @@
 # Geometric Reflexive Coherence
 
-Many approaches to complex systems begin with components, interactions, and a
-space in which they evolve.
+**How can what a system does now change what it can do next?**
 
-**Geometric Reflexive Coherence** begins one step earlier:
+Reflexive Coherence (RC) starts with a field that defines its own space.
+Where coherence is present determines the extent of that space. How it is
+distributed and how it moves determine distances within it. Its evolution
+forms a **closed dynamical loop**. Flow redistributes the field, and the
+changed field shapes the routes the next flow can take. Given an initial
+state, the system can evolve on its own, without an outside signal to
+process or an output it must deliver.
 
-> **How can a system form the geometry, identities, functions, and possibilities
-> through which its own evolution occurs?**
+## First Contact
 
-The theory starts from a non-negative coherence field and its flux. The field
-induces geometry; that geometry shapes later flux; flux changes the field
-again:
+**What happens when movement helps make the paths that guide it?**
+
+In *What Can Become?*, one traveler searches for a trail that already
+exists. Another repeatedly crosses open ground until a track forms. That
+gives later travelers a route they can recognize and follow. The track
+guides their footsteps, and where those footsteps fall shapes the track in turn.
+[Finding a path and making a path](orientation/2026-07-WhatCanBecome.md#2-finding-a-path-and-making-a-path).
+
+Could one system play both parts, traveler and ground? Picture four places
+joined by paths. Each holds some *coherence*, the quantity the model tracks
+as it moves from place to place. In this example, the first crossing leaves
+one path a little harder to cross. To work out what happens next, you need
+to know where the coherence ended up and how its movement changed the path.
+[Try the four-node example](QUICK_START.md).
+
+For a guided course through the theory, follow the [First Pass Guide](FIRST_PASS_GUIDE.md).
+To explore a particular question or enter from another field, use the
+[orientation guide](orientation/README.md#explore-by-question).
+
+## The Reflexive Loop
+
+The coherence tensor `K` depends on the density `C`, its gradients, and the
+flux `J`. It determines the geometry `g` that guides the flux. The continuity
+equation closes the loop by relating the change in density to the net flow
+into or out of each region.
 
 ```text
-C -> K[C] -> g[K] -> J[C,g] -> continuity -> C
+field C  →  tensor K  →  geometry g  →  flux J
+   ↑                                       │
+   └──── redistribution by continuity ─────┘
 ```
 
-The field writes the geometry. The geometry shapes the flux. The flux updates
-the field. The loop is compact; its consequences are not.
+The qualifier **geometric** refers to that dependence of flow on the field’s
+own geometry. A route can strengthen or weaken as coherence flows. Either
+change can carry a memory if it persists and influences later flow.
+A pattern of flow can in turn sustain an identity.
 
-- Space becomes support-derived rather than a passive container.
-- Identity becomes an attractor formed by the field rather than an assigned
-  label.
-- Memory becomes retained geometry that changes later continuation.
-- Function belongs to a formation in context rather than to isolated structure.
-- Choice becomes a locally irreducible collapse, while agency can be examined
-  as the capacity of an identity to persist through perturbation and response.
-- Participation changes the conditions inherited by later participation.
-- What is identity at one scale may become context, medium, or constituent at
-  another.
-- The present may include consequences that remain causally active even when
-  they have not yet arrived locally.
+This is an open research archive. It includes definitions, experiments,
+interpretations, failed approaches, and open hypotheses. Each paper gives the
+assumptions and evidence for its claims.
 
-The qualifier **geometric** distinguishes this work from other uses of
-“reflexive coherence.” Here, reflexivity is not only self-reference in a
-description. It is a dynamical closure in which the state of the system changes
-the geometry through which its next state becomes possible.
+## Research Paths
 
-> **Status:** This is an open research archive, not a finished textbook. It
-> contains formal definitions, theoretical investigations, experimental
-> observations, interpretive propositions, engineering specifications, failed
-> paths, and open hypotheses. Each paper states its own formal status and claim
-> ceiling.
-
-## Questions The Repository Follows
-
-The repository is organized less by discipline than by the questions generated
-by the reflexive loop.
-
-| Question | Entry point |
+| Reading path | What the papers ask |
 | --- | --- |
-| What can become when the space of possibilities is itself changing? | [What Can Become?](orientation/2026-07-WhatCanBecome.md) |
-| Why might RC matter to complex systems, artificial life, cognition, control, or ecology? | [Eight Research Entry Points](orientation/2026-07-WhyReflexiveCoherence-EightResearchEntryPoints.md) |
-| What is the minimal field–geometry–flux closure? | [Reflexive Coherence](core/2025-11-ReflexiveCoherence.md) |
-| How can a system define its own space and distance? | [Investigations](investigations/README.md) |
-| How do identity, choice, sparks, and abundance arise geometrically? | [Identity, Choice, and Abundance](core/2025-11-RC-IdentityChoiceAbundance.md) |
-| What can a formed identity become next, and how can retained formation return into present flow? | [The Continuation Spectrum](core/2026-08-TheContinuationSpectrum.md), then [Read-Back](core/2026-08-ReadBack.md) |
-| How can retained structure change the next current on a graph, and when does a split leave a stable child basin? | [Graph Reflexive Coherence V4](substrates/2026-11-GRC-V4.md) · [Substrate guide](substrates/README.md) |
-| How should an embedded observer study a future class it cannot know in advance? | [Arc of Becoming](arc-of-becoming/README.md) |
-| How do desired capacities become coherent, native, measurable, and renewable? | [Reflexive Coherence Development](reflexive-coherence-development/README.md) |
-| Where does function reside, and how does the field become a participant? | [Arc of Participation](arc-of-participation/README.md) |
-| What might agency, sentience, and existence mean from inside such a field? | [Essays](essays/README.md) |
-| How can contextual function, shared media, formation, scale, and temporal history be engineered together? | [Engineering Reflexive Coherence Ecologies](essays/2026-07-EngineeringReflexiveCoherenceEcologies.md) |
-| How can research itself become participatory without requiring one authoritative continuation? | [Research as Participation](docs/2026-08-ResearchAsParticipation.md) |
-
-## Choose A Reading Path
-
-There is no single required entrance. The paths below meet later in the
-program.
-
-### First Contact
-
-1. [What Can Become?](orientation/2026-07-WhatCanBecome.md)
-2. [Why Reflexive Coherence? Eight Research Entry Points](orientation/2026-07-WhyReflexiveCoherence-EightResearchEntryPoints.md)
-3. [The Formation of Possibility](orientation/2026-07-TheFormationOfPossibility.md)
-
-For a slightly longer guided route, use [Quick Start](QUICK_START.md) or the
-[First Pass Guide](FIRST_PASS_GUIDE.md).
-
-### Formal And Mathematical Path
-
-```text
-ROM and Seeds of Life
-  -> coherence-only RC
-  -> identity, choice, sparks, and abundance
-  -> Fractal RC
-  -> continuation spectrum
-  -> read-back
-  -> distance, observations, and substrates
-```
-
-Begin with the [core guide](core/README.md) or its compressed
-[concept map](core/PAPER_CONCEPTS.md).
-
-### Embedded-Observer And Ontological Path
-
-```text
-Arc of Becoming
-  -> contextual function
-  -> ecological identity formation
-  -> participation from partial knowing
-  -> participation across scale
-  -> existence, experience, knowledge, and meaning
-```
-
-Begin with the [Arc of Becoming](arc-of-becoming/README.md), then continue into
-the [Arc of Participation](arc-of-participation/README.md) and the
-[agency and sentience essays](essays/README.md).
-
-### Engineering Path
-
-```text
-context-typed primitives
-  -> continuum and graph substrates
-  -> shared-medium participation
-  -> plural ecological formation
-  -> scale and temporal geometry
-  -> an evidence-bound Atlas
-```
-
-Begin with [The Contextual Geometry of Function](arc-of-participation/2026-07-ContextualGeometryOfFunction.md),
-the [substrate guide](substrates/README.md), or the synthesis in
-[Engineering Reflexive Coherence Ecologies](essays/2026-07-EngineeringReflexiveCoherenceEcologies.md).
-
-### Developmental-Practice Path
-
-```text
-observe -> classify -> probe -> withdraw -> naturalize -> integrate
-  -> attune -> aim -> organize -> measure -> steward -> re-attune
-```
-
-Begin with the [Arc of Becoming](arc-of-becoming/README.md), then continue into
-[Reflexive Coherence Development](reflexive-coherence-development/README.md).
-
-### Research Participation Path
-
-```text
-participation and read-back
-  -> formative plurality
-  -> research as participation
-  -> local research worlds
-  -> distributed research ecologies
-  -> possible multi-ecology worlds
-```
-
-Read
-[Formative Plurality](https://github.com/urosj/reflexive-coherence-agentic-ecology/blob/main/papers/2026-08-FormativePlurality.md)
-as the ecological precursor, then
-[Research as Participation](docs/2026-08-ResearchAsParticipation.md) for the
-wider participation model. See [CONTRIBUTING.md](CONTRIBUTING.md) for how this
-repository realizes that orientation locally.
+| [Mathematics](core/README.md#suggested-reading-order) | How can a field define its own geometry? What lets an identity persist across scales or split into two? |
+| [Embedded observation](arc-of-becoming/README.md#suggested-reading-order) and [ontology](arc-of-participation/README.md) | How can an observer inside a system recognize a pattern they did not anticipate? What gives that pattern a role in its surroundings? |
+| [Engineering](essays/2026-07-EngineeringReflexiveCoherenceEcologies.md) | How can one participant change the shared conditions another will encounter? For models of flow, delay, and changing connections, see the [graph substrates](substrates/README.md#suggested-reading-order). |
+| [Developmental practice](reflexive-coherence-development/2026-06-ReflexiveCoherenceDevelopment-UsersGuide.md) | When a new capacity appears, how can you tell whether it will persist after you withdraw support? |
+| [Research participation](docs/2026-08-ResearchAsParticipation.md) | How can independent groups build on each other’s findings while choosing their own questions and methods? |
 
 ## One Research Program
 
-The repository branches because each result creates another question. The
-branches are meant to remain connected.
+> **How can a system form the geometry, identities, functions, and possibilities
+> through which its own evolution occurs?**
 
 ```mermaid
 flowchart TD

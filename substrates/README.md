@@ -28,32 +28,24 @@ GRC-v4 + nine-port mechanics -> GRC9V4
 
 ## Suggested Reading Order
 
-For a compressed concept index before reading the papers, see
-[PAPER_CONCEPTS.md](PAPER_CONCEPTS.md).
+To follow the implementation lineage, begin with a single graph update.
 
-For a section-level digest of what each paper contains, see
-[PAPER_CONTENT.md](PAPER_CONTENT.md).
+1. Trace how coherence moves between nodes while the total stays fixed. [Graph Reflexive Coherence V2](2025-12-GRC-V2.md)
+2. See what a node must store to describe the shape of a basin. [Graph Reflexive Coherence V3](2026-02-GRC-V3.md)
+3. Follow the reconnection of neighboring edges when a node expands. [Graph Reflexive Coherence 9](2026-04-GRC-9.md)
+4. Track coherence while it is in flight between nodes with local clocks. [Lorentzian Graph Reflexive Coherence](2026-05-LGRC-9.md)
+5. Examine the controls on a packet loop that can restart itself. [Native Packet-Loop Semantics in LGRC9V3](2026-05-LGRC9V3-Native-Packet-Loops.md)
+6. Explore a proposal for recording how a pulse interacts with the substrate. [Causal Pulse-Substrate Surfaces in LGRC9V3](2026-05-LGRC9V3-Causal-Pulse-Substrate-Surfaces.md)
 
-For the implementation lineage:
-
-1. [2025-12-GRC-V2.md](2025-12-GRC-V2.md)
-2. [2026-02-GRC-V3.md](2026-02-GRC-V3.md)
-3. [2026-04-GRC-9.md](2026-04-GRC-9.md)
-4. [2026-05-LGRC-9.md](2026-05-LGRC-9.md)
-5. [2026-05-LGRC9V3-Native-Packet-Loops.md](2026-05-LGRC9V3-Native-Packet-Loops.md)
-6. [2026-05-LGRC9V3-Causal-Pulse-Substrate-Surfaces.md](2026-05-LGRC9V3-Causal-Pulse-Substrate-Surfaces.md)
-
-For the landscape/cell-composition path:
-
-1. [2026-02-ComposingCells.md](2026-02-ComposingCells.md)
-2. [2025-12-GRC-V2.md](2025-12-GRC-V2.md)
-3. [2026-02-GRC-V3.md](2026-02-GRC-V3.md)
-4. [2026-04-GRC-9.md](2026-04-GRC-9.md)
+If you're interested in cell-like structures, start with how ridges, channels,
+and basins fit together, then follow steps 1–3. [Compositional Construction of Cellular Coherence Landscapes](2026-02-ComposingCells.md)
 
 For the graph-generic successor to GRC-v3, read
 [Graph Reflexive Coherence V4 by chapter](2026-11-GRC-V4.md) or save the
 [complete Markdown paper](2026-11-GRC-V4-full.md). Its nine-port specialization
 builds on [GRC-9](2026-04-GRC-9.md).
+
+Use the [concept index](PAPER_CONCEPTS.md) to compare terms across substrates or the [section-by-section guide](PAPER_CONTENT.md) to locate a derivation.
 
 ## Paper Summaries
 
@@ -213,11 +205,6 @@ The substrate papers use different claim levels:
 
 ## Where To Go Next
 
-After the substrate papers:
-
-- Read `../observations/` for the PDE observations and failures that motivated
-  graph and causal substrates.
-- Read `../investigations/` for distance, support-derived space, and formal
-  refinements.
-- Read `../arc-of-becoming/` for the classification/probe/naturalization methods
-  used to interpret substrate experiments.
+- Read the argument about fixed local dynamics that motivated the move to graphs. [Reflexive Coherence Dynamics](../observations/2025-12-Observations.md)
+- See how a continuum field gives rise to different edge weights for length and travel time. [Induced Distance, §10.3](../investigations/2026-01-RC-Distance-v4.md#103-edge-weights-intrinsic-length-vs-operational-time)
+- Design a controlled change to test what keeps an observed pattern going. [Interrogation of Becoming](../arc-of-becoming/2026-05-InterrogationofBecoming.md)

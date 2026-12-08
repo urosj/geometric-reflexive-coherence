@@ -1,108 +1,61 @@
-# Quick Start
+# Quick Start · Can a Path Remember?
 
-This repository is a papers-first introduction to **Geometric Reflexive
-Coherence**. It is meant for readers who want to understand the theory before
-going into the implementation repositories.
+Imagine a world made of one thing that can gather in one place or spread
+out. In Reflexive Coherence, we call it *coherence*. The places where
+coherence is present make up its world. As it moves, it can change how
+easily it will pass that way again.
 
-## The Short Version
-
-Geometric Reflexive Coherence studies self-defined, self-referential, dynamic
-systems. The central object is a coherence field whose state induces geometry,
-whose geometry guides flux, and whose flux updates the field:
+Try that idea with four places joined by three paths. The paths stay
+connected as drawn. Nothing enters or leaves. Watch what happens on the
+path from the middle to the right.
 
 ```text
-C -> K[C] -> g[K] -> J[C,g] -> continuity -> C
+left ─── middle ──→ right
+           │
+         bottom
 ```
 
-This loop is the core idea. Identity is a stable basin of coherence. Memory is
-persistent geometry. Choice is the local experience of a collapse whose outcome
-cannot be predicted by any part smaller than the whole evolving system.
+**Suppose you pause this world after one step.** You write down how much
+coherence is at each place. If you rebuilt it from that note, would it
+carry on as before?
 
-## Read First
+In the first recorded step, some coherence moves from the middle to the
+right. That flow also helps change the path it took. Each path has a number
+for how easily it lets coherence through. Here it falls from 2 to about
+1.9986, so the path is a little harder to cross. On the second step, the
+model uses that new value to work out how much gets through.
 
-For a minimal first pass, read these in order:
+So you need to save how easily each path lets coherence through, as well as
+how much coherence is at each place. The changed path carries a memory of
+the crossing.
 
-1. [README.md](README.md)
-2. [core/2025-11-ReflexiveCoherence.md](core/2025-11-ReflexiveCoherence.md)
-3. [core/2025-11-RC-IdentityChoiceAbundance.md](core/2025-11-RC-IdentityChoiceAbundance.md)
-4. [core/2025-11-FractalReflexiveCoherence.md](core/2025-11-FractalReflexiveCoherence.md)
-5. [core/2026-08-TheContinuationSpectrum.md](core/2026-08-TheContinuationSpectrum.md)
-6. [core/2026-08-ReadBack.md](core/2026-08-ReadBack.md)
-7. [arc-of-becoming/2026-05-CultivationOfBecoming.md](arc-of-becoming/2026-05-CultivationOfBecoming.md)
+**Why call this *reflexive*?** The path shapes the flow, and the flow changes
+the very path that shaped it. The next time coherence passes through, it
+encounters the effect of its own earlier movement. That crossing can change
+the path again.
 
-This path gives the field formulation, the agency interpretation, the multiscale
-extension, the local geometry of continuation, the read/write return relation,
-and the practical method for studying irreducible systems.
+What happens when a path made by one traveler becomes a choice for the
+next? [Follow the path story](orientation/2026-07-WhatCanBecome.md#2-finding-a-path-and-making-a-path).
+For a guided route through the papers, see the [First Pass Guide](FIRST_PASS_GUIDE.md).
 
-## Then Choose A Path
+## Check the two steps against the recorded run
 
-For origins and motivation:
+The paper calls a path an *edge*, its ease of passage *conductance*, and
+the rate at which coherence crosses it *current*. In this run the model
+compares the stored conductance with a value it calculates for the present
+step. The extra current from that comparison is called *Read-Back*.
 
-- [core/2025-08-ReflexiveOrganismModel.md](core/2025-08-ReflexiveOrganismModel.md)
-- [core/2025-11-SeedsOfLife.md](core/2025-11-SeedsOfLife.md)
-- [core/2025-11-Coherence.md](core/2025-11-Coherence.md)
+| Step | Conductance at start | Baseline current | Read-Back contribution | Total current to the right |
+| --- | ---: | ---: | ---: | ---: |
+| 1 | 2.00000 | 13,931 | +49 | 13,980 |
+| 2 | 1.99857 | 13,915 | +49 | 13,964 |
 
-For continuation, retention, and read-back:
+Currents are shown in millionths of a model unit, rounded to the nearest
+whole number. Using the amounts and conductances saved after step 1
+reproduces the current recorded in step 2.
 
-- [core/2026-08-TheContinuationSpectrum.md](core/2026-08-TheContinuationSpectrum.md)
-- [core/2026-08-ReadBack.md](core/2026-08-ReadBack.md)
+In the GRC-v4 report, open the operator-split (OS) run for Candidate A.
+The middle-to-right path is `e001`, the second entry in each list of edge
+values. [Recorded steps](https://github.com/urosj/graph-reflexive-coherence/blob/89055aec9357b3263c60047f0bf2fa54c7255039/examples/grcv4/results/candidate_a_five.md#os) · [Full-precision data](https://github.com/urosj/graph-reflexive-coherence/blob/89055aec9357b3263c60047f0bf2fa54c7255039/examples/grcv4/results/candidate_a_five.json)
 
-For self-defined space and distance:
-
-- [investigations/2026-01-RC-Distance-v4.md](investigations/2026-01-RC-Distance-v4.md)
-- [investigations/2026-01-RC-Distance-Spacetime.md](investigations/2026-01-RC-Distance-Spacetime.md)
-
-For simulations and observed limitations:
-
-- [observations/2025-12-Observations.md](observations/2025-12-Observations.md)
-- [observations/2026-02-ConnectedSpace.md](observations/2026-02-ConnectedSpace.md)
-
-For graph substrates and implementation direction:
-
-- [substrates/2025-12-GRC-V2.md](substrates/2025-12-GRC-V2.md)
-- [substrates/2026-02-GRC-V3.md](substrates/2026-02-GRC-V3.md)
-- [GRC-v4](substrates/2026-11-GRC-V4.md) develops the V3 graph loop into
-  executable Read-Back laws. To see the effect on one step, follow the
-  baseline and Read-Back contributions to each node on a four-vertex graph.
-  [Worked examples](https://github.com/urosj/graph-reflexive-coherence/blob/89055aec9357b3263c60047f0bf2fa54c7255039/examples/grcv4/README.md#retained-reports)
-- [substrates/2026-04-GRC-9.md](substrates/2026-04-GRC-9.md)
-- [substrates/2026-05-LGRC-9.md](substrates/2026-05-LGRC-9.md)
-
-For phenomenology and method:
-
-- [arc-of-becoming/2026-01-LanguageOfBecoming.md](arc-of-becoming/2026-01-LanguageOfBecoming.md)
-- [arc-of-becoming/2026-01-LoB-Reinforcement.md](arc-of-becoming/2026-01-LoB-Reinforcement.md)
-- [arc-of-becoming/2026-05-ClassificationOfBecoming.md](arc-of-becoming/2026-05-ClassificationOfBecoming.md)
-- [arc-of-becoming/2026-05-InterrogationofBecoming.md](arc-of-becoming/2026-05-InterrogationofBecoming.md)
-- [arc-of-becoming/2026-05-NaturalizationOfBecoming.md](arc-of-becoming/2026-05-NaturalizationOfBecoming.md)
-- [arc-of-becoming/2026-05-CultivationOfBecoming.md](arc-of-becoming/2026-05-CultivationOfBecoming.md)
-
-For contextual function, identity formation, and participation:
-
-- [arc-of-participation/README.md](arc-of-participation/README.md)
-- [arc-of-participation/PAPER_CONCEPTS.md](arc-of-participation/PAPER_CONCEPTS.md)
-
-For condition-oriented development:
-
-- [reflexive-coherence-development/README.md](reflexive-coherence-development/README.md)
-
-For agency, sentience, and ecological engineering:
-
-- [essays/README.md](essays/README.md)
-- [essays/2026-07-EngineeringReflexiveCoherenceEcologies.md](essays/2026-07-EngineeringReflexiveCoherenceEcologies.md)
-
-## How To Read Claims
-
-This archive contains theory, experiments, interpretation, and implementation
-notes. Read claims at the strength stated in each paper:
-
-- **definition** means a proposed formal object or rule;
-- **observation** means an experimental or conceptual pattern recorded from a
-  run or investigation;
-- **supported** means supported under the controls described in that paper;
-- **blocked** means the paper identifies a missing condition or failed path;
-- **future work** means the construction is not yet implemented or validated.
-
-The repository is an open laboratory. It is meant to make the reasoning and
-experimental path visible enough that others can inspect, repeat, criticize, or
-extend it.
+For the equations, see [how the stored conductance affects the current](substrates/2026-11-GRC-V4/08-10-constitutive-families.md#85-directional-contrast) and [how the current changes the conductance](substrates/2026-11-GRC-V4/08-10-constitutive-families.md#810-formation-retention-and-release-in-a).

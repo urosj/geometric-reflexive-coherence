@@ -22,28 +22,19 @@ next meaningful class cannot be fully known in advance?
 
 ## Suggested Reading Order
 
-For a compressed concept index before reading the papers, see
-[PAPER_CONCEPTS.md](PAPER_CONCEPTS.md).
+The shortest route follows five questions.
 
-For a section-level digest of what each paper contains, see
-[PAPER_CONTENT.md](PAPER_CONTENT.md).
+1. How might stability or fragmentation feel from inside a system? [The Language of Becoming](2026-01-LanguageOfBecoming.md)
+2. What property did an experiment reveal when the predicted outcome failed to appear? [Classification of Becoming](2026-05-ClassificationOfBecoming.md)
+3. What controlled change could tell you which conditions that property depends on? [Interrogation of Becoming](2026-05-InterrogationofBecoming.md)
+4. Can the system sustain the property after you withdraw support? [Naturalization of Becoming](2026-05-NaturalizationOfBecoming.md)
+5. How do you use what you observed to decide what to try next? [Cultivation of Becoming](2026-05-CultivationOfBecoming.md)
 
-For the shortest route into the arc:
+For the developmental route, read the companion to *The Language of Becoming*
+before moving to classification. It asks how stable systems deepen cooperation
+and explore under conditions of abundance. [Cultivation, Reinforcement, and the Legitimacy of Experience](2026-01-LoB-Reinforcement.md)
 
-1. [2026-01-LanguageOfBecoming.md](2026-01-LanguageOfBecoming.md)
-2. [2026-05-ClassificationOfBecoming.md](2026-05-ClassificationOfBecoming.md)
-3. [2026-05-InterrogationofBecoming.md](2026-05-InterrogationofBecoming.md)
-4. [2026-05-NaturalizationOfBecoming.md](2026-05-NaturalizationOfBecoming.md)
-5. [2026-05-CultivationOfBecoming.md](2026-05-CultivationOfBecoming.md)
-
-For the developmental route:
-
-1. [2026-01-LanguageOfBecoming.md](2026-01-LanguageOfBecoming.md)
-2. [2026-01-LoB-Reinforcement.md](2026-01-LoB-Reinforcement.md)
-3. [2026-05-ClassificationOfBecoming.md](2026-05-ClassificationOfBecoming.md)
-4. [2026-05-InterrogationofBecoming.md](2026-05-InterrogationofBecoming.md)
-5. [2026-05-NaturalizationOfBecoming.md](2026-05-NaturalizationOfBecoming.md)
-6. [2026-05-CultivationOfBecoming.md](2026-05-CultivationOfBecoming.md)
+To look up a term or find a particular section, use the [concept index](PAPER_CONCEPTS.md) or the [section-by-section guide](PAPER_CONTENT.md).
 
 ## Paper Summaries
 
@@ -136,11 +127,6 @@ Cultivation:
 
 ## Where To Go Next
 
-After the Arc of Becoming papers:
-
-- Read `../core/2025-11-RC-IdentityChoiceAbundance.md` for the agency and
-  irreducibility basis.
-- Read `../observations/` for the experimental pressure that produced the
-  classification/probe/naturalization method.
-- Read `../substrates/` for GRC and LGRC systems where these methods become
-  implementation practice.
+- Follow the field-theoretic account of agency and irreducible choice. [Identity, Choice, and Abundance](../core/2025-11-RC-IdentityChoiceAbundance.md)
+- See why communication stops when the field splits into disconnected regions. [Disjoint Supports and Internal Canals](../observations/2026-02-ConnectedSpace.md)
+- See how a controlled experiment identified a packet loop that could restart itself. [Native Packet-Loop Semantics in LGRC9V3](../substrates/2026-05-LGRC9V3-Native-Packet-Loops.md)

@@ -1,8 +1,9 @@
 # First Pass Guide
 
-This guide is for a reader encountering Reflexive Coherence for the first time.
-It gives one coherent path through the repository without requiring every paper
-up front.
+This is the longer reading route through Reflexive Coherence. It starts with
+the field equations and follows them into identity, graph models, and
+participation. For a first look at what the loop does, you can follow two
+recorded steps on a graph in the [Quick Start](QUICK_START.md).
 
 ## 1. Get The Core Loop
 

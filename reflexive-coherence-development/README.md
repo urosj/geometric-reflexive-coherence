@@ -171,7 +171,7 @@ The guides are not additional theory papers. They are application artifacts.
 
 They help practitioners use the six-paper spiral without turning it into bureaucracy, generic coaching, or dashboard management.
 
-### 1. User’s Guide to Reflexive Coherence Development
+### 1. [User’s Guide to Reflexive Coherence Development](2026-06-ReflexiveCoherenceDevelopment-UsersGuide.md)
 
 **Purpose:** helps a practitioner begin.
 
@@ -196,7 +196,7 @@ Best for:
 
 ---
 
-### 2. Reference Guide to Reflexive Coherence Development
+### 2. [Reference Guide to Reflexive Coherence Development](2026-06-ReflexiveCoherenceDevelopment-ReferenceGuide.md)
 
 **Purpose:** stabilizes vocabulary.
 
@@ -229,7 +229,7 @@ It includes reference entries for concepts such as:
 
 ---
 
-### 3. Agentic Guide to Reflexive Coherence Development
+### 3. [Agentic Guide to Reflexive Coherence Development](2026-06-ReflexiveCoherenceDevelopment-AgenticGuide.md)
 
 **Purpose:** supports guided application through an LLM or conversational facilitator.
 
@@ -257,7 +257,7 @@ It includes:
 
 ---
 
-### 4. Becoming and Development: A Two-Axis Guide
+### 4. [Becoming and Development: A Two-Axis Guide](2026-06-BecomingAndDevelopment-TwoAxisGuide.md)
 
 **Purpose:** coordinates the Arc of Becoming and Reflexive Coherence Development in one field.
 
@@ -288,16 +288,11 @@ It includes:
 
 ### If you are new to the series
 
-Start here:
+1. Try the field questions on a situation you know. [User’s Guide](2026-06-ReflexiveCoherenceDevelopment-UsersGuide.md)
+2. Look at how that situation changes across repeated observations. [Attunement of Becoming](2026-06-AttunementOfBecoming.md)
+3. Identify the conditions under which the capacity you want could develop. [Aims of Reflexive Coherence Development](2026-06-AimsOfReflexiveCoherenceDevelopment.md)
 
-```text
-README
-→ User’s Guide
-→ Attunement of Becoming
-→ Aims of Reflexive Coherence Development
-```
-
-Then continue through the remaining papers.
+Then continue with the remaining papers in [the six-paper spiral](#the-six-paper-spiral).
 
 ### If you want the conceptual arc
 

@@ -16,10 +16,10 @@ PDE-only RC limitations
 
 ## Suggested Reading Order
 
-For a compressed concept index, see [PAPER_CONCEPTS.md](PAPER_CONCEPTS.md).
+1. See which assumptions about fixed local dynamics motivated the move to an evolving graph. [Reflexive Coherence Dynamics](2025-12-Observations.md)
+2. Follow what happens to communication when two regions of support become disconnected. [Disjoint Supports and Internal Canals](2026-02-ConnectedSpace.md)
 
-1. [2025-12-Observations.md](2025-12-Observations.md)
-2. [2026-02-ConnectedSpace.md](2026-02-ConnectedSpace.md)
+Use the [concept index](PAPER_CONCEPTS.md) to compare the two observations.
 
 ## Paper Summaries
 
@@ -62,11 +62,6 @@ Together they motivate:
 
 ## Where To Go Next
 
-After `observations/`:
-
-- Read `../substrates/2025-12-GRC-V2.md` for the graph response to the PDE
-  obstruction.
-- Read `../substrates/2026-04-GRC-9.md` for mechanical handling of fission and
-  internal canal formation.
-- Read `../core/2025-11-FractalReflexiveCoherence.md` for the multiscale theory
-  that resolves the single-scale support limitation.
+- Follow the graph response to the fixed-operator obstruction. [Graph Reflexive Coherence V2](../substrates/2025-12-GRC-V2.md)
+- Inspect how nine ports let a node expand and reconnect to its neighbors. [Graph Reflexive Coherence 9](../substrates/2026-04-GRC-9.md)
+- Explore how a field indexed by scale can represent nested structure. [Fractal Reflexive Coherence](../core/2025-11-FractalReflexiveCoherence.md)
