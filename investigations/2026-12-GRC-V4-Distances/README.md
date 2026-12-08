@@ -196,31 +196,104 @@ resource 21, zero resource at $o$, and zero incoming carrier. The structural
 Hodge for the first read is therefore $H=I$. Both published port assignments
 give this incidence. [Target graph and resource transfer](../../substrates/2026-11-GRC-V4/appendix-h-spark-certificates.md#h7-exact-source-expansion-and-state-transfer) · [Exact starting resources](../../substrates/2026-11-GRC-V4/appendix-h-spark-certificates.md#h131-first-eight-realizations)
 
-For this state the first read and resource update reduce to the following
-equations, with $s(c)=(c-2)^3-(c-2)$ applied at each vertex:
+### How one beat moves resource
+
+The geometry columns need the starting bonds and their structural Hodge.
+To fill in the flow and response columns we also need the current on each
+bond and the resource at each site one beat later. We can follow both
+calculations at $r$, which has
+only one bond, oriented from $p$ to $r$.
+
+**What sets the potential at a site?** Candidate C combines two pieces of
+information. One is how much resource the site has compared with its
+neighbors. The other is what the same amount of resource contributes locally.
+For the local part, the V4 example chose a potential with two minima, at
+$c=1$ and $c=3$. Its value and slope are
 
 $$
-\begin{aligned}
-\Phi &= BB^\top C/64-s(C), & j_0 &= -B^\top\Phi/1024,\\
-y &= (3I/4+B^\top B)^{-1}j_0, & J &= j_0+y/4,\\
-C^+ &= C-32BJ. &&
-\end{aligned}
+V(c)=\tfrac14\big((c-2)^2-1\big)^2,
+\qquad s(c)=V'(c)=(c-2)^3-(c-2).
 $$
 
-Thus one solve supplies $J$ for the functional measurement and $C^+$ for the
-response measurement. The geometry columns below use the incoming $H$. The
-accompanying calculation solves the read independently in vertex and edge
-coordinates, verifies charge and the one-beat resource and carrier bounds,
-and checks the reported shortest paths by enumerating simple paths from $r$.
-[Candidate C read](../../substrates/2026-11-GRC-V4/appendix-h-spark-certificates.md#h41-candidate-c-read-at-fixed-h) · [Worked example](example/README.md)
+Why two minima? In the earlier closed-tree examples studied in the V4
+appendix, using only neighbor differences forced a stationary resource
+distribution to be uniform. The two-well law allows nonuniform stationary
+patterns. Every site uses the same law, and the actual resource values
+still evolve through the bonds. [Choice of site law, §H.4](../../substrates/2026-11-GRC-V4/appendix-h-spark-certificates.md#h4-constitutive-mechanism-and-the-exact-fixed-geometry-reads)
+
+With the initial Hodge $H=I$, the neighbor term $(BB^\top C)_i$ has a
+simple meaning. For each bond at $i$, take the site's resource minus its
+neighbor's resource, then add those differences. The profile weights this
+sum by $\kappa_\Phi=1/64$ and subtracts the local slope. The resulting site
+potential is
+
+$$
+\Phi_i=\kappa_\Phi\sum_{j\sim i}(C_i-C_j)-s(C_i).
+$$
+
+At $r$, the starting resources are $C_r=1$ and $C_p=14/5$. There is just
+one difference to count. Since $s(1)=0$, the potential at $r$ is
+$\Phi_r=(1-14/5)/64=-9/320$.
+
+**How does a potential difference produce current?** The baseline current
+$j_0$ puts a signed rate on each bond. In the example's orientation,
+$(B^\top\Phi)_{p\to r}=\Phi_p-\Phi_r$. The profile multiplies this difference
+by $-\eta$, giving $j_0=-\eta B^\top\Phi$. Here $\eta=1/1024$ sets the scale
+of current per unit potential difference. Both $\eta$ and $\kappa_\Phi$ are
+parameter choices of the published V4 example. We reuse them so the distances
+are measured on that same system. [Baseline current and selected coefficients, §H.4.1](../../substrates/2026-11-GRC-V4/appendix-h-spark-certificates.md#h41-candidate-c-read-at-fixed-h)
+
+**Why solve another equation for the current?** In Candidate C the baseline
+is only the first contribution. The graph also reads back the current during
+the same beat. Call the total current $J$ and its filtered value $y$, with
+one entry per bond. The filter couples bonds that meet at a site. In the
+product $B^\top B y$, $By$ sums their signed rates at each site and $B^\top$
+takes the difference of those sums across each bond. With $H=I$ and the
+profile's filter scale $\tau_C=1$, the filter equation is $(I+B^\top B)y=J$.
+
+The profile takes half the filtered value as its read-back signal
+($\chi=1/2$) and adds half of that signal to the baseline ($\zeta=1/2$).
+This gives $J=j_0+y/4$. Substitute that expression for $J$ in the filter
+equation. Subtracting $y/4$ leaves $3y/4$ on the left. The first equation
+below now determines $y$ and the second gives the total current.
+
+$$
+(\tfrac34 I+B^\top B)y=j_0,\qquad J=j_0+\tfrac14 y.
+$$
+
+This is one linear solve for mutually consistent currents on the sixteen
+bonds. It takes place at the incoming geometry, within a single beat.
+[Candidate C filter, §9.5](../../substrates/2026-11-GRC-V4/08-10-constitutive-families.md#95-ungated-resolvent-and-once-gated-read-back) · [Total-current equation, §9.6.1](../../substrates/2026-11-GRC-V4/08-10-constitutive-families.md#961-total-current-closure-and-regularity)
+
+**How much resource moves?** The entry $(BJ)_i$ is the net rate flowing
+*out* of site $i$. To get the amount that leaves during a beat, multiply
+the rate by the beat duration $h$. This persistent-carrier example uses
+$h=32$, so the conservation rule gives
+
+$$
+C^+=C-hBJ=C-32BJ.
+$$
+
+For the bond $p\to r$, write $q=J_{p\to r}$. A positive $q$ transfers
+$32q$ from $p$ to $r$. Since this is the only bond at $r$, the reference
+run gives $C_r^+=1+32q$. Its actual $q$ is about $-0.00047335$, so
+resource flows from $r$ to $p$ and $r$ ends the beat with about $0.98485$.
+Every bond contributes equal and opposite amounts at its two ends, keeping
+total resource at 21. The worked code carries $J$ into
+the throughput measurement and $C^+$ into the response comparison.
+[Continuity, §4.2](../../substrates/2026-11-GRC-V4/04-07-resource-and-geometry.md#42-authoritative-current-and-continuity) · [Beat duration, §H.5](../../substrates/2026-11-GRC-V4/appendix-h-spark-certificates.md#h5-the-five-complete-ordinary-maps) · [Annotated calculation](example/compare_three_distances.py#L87)
+
+### Measuring the three kinds of separation
 
 For $D_F$ use one beat of duration 32, $Q_{\mathrm{ref}}=21$, and zero floor.
 For the response, transfer $\epsilon=1/1024$ from $p$ to the source site
 $i$ at time zero. Measure $O_j=C_j$ outside the two altered sites. Divide
 the absolute response by $\epsilon$ and test it against $\theta=1/64$ at the
-end of the beat. Both evolutions conserve total resource. The numbers below
-are rounded for reading. The comparisons use exact rational values and
-integer-certified square-root bounds.
+end of the beat. Here $1/1024$ and $1/64$ are the observer's choices for
+the size of the transfer and the detection threshold. The dynamics above
+use those numbers as coefficients in different equations. The comparisons
+use exact rational values and integer-certified square-root bounds. Values
+in the table are rounded for reading. [Measurement protocol](example/three-distance-protocol.json)
 
 | Target from $r$ | Hodge distance $d_H$ | Occupied path $D_G$ | Inverse throughput $D_F$ | Normalized response | Sampled result |
 | --- | ---: | ---: | ---: | ---: | --- |
@@ -260,21 +333,28 @@ distance nor the threshold-crossing relation.
 
 There is a measurable feedback from activity to geometry even on this fixed
 graph. In the nonuniform example $d_H(r,n_2)^2$ starts at $28/9$. During
-the beat the profile writes a carrier from its current flat $f=y/2$. Let
-$N$ be the entrywise absolute value of $B$ and $F=\operatorname{diag}(f)$.
-The next pre-read uses the Hodge
+the beat the profile uses the read-back signal $f=y/2$ to update its carrier.
+Let $N$ be the entrywise absolute value of $B$ and $F=\operatorname{diag}(f)$.
+The matrix $N^\top N$ counts shared endpoints between bonds. Weighting
+those counts by the two bonds' signals gives the carrier source
+$S(f)=F N^\top N F/4$ specified in the V4 example. The carrier starts at
+zero and takes up a fraction $1-e^{-h/32}=1-e^{-1}$ of that source in this
+beat. At the next read, the profile adds half the new carrier to the
+identity, giving
 
 $$
 H_{\mathrm{next}}=I+\frac{1-e^{-1}}{2}\,\frac{F N^\top N F}{4}.
 $$
 
+The first read therefore measures the original geometry. The change written
+during that beat is available at the next read. [Structural source, §H.4](../../substrates/2026-11-GRC-V4/appendix-h-spark-certificates.md#h4-constitutive-mechanism-and-the-exact-fixed-geometry-reads) · [Carrier update, §H.5](../../substrates/2026-11-GRC-V4/appendix-h-spark-certificates.md#h5-the-five-complete-ordinary-maps)
+
 The increment is positive semidefinite. For the pair $r,n_2$ it has a
 strictly positive quadratic form on the edge differences of the original
 unit-demand solution. The squared distance decreases by an amount strictly
-between $7.29\times10^{-8}$ and $7.54\times10^{-8}$. This calculation uses
-the carrier writer and bounds its exponential factor. It illustrates the
-distinction between measuring the incoming structure and measuring the
-structure left by the same beat. [Exact one-beat geometry check](example/verify_exact_examples.py)
+between $7.29\times10^{-8}$ and $7.54\times10^{-8}$. The exact check bounds
+the exponential factor by rational numbers to establish this decrease.
+[Exact one-beat geometry check](example/verify_exact_examples.py)
 
 In the nine-port chart a free slot has a vertex anchor. Pulling $d_H$ back
 to slots assigns zero distance to two slots on the same vertex. Whether two
