@@ -5,7 +5,9 @@ from pathlib import Path
 
 
 def run_check(check, description):
-    parser = argparse.ArgumentParser(description=description)
+    """Run the check with assertions enabled and optionally save its complete result."""
+    summary = description.partition("\n")[0] if description else None
+    parser = argparse.ArgumentParser(description=summary)
     parser.add_argument("--output", type=Path, help="write the complete result as JSON")
     args = parser.parse_args()
     if not __debug__:
