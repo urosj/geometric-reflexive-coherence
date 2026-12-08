@@ -61,6 +61,10 @@ For graph substrates and implementation direction:
 
 - [substrates/2025-12-GRC-V2.md](substrates/2025-12-GRC-V2.md)
 - [substrates/2026-02-GRC-V3.md](substrates/2026-02-GRC-V3.md)
+- [GRC-v4](substrates/2026-11-GRC-V4.md) develops the V3 graph loop into
+  executable Read-Back laws. To see the effect on one step, follow the
+  baseline and Read-Back contributions to each node on a four-vertex graph.
+  [Worked examples](https://github.com/urosj/graph-reflexive-coherence/blob/89055aec9357b3263c60047f0bf2fa54c7255039/examples/grcv4/README.md#retained-reports)
 - [substrates/2026-04-GRC-9.md](substrates/2026-04-GRC-9.md)
 - [substrates/2026-05-LGRC-9.md](substrates/2026-05-LGRC-9.md)
 

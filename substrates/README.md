@@ -21,6 +21,9 @@ coherence landscape primitives
   -> nine-port mechanical graph RC
   -> Lorentzian/event-driven graph RC
   -> LGRC9V3 packet-loop and pulse-surface specializations
+
+GRC-v3 + The Continuation Spectrum + Read-Back -> GRC-v4
+GRC-v4 + nine-port mechanics -> GRC9V4
 ```
 
 ## Suggested Reading Order
@@ -46,6 +49,11 @@ For the landscape/cell-composition path:
 2. [2025-12-GRC-V2.md](2025-12-GRC-V2.md)
 3. [2026-02-GRC-V3.md](2026-02-GRC-V3.md)
 4. [2026-04-GRC-9.md](2026-04-GRC-9.md)
+
+For the graph-generic successor to GRC-v3, read
+[Graph Reflexive Coherence V4 by chapter](2026-11-GRC-V4.md) or save the
+[complete Markdown paper](2026-11-GRC-V4-full.md). Its nine-port specialization
+builds on [GRC-9](2026-04-GRC-9.md).
 
 ## Paper Summaries
 
@@ -82,6 +90,43 @@ conductance from analytic edge labels for distance, delay, and coupling.
 Its main contribution is representational precision: non-uniform identity
 basins no longer have to be approximated only by many scalar nodes, and
 different notions of distance are no longer forced into one edge weight.
+
+### [Graph Reflexive Coherence V4](2026-11-GRC-V4.md)
+
+V3 describes learning as a change in basin geometry and conductance that biases
+later flow. V4 gives two ways to calculate how retained structure modifies
+present current. Candidate A compares
+retained edge mobility with its instantaneous reference. Candidate C selects a
+pattern from the vertex coherence field and uses it to modulate current. Both
+specify how the current then changes what the next step will read. On a
+four-vertex graph, ten-step runs for all ten profiles separate the baseline
+and Read-Back contributions to each node's update. The reconstructed
+Read-Back current agrees with the next recorded step in all 90 comparisons.
+[Read-Back](../core/2026-08-ReadBack.md) · [Graph runs and numerical reports](https://github.com/urosj/graph-reflexive-coherence/blob/89055aec9357b3263c60047f0bf2fa54c7255039/examples/grcv4/README.md#retained-reports)
+
+V3 uses a local Hessian to describe the shape of a basin near a node. The
+continuation question concerns the whole formation. Which redistributions
+preserve its charge, how strongly does it resist them, and do they grow or
+decay under repeated updates? V4 identifies the charge-preserving variations,
+defines their restoring stiffness through a constrained second variation, and
+uses the derivative of the complete step to study growth or decay.
+Numerical continuation spectra on a formed branch remain open.
+[The Continuation Spectrum](../core/2026-08-TheContinuationSpectrum.md) · [Graph analysis in §13](2026-11-GRC-V4/13-14-analysis-and-inheritance.md#13-continuation-and-analysis-interfaces)
+
+V4 also develops two parts of the V3 algorithm. V3 stores direction in each
+node's tensor and uses a scalar conductance on each edge. V4 gives pairs of
+incident edges a role in shaping geometry and specifies transport mobility
+separately. When a graph or profile changes, V4 specifies which history
+transfers, how to initialize the target, and when to roll back. The
+implementation tested migration from C into all five A realizations.
+[Structural geometry](2026-11-GRC-V4/04-07-resource-and-geometry.md#63-structural-crossing-and-geometry-profile) · [Migration tests](https://github.com/urosj/graph-reflexive-coherence/blob/89055aec9357b3263c60047f0bf2fa54c7255039/implementation/phase-9-grcv4/tranche-7/P9-7.2a-InitializerRuntimeReview.md)
+
+V3 requires a completed spark to produce a stable child basin. In V4's
+nine-port specialization, GRC9V4, that criterion becomes an executable test.
+It tracks the actual parent through a charge-preserving expansion and certifies
+that subsequent dynamics sustains the descendants. Across the ten specified
+native cases, the event gained one local child and the reset comparison gained zero.
+[V3 spark criterion](2026-02-GRC-V3.md#b4-discrete-attractor-count-change) · [GRC9V4 construction](2026-11-GRC-V4/15-17-spark-and-claims.md#152-spatial-children-parent-lineage-and-local-gain) · [Native implementation evidence](https://github.com/urosj/graph-reflexive-coherence/blob/89055aec9357b3263c60047f0bf2fa54c7255039/implementation/phase-9-grcv4/tranche-10/P9-10.6-ReleaseDisposition.md)
 
 ### [Graph Reflexive Coherence 9](2026-04-GRC-9.md)
 
@@ -141,6 +186,9 @@ GRC-v2:
 
 GRC-v3:
   how do nodes remember basin geometry and separate distance types?
+
+GRC-v4:
+  how does retained structure change the next current and survive a change of graph?
 
 GRC-9:
   how do we make topology refinement mechanical and port-local?

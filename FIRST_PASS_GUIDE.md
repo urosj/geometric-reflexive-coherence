@@ -102,18 +102,22 @@ Conflating these distances hides the point of the theory.
 
 ## 7. See Why Graphs Appear
 
-Read [observations/2025-12-Observations.md](observations/2025-12-Observations.md),
-then skim the GRC sequence:
+On a fixed simulation grid, coherence can flow between neighboring sites, but
+the grid determines which sites are neighbors. What if a growing or splitting
+formation changes those connections? This question motivated the move to an
+evolving graph. [Observations from the early simulations](observations/2025-12-Observations.md)
 
-1. [substrates/2025-12-GRC-V2.md](substrates/2025-12-GRC-V2.md)
-2. [substrates/2026-02-GRC-V3.md](substrates/2026-02-GRC-V3.md)
-3. [substrates/2026-04-GRC-9.md](substrates/2026-04-GRC-9.md)
-4. [substrates/2026-05-LGRC-9.md](substrates/2026-05-LGRC-9.md)
+In Graph Reflexive Coherence (GRC), nodes hold coherence and edges carry it
+between them. In V2, the distribution of coherence changes how readily each
+edge carries flow. V3 lets a node also describe the shape of the basin around
+it, including the direction and curvature of the surrounding field.
+[GRC-v2](substrates/2025-12-GRC-V2.md) · [GRC-v3](substrates/2026-02-GRC-V3.md)
 
-The PDE simulations are valuable, but they also expose limits. A fixed grid is
-awkward for a theory where the substrate should be self-defined. GRC turns RC
-into a graph substrate where topology, distance, ports, refinement, and causal
-history can become part of the evolving structure.
+Now follow one edge. Suppose earlier flow changed how readily it conducts.
+How does that history affect the current that passes through it next? One of
+V4’s models calculates that current, moves coherence between the nodes, and
+then updates the edge’s conductance for the following step. This is how the
+read-back loop from section 5 works on a graph. [GRC-v4](substrates/2026-11-GRC-V4.md)
 
 ## 8. Read The Arc Of Becoming As Method
 
@@ -171,8 +175,10 @@ If you are mathematically oriented, focus on the coherence functional,
 continuation spectrum, read-back reconstruction, induced metric, distance
 papers, and graph formalizations.
 
-If you are implementation-oriented, follow the substrate path from PDE
-observations to GRC-v2, GRC-v3, GRC-9, and LGRC9V3.
+If you want to explore how a graph grows, GRC-9 shows how a node can split
+and reconnect to its neighbors. If you want to explore when a change at one
+node reaches another, the Lorentzian graph paper introduces travel time along
+edges. [GRC-9](substrates/2026-04-GRC-9.md) · [Lorentzian graph RC](substrates/2026-05-LGRC-9.md)
 
 If you are interested in agency, cognition, or phenomenology, follow Identity,
 Choice, and Abundance into the Arc of Becoming, Arc of Participation, and

@@ -56,7 +56,7 @@ by the reflexive loop.
 | How can a system define its own space and distance? | [Investigations](investigations/README.md) |
 | How do identity, choice, sparks, and abundance arise geometrically? | [Identity, Choice, and Abundance](core/2025-11-RC-IdentityChoiceAbundance.md) |
 | What can a formed identity become next, and how can retained formation return into present flow? | [The Continuation Spectrum](core/2026-08-TheContinuationSpectrum.md), then [Read-Back](core/2026-08-ReadBack.md) |
-| How can the theory be expressed in continuum and graph substrates? | [Substrates](substrates/README.md) |
+| How can retained structure change the next current on a graph, and when does a split leave a stable child basin? | [Graph Reflexive Coherence V4](substrates/2026-11-GRC-V4.md) · [Substrate guide](substrates/README.md) |
 | How should an embedded observer study a future class it cannot know in advance? | [Arc of Becoming](arc-of-becoming/README.md) |
 | How do desired capacities become coherent, native, measurable, and renewable? | [Reflexive Coherence Development](reflexive-coherence-development/README.md) |
 | Where does function reside, and how does the field become a participant? | [Arc of Participation](arc-of-participation/README.md) |
@@ -209,6 +209,16 @@ relaxation rates of possible next continuation. [Read-Back](core/2026-08-ReadBac
 reconstructs how retained formation can become active in present current and
 how present flow writes what can later return.
 
+On a finite graph, GRC-v3 describes how an event changes local geometry and
+conductance. GRC-v4 gives two executable laws for how retained structure
+changes the next current. It also specifies the operators for studying which
+redistributions of coherence a whole graph resists and how those disturbances
+evolve. Numerical continuation spectra on a formed branch remain open.
+The nine-port specialization makes V3’s stable-child criterion testable.
+Across ten specified examples, ordinary dynamics after expansion sustained
+one additional local child. The reset comparison gained zero.
+[GRC-v3](substrates/2026-02-GRC-V3.md) · [GRC-v4 paper](substrates/2026-11-GRC-V4.md) · [Nine-port completion evidence](substrates/2026-11-GRC-V4/15-17-spark-and-claims.md#156-accepted-witnesses)
+
 The later tracks follow consequences that the core leaves open. The Arc of
 Becoming asks how an embedded observer can inquire without knowing the next
 important class. Reflexive Coherence Development asks how conditions for native
@@ -252,7 +262,7 @@ establish the experiential or ecological interpretation proposed for it.
 | [`docs/`](docs/README.md) | Cross-program orientation for participation, continuation, and the research ecology |
 | [`core/`](core/README.md) | ROM, RC, identity and abundance, FRC, continuation, and read-back foundations |
 | [`investigations/`](investigations/README.md) | Distance, support-derived space, and typed experience constructions |
-| [`substrates/`](substrates/README.md) | PDE, graph, GRC, GRC9, LGRC, and LGRC9V3 papers |
+| [`substrates/`](substrates/README.md) | Continuum and graph constructions, including GRC-v4 retention and Read-Back, nine-port spark completion, and Lorentzian graph dynamics |
 | [`observations/`](observations/README.md) | Experimental and conceptual corrections from the research path |
 | [`arc-of-becoming/`](arc-of-becoming/README.md) | Phenomenology and methodology for irreducible becoming |
 | [`reflexive-coherence-development/`](reflexive-coherence-development/README.md) | Condition-oriented development and practical guides |
@@ -267,16 +277,22 @@ motivated the earliest organismal questions.
 
 ## Companion Projects
 
+- [graph-reflexive-coherence](https://github.com/urosj/graph-reflexive-coherence)
+  implements GRC-v2, GRC-v3, and GRC-v4, the nine-port models GRC9, GRC9V3,
+  and GRC9V4, and the event-driven LGRC9V3 branch.
 - [reflexive-coherence-sim](https://github.com/urosj/reflexive-coherence-sim)
   is the PDE and adaptive-voxel simulation laboratory.
-- [graph-reflexive-coherence](https://github.com/urosj/graph-reflexive-coherence)
-  is the implementation workspace for GRC, GRC9, and LGRC9V3.
 - [reflexive-coherence-agentic-ecology](https://github.com/urosj/reflexive-coherence-agentic-ecology)
   develops agents, shared media, primitives, and experimental ecologies.
 - [reflexive-coherence-agentic-protocol](https://github.com/urosj/reflexive-coherence-agentic-protocol)
   develops basin-based multi-agent collaboration protocols.
 - [reflexive-organism-model](https://github.com/urosj/reflexive-organism-model)
   preserves the originating ROM theory and implementation path.
+
+For a worked GRC-v4 example, the four-vertex runs show how much of each node’s
+update comes from baseline flow and how much comes from Read-Back. They also
+compare the predicted current with the current recorded on the next step.
+[Four-vertex runs](https://github.com/urosj/graph-reflexive-coherence/blob/89055aec9357b3263c60047f0bf2fa54c7255039/examples/grcv4/README.md#retained-reports)
 
 Large simulations and maintained implementations remain in their companion
 repositories so this repository can remain a papers-first research archive.

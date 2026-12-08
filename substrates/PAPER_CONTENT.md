@@ -401,16 +401,69 @@ future work.
 It proposes the next native LGRC9V3 surface for packet-contact history and
 pulse/substrate response, without overclaiming native movement or agency.
 
+## 8. Graph Reflexive Coherence V4
+
+[Read by chapter](2026-11-GRC-V4.md) · [Complete Markdown paper](2026-11-GRC-V4-full.md)
+
+### Directional geometry and Read-Back
+
+GRC-v3 stores directional information in each node’s tensor and uses one
+scalar conductance per edge for transport. GRC-v4 constructs a structural
+form that couples pairs of oriented edges at a shared vertex. Its Hodge
+geometry preserves those directional couplings. Each profile separately
+specifies the mobility that carries resource along edges.
+[GRC-v3, Appendix D.6](2026-02-GRC-V3.md#d6-node-level-anisotropy-versus-edge-level-isotropy) · [GRC-v4, §§4–7](2026-11-GRC-V4/04-07-resource-and-geometry.md)
+
+GRC-v3 describes learning through the effect of a collapse on subsequent
+conductances and basin assignments. GRC-v4 makes the return path explicit.
+Candidate A reads retained edge mobility against an instantaneous reference,
+then writes the mobility after current redistributes coherence. Candidate C
+selects a component of vertex coherence to condition the current and derives
+that component again from the updated field. Each family has five realizations
+that specify when geometry enters the current calculation and which history
+persists to the next step.
+[Learning in GRC-v3](2026-02-GRC-V3.md#a4-learning-as-persistent-post-collapse-deformation) · [Read-Back](../core/2026-08-ReadBack.md) · [GRC-v4, §§8–10](2026-11-GRC-V4/08-10-constitutive-families.md)
+
+### Conservation, topology changes, and continuation
+
+GRC-v3 closes its update with budget redistribution or remainder bookkeeping.
+In V4’s ordinary unit-measure profiles, one solved current writes the resource
+once. Charge and nonnegativity must pass before any history writer runs. A
+failed step rolls back. A topology change maps both the current and reset
+states, accounts for retained history and charge, and checks that the target
+profile admits the result. [GRC-v4, §§11–12](2026-11-GRC-V4/11-12-step-and-lifecycle.md)
+
+Section 13 gives four distinct graph operators for structural stiffness,
+complete-step multipliers, direct Read-Back gain, and spatial scale. For the
+coupled implicit A and C profiles it derives the current and geometry response
+on regular branches, which enters the derivative of the complete step.
+Numerical continuation spectra on a formed branch remain open.
+[The Continuation Spectrum](../core/2026-08-TheContinuationSpectrum.md) · [GRC-v4, §13.2](2026-11-GRC-V4/13-14-analysis-and-inheritance.md#132-the-four-operator-families)
+
+### When a nine-port expansion earns a child basin
+
+GRC-v3 already requires a stable additional child after a soft split. GRC9V4
+specifies how a saturated site expands while preserving its boundary ports,
+then follows the actual parent’s descendants. For ten specified profiles,
+post-expansion dynamics enters a certified contracting domain with one
+additional local child. Native runs on the corresponding declared inputs
+record one gain for the current event and zero for the reset comparison.
+[GRC-v3, Appendix B.4](2026-02-GRC-V3.md#b4-discrete-attractor-count-change) · [GRC9V4 expansion](2026-11-GRC-V4/appendix-a-nine-port-specialization.md#a6-mechanical-expansion-as-a-typed-v4-topology-event) · [Completion witnesses](2026-11-GRC-V4/15-17-spark-and-claims.md#156-accepted-witnesses) · [Native implementation record](https://github.com/urosj/graph-reflexive-coherence/blob/89055aec9357b3263c60047f0bf2fa54c7255039/implementation/phase-9-grcv4/tranche-10/P9-10.6-ReleaseDisposition.md)
+
 ## Cross-Paper Contribution Map
 
 | Contribution | Developed in |
 | --- | --- |
 | Base graph RC loop | GRC-v2 |
-| Discrete budget preservation | GRC-v2, GRC-v3, GRC-9, LGRC |
+| Discrete budget preservation | GRC-v2, GRC-v3, GRC-9, LGRC, GRC-v4 |
 | Cell-like landscape primitives | Composing Cells |
 | Basin-attribute nodes | GRC-v3 |
 | Multi-metric edge labels | GRC-v3 |
+| Constitutive profiles for graph retention and Read-Back | GRC-v4 |
+| Directional edge geometry, structural stiffness and temporal response | GRC-v4 |
+| Atomic resource updates and transfer of retained history across graph changes | GRC-v4 |
 | Mechanical nine-port refinement | GRC-9 |
+| Parent-lineage and stability certificates for completed local sparks | GRC9V4 specialization |
 | Invertible local coarse-graining | GRC-9 |
 | Proper time and causal delay | LGRC |
 | Event queues and in-flight coherence | LGRC |
