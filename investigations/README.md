@@ -8,7 +8,7 @@ precise.
 The current investigations focus on two themes:
 
 ```text
-support-derived space, distance, geometric energy, contact, bond formation and removal
+support-derived space, distance, geometric energy, contact, bond formation and removal, split handedness
 typed experience and operational language
 ```
 
@@ -58,6 +58,13 @@ touch?** Both ports are free again. If we leave the old arms with the
 history they still hold, a gap opens between the interfaces. On a
 four-site path we can ask a second question. If the current turns back,
 should the bond let go or carry resource the other way? [When does a bond let go? Edge removal in GRC9v4](2026-12-GRC-V4-Edge-Removal/2026-12-GRC-V4-Edge-Removal.md)
+
+**A site is ready to split. Its nine old bonds will go to the same three
+daughters whichever way it splits. What could still change?** Each
+daughter needs a bond to the new core, and there are two mirror arrangements
+for those three bonds. Follow the current entering just one old port and
+ask which socket it could favor on the daughter that inherits it.
+[Which way does a site split? Split handedness in GRC9v4](2026-12-GRC-V4-Split-Handedness/2026-12-GRC-V4-Split-Handedness.md)
 
 For basin clocks, shortcuts, and growth by refinement, see [Distance and Spacetime in Reflexive Coherence](2026-01-RC-Distance-Spacetime.md).
 For the observations that qualify a pattern as an identity, spark, or split, see [RCL: A Minimal Calculus for Typed Experience](2025-12-22-RCL-iteration3.md).
@@ -136,6 +143,16 @@ four-site path, redistributing the same initial resource delays the cut
 by one beat. Keeping the reversing bond lets us measure how much resource
 it still carries back. [Worked examples and code](2026-12-GRC-V4-Edge-Removal/example/README.md)
 
+### [Which way does a site split? Split handedness in GRC9v4](2026-12-GRC-V4-Split-Handedness/2026-12-GRC-V4-Split-Handedness.md)
+
+The paper derives a choice of wiring from the currents at an eligible
+parent under a proposed rule for how each old port acts on the new
+sockets. In two runs from the same seed, that choice left different
+sockets free for a later bond. At the next split its socket determined
+which daughter inherited it. Both graphs then had 55 sites and 114 bonds.
+One connected 112 distinct pairs of sites, the other 111.
+[Worked example and code](2026-12-GRC-V4-Split-Handedness/example/README.md)
+
 ## Conceptual Progression
 
 The investigations can be read as support material for public readers who ask:
@@ -147,6 +164,7 @@ The investigations can be read as support material for public readers who ask:
 - What can bring two free ports into contact?
 - What can pay for a bond between them, and how does the new route change the next beat?
 - When a current reverses, what would make its bond let go, and what can that bond still carry?
+- How can flow before a split change which daughters become neighbors two decisions later?
 - How can experience labels become operationally recognizable?
 - How can GRC traces instantiate typed RC phenomena?
 

@@ -225,6 +225,12 @@ to a funded challenger. That question needs a state with an actual
 challenger at the occupied row. On this path the rows have vacancies
 and the cut has no such explanation. [Reproduce the return transfer](example/README.md#keep-the-reversing-bond-for-one-more-beat)
 
+An occupied bond can also survive a change of wiring at one end. Suppose
+the site at that end is ready to split. One of its daughters inherits the
+old bond and gains a bond to the new core. Could the current on the old
+bond help decide which socket the new one occupies?
+[Which way does a site split?](../2026-12-GRC-V4-Split-Handedness/2026-12-GRC-V4-Split-Handedness.md)
+
 ## Appendix A. Geometry on the released path
 
 For the path in §1, send a unit from each outer site toward $w$. The

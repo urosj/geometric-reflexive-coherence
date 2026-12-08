@@ -14,6 +14,7 @@ This file is a compressed concept map for the `investigations/` directory.
 | [Interfaces and contact in GRC9v4](2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md) | When can compatible free ports touch? | Three-site triangle, nearest-site regions, port compatibility, interface gap | For the chosen supports, derives an exact contact test from three Hodge distances and shows contact after one beat with the same two bonds. |
 | [From contact to bond formation in GRC9v4](2026-12-GRC-V4-Bond-Formation/2026-12-GRC-V4-Bond-Formation.md) | When can stored history fund a bond between two touching ports? | Directional carrier debit, port occupancy, first current on the new bond | Follows one funded formation and compares the next ordinary beat with the beat on the original wiring. |
 | [When does a bond let go? Edge removal in GRC9v4](2026-12-GRC-V4-Edge-Removal/2026-12-GRC-V4-Edge-Removal.md) | What does cutting a bond undo, and what could make a bond detach? | History retained after a cut, current reversal, resource transfer across a bridge | Gives a first test of a reversal rule on a four-site path where the time of release depends on the initial resource distribution. |
+| [Which way does a site split? Split handedness in GRC9v4](2026-12-GRC-V4-Split-Handedness/2026-12-GRC-V4-Split-Handedness.md) | How can current at a parent select one of two mirror wirings? | Split symmetry, signed port currents, socket inheritance | Derives a hand under an explicit coupling and traces its effect on which daughters a later bond connects. |
 
 ## Distance in the field and on the graph
 
@@ -47,6 +48,7 @@ January lets current contribute to the field's metric. December follows that fee
 | Contact and the material available for a new bond | [What a new bond would require](2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md#6-what-a-new-bond-would-require) |
 | Withdrawing stored history and following current after a bond forms | [From contact to bond formation](2026-12-GRC-V4-Bond-Formation/2026-12-GRC-V4-Bond-Formation.md) · [Worked example](2026-12-GRC-V4-Bond-Formation/example/README.md) |
 | Contact after removing a new bond and transport after a current reversal | [Edge removal](2026-12-GRC-V4-Edge-Removal/2026-12-GRC-V4-Edge-Removal.md) · [Worked examples](2026-12-GRC-V4-Edge-Removal/example/README.md) |
+| Mirror symmetry at a splitting site and the ports its daughters inherit | [Split handedness](2026-12-GRC-V4-Split-Handedness/2026-12-GRC-V4-Split-Handedness.md) · [Worked example](2026-12-GRC-V4-Split-Handedness/example/README.md) |
 | Basin-local clocks | [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md) |
 | Hierarchical distances | [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md) |
 | Flux-induced shortcuts | [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md) |
@@ -66,6 +68,7 @@ For a **geometry first pass**:
 5. [Interfaces and contact in GRC9v4](2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md)
 6. [From contact to bond formation in GRC9v4](2026-12-GRC-V4-Bond-Formation/2026-12-GRC-V4-Bond-Formation.md)
 7. [When does a bond let go? Edge removal in GRC9v4](2026-12-GRC-V4-Edge-Removal/2026-12-GRC-V4-Edge-Removal.md)
+8. [Which way does a site split? Split handedness in GRC9v4](2026-12-GRC-V4-Split-Handedness/2026-12-GRC-V4-Split-Handedness.md)
 
 For a **typed-experience first pass**:
 
