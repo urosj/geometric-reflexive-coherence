@@ -175,8 +175,8 @@ marginal, and unstable directions of possible next continuation.
 
 The paper also separates structural stiffness from temporal relaxation. On an
 explicitly declared conserved-density gradient-flow branch, moving-volume
-kinematics and mobility produce a distinct relaxation spectrum and a
-dynamically slow sector. Its main contribution is a local geometry of capacity:
+kinematics and mobility give rates that determine which perturbations, if any,
+persist over a chosen observation time. Its main contribution is a local geometry of capacity:
 what the present formation can resist, accommodate, or approach as a loss of
 restoring adequacy.
 
@@ -188,10 +188,10 @@ keeps state-level spatial retention distinct from branch-relative dynamical
 retention, and develops a mode-selective one-form response as a candidate
 realization.
 
-Its main contribution is the closed read/write relation between retained
-formation and present activity. Read-back gain describes immediate kinetic
-accessibility, while repeated current can alter retained amplitudes, geometry,
-and later continuation. The paper keeps this explicit-current branch distinct
+Its main contribution is a candidate current response and an exact test for
+writing into retained coherence. Read-back gain describes immediate kinetic
+accessibility. The loop closes when modulated current changes a retained trace
+and that change affects a later response. The paper keeps this explicit-current branch distinct
 from the companion paper's gradient-flow relaxation branch until a unified
 constitutive generator is derived.
 

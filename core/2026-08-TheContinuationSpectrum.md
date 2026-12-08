@@ -3,7 +3,7 @@
 ## The Local Geometry of What Can Become Next in Reflexive Coherence
 
 **Date:** 2026-08-07  
-**Status:** Draft 2 — core mathematical investigation  
+**Status:** Draft 3 — core mathematical investigation (revised 2026-12-08)
 
 Copyright © 2026 Uroš Jovanovič, CC BY-SA 4.0.
 
@@ -11,7 +11,7 @@ Copyright © 2026 Uroš Jovanovič, CC BY-SA 4.0.
 
 Reflexive Coherence describes identity as a stable, self-maintaining attractor basin of a coherence field whose present distribution writes the geometry governing its subsequent flow. The existing core therefore gives a strong account of persistence, collapse among several compatible attractors, and spark-mediated changes of attractor topology. Yet one relation remains mathematically compressed. A formed identity is not exhausted by its current configuration, and the set of its possible next continuations is not exhausted by the finite attractors already visible in the field. Between the present state and a completed future basin lies a local geometry of deformation: directions the identity strongly resists, directions through which it can change while remaining coherent, and directions along which its present organization is approaching loss of adequacy.
 
-This paper derives that missing local object from the existing RC functional. On a spatial slice with induced Riemannian metric, a formed state $C_{\ast}$ is treated as a constrained critical point of the reduced coherence functional at fixed total coherence. The constrained second variation defines an operator
+This paper derives that local object from the existing RC functional. On a fixed spatial support with induced Riemannian metric, a uniformly positive formed field $C_{\ast}$ is assumed to be a constrained critical point of the reduced coherence functional at fixed total coherence. The constrained second variation defines an operator
 
 $$
 \mathscr H_{\ast} u_n=\alpha_n u_n,
@@ -26,7 +26,7 @@ $$
 -\kappa_C\Delta_h+W''(C_{\ast}),
 $$
 
-where $W$ denotes the local density after the sign convention of the inherited potential is fixed. Under a regular induced-geometry branch whose back-reaction does not overturn the positive principal symbol, the gradient term makes sufficiently fine continuations increasingly costly. Conservation removes the uniform total-coherence direction but does not by itself make a uniform configuration unstable. The low continuation sector remains state-dependent: local potential curvature, support geometry, boundary conditions, and metric back-reaction can harden or soften its modes. A diagnostic homogeneous calculation shows how the same functional can support stable integration, finite-band instability, and resistance to arbitrarily fine fragmentation without maximizing either stability or differentiation.
+where $W$ denotes the local density after the sign convention of the inherited potential is fixed. Under a regular induced-geometry branch whose back-reaction does not overturn the positive principal symbol, the gradient term makes sufficiently fine continuations increasingly costly. Conservation restricts variations to those preserving total coherence and permits a uniform stationary field. The low continuation sector depends on local potential curvature, support geometry, boundary conditions, and metric back-reaction. A diagnostic homogeneous calculation shows how the same functional can support stable integration, finite-band instability, and resistance to arbitrarily fine fragmentation without maximizing either stability or differentiation.
 
 The paper then derives the temporal spectrum on an assumed measure-consistent conserved-density branch of the alternative gradient-flow closure already present in RC. The conserved object is the coherence measure
 
@@ -58,7 +58,7 @@ M_0\lambda_k
 \bigl(\kappa_C\lambda_k+a_0\bigr),
 $$
 
-where $\lambda_k$ is a Laplace eigenvalue and $a_0=W''(C_{\ast})$. Fine spatial perturbations are rapidly regularized; broad redistribution modes are naturally slower; and a continuation becomes critically slow as its structural stiffness approaches zero. Fast and slow sectors therefore emerge from the relation between mobility and continuation curvature. A low spatial eigenvalue is often associated with a slow response, but spatial scale alone does not determine temporal slowness.
+where $\lambda_k$ is a Laplace eigenvalue and $a_0=W''(C_{\ast})$. In the stable homogeneous regime, fine spatial perturbations decay rapidly and broad redistribution modes decay more slowly. Whether any admissible mode persists on a specified observation timescale depends on the smallest relaxation rates. The slow projector can have rank zero.
 
 Because the geometry is induced by the same coherence field, the continuation operator itself changes along a slowly tracked formed branch. After transporting the changing Hilbert structure to a fixed reference representation, a simple continuation eigenvalue obeys
 
@@ -67,9 +67,9 @@ $$
 \langle u_n,\dot{\widetilde{\mathscr H}}u_n\rangle.
 $$
 
-Participation can harden present continuations, soften them, or rotate the continuation basis. No spectral conservation law requires hardening of one mode to be balanced by softening of another. A positive spectral gap gives local resilience, not finality. By the implicit-function theorem, a stable identity has a local accommodation neighborhood through which its realization can change continuously while the identity remains coherent. If such a branch reaches a finite boundary while regularity and conservation remain intact, the constrained continuation operator must become singular; however, the current RC equations do not prove that every identity branch has such a finite boundary.
+Participation can harden present continuations, soften them, or rotate the continuation basis. Under a regular constraint and a coercive, invertible constrained Hessian, the implicit-function theorem continues the stationary field through nearby parameter values. Interpreting this as persistence of the same RC identity additionally requires its attracting, invariant, reflexively closed spatial basin to persist. If the stable field branch converges to an admissible regular endpoint where the discrete Hessian spectrum varies continuously, loss of a positive gap is necessary for stable continuation to fail there.
 
-This framework clarifies the relation among continuation, collapse, phase transition, and spark. Local continuation modes describe infinitesimal directions from the present formation. Finite attractor basins describe already formed coherent continuations. Collapse actualizes one continuation among several existing basins. Structural marginality $\alpha_n=0$ says that the present organization has lost restoring curvature along one mode. If the nonlinear resolution changes the number of spatial minima, the transition must also pass through the spatial Hessian degeneracy used by the existing RC spark definition. Not every structural marginality is a spark, and the spatial Hessian condition alone does not prove that the dynamics must reach it.
+This framework clarifies the relation among continuation, collapse, phase transition, and spark. Local continuation modes describe infinitesimal directions from the present formation. Finite attractor basins describe already formed coherent continuations. Collapse actualizes one continuation among several existing basins. Structural marginality $\alpha_n=0$ says that the present organization has lost restoring curvature along one mode. When a smooth reorganization changes the number of interior spatial minima on a fixed compact domain and critical points cannot cross its boundary, a spatial critical point must have singular spatial Hessian at the transition. A spark interpretation also requires the new minimum to correspond to a new dynamical basin.
 
 Fractal Reflexive Coherence extends the same construction to a position–scale manifold. Its positive scale-gradient term adds resistance to arbitrarily fine variation across scale, while a scale-resolved identity basin can remain continuous even as individual scale slices gain or lose coherence. FRC therefore sharpens the distinction between identity continuity and persistence of one current realization. Its explicit branching flux, however, must not be used as a proof that ordinary RC inevitably differentiates.
 
@@ -108,6 +108,8 @@ $$
 If the intended realization is already Euclidean or purely spatial, then $h=g$. Otherwise, $h$ is the spatial metric induced from $g$.
 
 Second, the spectral statements assume that $\Sigma_t$ is compact or bounded and equipped with boundary conditions—periodic, Dirichlet, or no-flux/Neumann—that make the relevant elliptic operators self-adjoint with compact resolvent. On unbounded domains the spectrum may contain continuous parts; the conceptual construction survives, but sums over eigenmodes must be replaced by spectral measures.
+
+The variations are local to a fixed support $\Sigma$ and compatible boundary data. Assume $C_{\ast}\ge c>0$ there and choose a smooth configuration space whose norm controls the uniform norm. In this neighborhood $C\ge0$ imposes no active inequality. The spectral form is obtained by closing admissible smooth variations in its energy norm. At vacuum, or when support changes, non-negativity and the motion of the boundary require a separate analysis.
 
 Third, the displayed coherence functional and later discussions of potential minima use inconsistent effective signs. To avoid deciding that editorial issue inside this paper, the local contribution to the reduced spatial functional is denoted by
 
@@ -264,7 +266,7 @@ frozen-current, or smoothly slaved-current branches declared in the scope
 section. It does not eliminate independent current perturbations on a general
 active recurrent state.
 
-A formed equilibrium does not minimize $\widehat{\mathcal P}$ over arbitrary changes of total coherence, because the RC continuity law preserves the global coherence charge. Let
+We study formed equilibria that are critical for $\widehat{\mathcal P}$ under the conserved total coherence. Let
 
 $$
 Q[C] =
@@ -285,13 +287,13 @@ $$
 \eta\bigl(Q[C]-Q_0\bigr),
 $$
 
-where $\eta$ is the Lagrange multiplier associated with conserved coherence. A formed stationary realization $C_{\ast}$ satisfies
+where $\eta$ is the Lagrange multiplier associated with conserved coherence. At the constrained critical field $C_{\ast}$ there is a multiplier for which
 
 $$
 D\mathcal F[C_{\ast}]u=0
 $$
 
-for every admissible variation $u$.
+for every field variation $u$ respecting the boundary data, including variations that change $Q$.
 
 The first derivative tells us that the state is stationary under the constraint. It cannot distinguish a stable basin from a saddle. Nor can it tell us which directions are stiff and which are soft. That information begins at second order.
 
@@ -343,7 +345,7 @@ DQ[C_{\ast}]u =
 }
 $$
 
-The tangent space to the conserved-coherence manifold is
+At a regular point ($DQ[C_{\ast}]\ne0$) of the positive fixed-support branch, the tangent space to the conserved-coherence manifold is
 
 $$
 \boxed{
@@ -352,7 +354,7 @@ T_{C_{\ast}}\mathcal M_Q =
 }
 $$
 
-This formula already corrects one recurrent overreading of conservation. Conservation restricts which deformations are admissible. On fixed geometry it removes the constant mode. With induced geometry it removes a deformed combination of field and volume change. It does not determine the sign of the curvature in the remaining directions.
+Here $u$ is the derivative of an admissible curve at $C_{\ast}$. The straight perturbation used to compute $DQ$ need preserve the mass only to first order. If $C_{\ast}$ vanishes at a point, a zero-mass variation can point below zero there, so the kernel alone would overcount admissible directions. On the interior branch, conservation removes the constant mode for fixed geometry, or a combination of field and volume change for induced geometry. The curvature on the remaining directions is determined by the functional.
 
 ## 2.3 The constrained second variation
 
@@ -415,7 +417,7 @@ $$
 $$
 \alpha_n<0
 \quad\Rightarrow\quad
-\text{the present realization is unstable along }u_n.
+\text{the constrained functional decreases to second order along }u_n.
 $$
 
 The eigenmode is not itself another identity. It is a local direction in which the current identity can begin to change. The nonlinear continuation may remain within the same basin, move into another already existing basin, create a new basin, merge structures, change support, or dissolve the identity. The local spectrum does not decide that classification by itself.
@@ -531,27 +533,13 @@ $$
 \mathrm{Hess}_x C
 $$
 
-is different again. It classifies the local shape of $C$ in physical space. Its loss of rank is used by the existing RC spark definition when the number of spatial minima changes.
+is different again. It classifies the local shape of $C$ in physical space. Its loss of rank enters the existing RC spark definition for an interior change in the number of spatial minima, under the conditions of Section 7.4.
 
 A finite attractor basin $A_i$ is a nonlinear invariant region of the full dynamics. Several such basins can be simultaneously available before collapse. They are finite coherent continuations, not infinitesimal continuation eigenmodes.
 
-The hierarchy is therefore:
-
-$$
-\boxed{
-\text{spatial scale}
-\neq
-\text{local continuation curvature}
-\neq
-\text{temporal rate}
-\neq
-\text{spatial critical-point geometry}
-\neq
-\text{finite attractor repertoire}.
-}
-$$
-
-These objects can interact. They should not be collapsed into one use of the word *mode*.
+A change in spatial scale, continuation curvature, or temporal rate can
+motivate a search for a spark. In the interior-minimum account, the remaining
+question is whether a new spatial minimum corresponds to a new dynamical basin.
 
 ---
 
@@ -732,7 +720,7 @@ $$
 }
 $$
 
-A sufficient condition for local stability of every admissible continuation is therefore
+A sufficient condition for positive curvature along every admissible variation is therefore
 
 $$
 \boxed{
@@ -742,7 +730,7 @@ $$
 
 Conservation has not caused this stability. It has selected the tangent space on which the inequality acts.
 
-This is why conservation alone cannot establish the abundance paper’s claim that a uniform field is dynamically unstable. A uniform configuration is compatible with conserved total coherence. Its stability depends on the continuation operator.
+This is why conservation alone cannot establish the abundance paper’s claim that a uniform field is dynamically unstable. A uniform configuration is compatible with conserved total coherence. Its energetic stability depends on the continuation operator, and its dynamical stability also depends on the current law.
 
 ## 4.4 Large forms admit softer long continuations
 
@@ -951,7 +939,7 @@ $$
 \end{aligned}
 $$
 
-This is the Lyapunov relation for the conserved-measure formulation. A stationary no-flux state has spatially constant $\mu_{\rho,\ast}$, whose value is the Lagrange multiplier for fixed $Q$.
+This is the Lyapunov relation for the conserved-measure formulation. At a constrained critical field the stationarity condition gives $\mu_{\rho,\ast}=\eta$ because $Q=\int_\Sigma\rho\,d\nu$. To infer constant chemical potential from stationarity of the flow alone, the null space of $-\mathrm{div}_\nu\mathcal M_{\ast}\nabla$ must consist only of constants, as on a connected closed or no-flux domain with uniformly positive definite mobility. A semidefinite mobility can give zero flux for a nonconstant chemical potential. The linearization below assumes constrained criticality directly.
 
 ## 5.3 Linearized relaxation in the conserved-density representation
 
@@ -994,7 +982,7 @@ $$
 }
 $$
 
-Linearization at a no-flux constrained state gives
+At that constrained critical state, $\nabla\mu_{\rho,\ast}=0$ eliminates the first variation of the mobility from the flux. Linearization gives
 
 $$
 \boxed{
@@ -1014,7 +1002,11 @@ T_{\ast} =
 \mathscr A_{\rho,\ast}^{-1/2}L_{\ast}.
 $$
 
-Thus $w=T_{\ast}u$. The self-adjoint relaxation representative is
+Thus $w=T_{\ast}u$. On the regular branch assume the transported form
+$\mathcal Q_{\rho,\ast}[\mathscr A_{\rho,\ast}^{1/2}w,\mathscr A_{\rho,\ast}^{1/2}v]$
+is densely defined, closed and bounded below on its form domain, and that
+the associated operator has compact resolvent for the discrete-mode
+statements below. In the form sense its self-adjoint representative is
 
 $$
 \boxed{
@@ -1050,9 +1042,9 @@ $$
 \text{growth}.
 $$
 
-The continuation and relaxation spectra still answer different questions. The $\alpha_n$ describe structural curvature in the declared coherence representation. The $\gamma_n$ describe rates after conservation kinematics and mobility have been included. Under uniformly bounded invertible $L_{\ast}$ and nondegenerate mobility, structural marginality is carried into dynamical critical slowing.
+The $\alpha_n$ describe structural curvature in the declared coherence representation. The $\gamma_n$ describe rates after conservation kinematics and mobility have been included. Section 5.5 gives a sufficient condition for an approaching soft mode to force critical slowing on a stable branch.
 
-In the fixed-volume special case,
+When the volume is fixed and we choose $d\nu=dV_h$,
 
 $$
 \omega_{\ast}=1,
@@ -1173,29 +1165,22 @@ This result is conditional on the local effective curvature. It does not prove t
 
 The inherited coherence-only paper separates fast and memory components by a Laplace cutoff. That is a spatial-scale decomposition. The dynamical calculation shows when it is justified as a temporal approximation.
 
-In the homogeneous stable regime, $\gamma_k$ grows monotonically with $\lambda_k$ once the local curvature is positive. Low spatial modes are then also slow modes. But away from that regime, the identification can fail.
+In the homogeneous stable regime with positive local curvature, $\gamma_k$ grows monotonically with $\lambda_k$. Low spatial modes are then the slowest admissible modes. Their absolute relaxation times still depend on the coefficients and domain.
 
-A broad spatial mode can be dynamically fast if its restoring curvature or mobility is large. A spatially finer mode can become slow if its continuation stiffness approaches zero. Near structural marginality,
-
-$$
-\alpha_n\to0^+
-$$
-
-and, under uniformly nondegenerate mobility and a uniformly bounded invertible density map $L_{\ast}$,
+A broad spatial mode can be dynamically fast if its restoring curvature or mobility is large. Conversely, consider a strictly stable branch on which a normalized continuation mode $u_n$ has $\alpha_n\to0^+$. The Rayleigh quotient of the relaxation form on $T_{\ast}u_n$ gives
 
 $$
-\gamma_n\to0^+.
+0<\gamma_1 \le
+\frac{\mathcal Q_{\ast}[u_n,u_n]}{\lVert T_{\ast}u_n\rVert^2}
+=\frac{\alpha_n}{\lVert T_{\ast}u_n\rVert^2}.
 $$
 
-The relaxation time
+If $\lVert T_{\ast}u_n\rVert$ stays bounded below along the branch, then
+$\gamma_1\to0^+$ and the longest relaxation time $1/\gamma_1$ diverges.
+This comparison requires no common eigenbasis. It guarantees a slow
+relaxation mode under the stated condition and leaves its nonlinear fate open.
 
-$$
-\tau_n=\gamma_n^{-1}
-$$
-
-diverges. This is critical slowing before re-formation.
-
-The dynamically meaningful slow sector is therefore the low positive part of the relaxation spectrum, not necessarily the low spatial spectrum alone.
+Slowly decaying modes can be selected by comparing their relaxation times to an observation horizon. Linear neutral modes are included separately at rate zero.
 
 One may define, for a declared rate threshold $\Gamma_M>0$, the projector in the self-adjoint relaxation representation,
 
@@ -1204,6 +1189,8 @@ $$
 \mathbf 1_{[0,\Gamma_M]}
 (\widetilde{\mathscr G}_{\ast}).
 $$
+
+For example, $\Gamma_M=1/t_{\mathrm{obs}}$ selects neutral perturbations and those with decay time at least $t_{\mathrm{obs}}$. On a $2\pi$-periodic circle with $M_0=\kappa_C=a_0=1$, the nonconstant Laplace eigenvalues are $k^2$ and $\gamma_k=k^2(k^2+1)\ge2$. The conserved tangent space excludes the constant mode. At $\Gamma_M=1$ the projector is zero. Even when the projector has positive rank, persistence of a particular perturbation requires a component in its range. Smooth tracking of that range requires the selected spectral cluster to stay separated from the rest.
 
 This projector acts on $w=T_{\ast}u$. The corresponding physical projector on coherence perturbations is
 
@@ -1308,7 +1295,7 @@ $$
 \dot h=Dh[C]\dot C.
 $$
 
-Thus present flux changes the field; the changed field changes geometry and support; and those changes alter the curvature of later continuation.
+Along a solution on the fixed support, redistribution can change the field and the curvature of later continuation. At an exact stationary solution of the autonomous gradient flow, $\nabla\mu_{\rho,\ast}=0$ and the flux vanishes. Along a family of equilibria the spectral derivative measures sensitivity to the parameter varying that family. Reading it as temporal drift requires a driven or slowly tracked trajectory.
 
 This is the mathematically minimal sense in which participation cultivates capacity.
 
@@ -1402,11 +1389,11 @@ Several continuations can harden together. Several can soften together. A presen
 
 This answers the earlier search for a symmetric compensating principle. The symmetry is not a conserved exchange between stability and differentiation. It is the reflexive possibility of both hardening and softening inside one state-dependent spectrum.
 
-## 6.4 A stable identity has an accommodation neighborhood
+## 6.4 Local accommodation of a stationary field
 
 The continuation spectrum also clarifies why resilience does not require structural invariance.
 
-Let $\theta$ denote an admissible contextual or constitutive parameter: boundary condition, external loading, slowly changing support relation, or another controlled deformation of the RC problem. Write the constrained stationary equations as
+Let $\theta$ denote an admissible contextual or constitutive parameter, such as a change of loading or boundary data on the fixed support. Choose local coordinates that put the nearby problems on common function spaces. The constrained stationary equations are
 
 $$
 \mathcal E(C,\eta;\theta) =
@@ -1419,11 +1406,7 @@ Q(C;\theta)-Q_0
 =0.
 $$
 
-Suppose at $(C_{\ast},\eta_{\ast},\theta_{\ast})$:
-
-- the constraint is regular;
-- the constitutive maps are smooth;
-- the constrained continuation Hessian has a positive gap,
+Suppose the constraint is regular, $\mathcal E$ is smooth, and the constrained Hessian at $(C_{\ast},\eta_{\ast},\theta_{\ast})$ is coercive on the tangent space and induces an isomorphism to its chosen dual. In the spectral representation assume a positive gap
 
 $$
 \alpha_1(C_{\ast})>0.
@@ -1437,28 +1420,13 @@ $$
 (C_{\ast}(\theta),\eta(\theta)).
 $$
 
-Therefore:
-
-$$
-\boxed{
-\text{a stable RC identity necessarily has a local accommodation neighborhood.}
-}
-$$
-
-It can change continuously as conditions change while remaining the same locally stable identity branch.
-
-This formalizes the difference between identity continuity and structural invariance. Resilience is not the absence of change. It is the ability of a stable branch to absorb change without losing its coherence class.
+This is the local accommodation neighborhood of the stationary field. In the homogeneous diagnostic of Section 5.4 with $a_0>0$, a positive constant field has a strictly positive constrained stiffness gap. Yet it has no isolated spatial minimum, and its zero current does not attract spatial trajectories to such a minimum. The field theorem therefore describes accommodation of the same RC identity **when its associated spatial basin also persists** with the attraction, invariance, and reflexive closure required by the 2025 identity definition.
 
 ## 6.5 The boundary of accommodation
 
-Now suppose a smooth identity branch is followed toward a finite parameter value $\theta_{\ast}$, and assume that:
+Suppose a stable stationary field branch approaches a finite parameter value $\theta_{\ast}$. Assume the field and multiplier converge in the function spaces of Section 6.4 to an admissible interior solution, and $\mathcal E$ and its regular constraint extend smoothly through that endpoint. The transported constrained Hessian is assumed to remain self-adjoint with compact resolvent, its lowest eigenvalue continuous, and its tangent-space realization Fredholm of index zero in the chosen spaces.
 
-- the field and geometry remain bounded and regular;
-- the coherence constraint remains regular;
-- the constitutive problem remains well-defined;
-- yet the same stable identity branch cannot be continued beyond $\theta_{\ast}$.
-
-If the constrained Hessian remained uniformly positive, the implicit-function theorem would continue the branch. Therefore at least one assumption must fail. If all failures except stability loss have been excluded, then
+If the endpoint gap is positive, the tangent Hessian has trivial kernel and is invertible there. The bordered derivative is then invertible, so the implicit-function theorem continues the stationary branch. Continuity of the gap preserves positive stiffness in a neighborhood. If stable field continuation fails under these hypotheses, then
 
 $$
 \boxed{
@@ -1468,13 +1436,7 @@ $$
 }
 $$
 
-This is a conditional non-finality result:
-
-> When an identity is carried beyond the finite accommodation domain of its present organization, structural marginality is unavoidable unless another regularity or closure condition fails first.
-
-The result does not prove that every identity has a finite accommodation domain. Indefinitely extensible stable branches remain allowed by the current RC equations.
-
-A resilient identity is therefore a presently well-accommodated formation, not an endpoint that RC must preserve forever.
+A zero mode at this endpoint identifies loss of strict restoring curvature. The argument needs an endpoint at which to apply the implicit-function theorem. Boundedness in an infinite-dimensional field space alone supplies no such limit. Changing support, reaching vacuum, or losing an associated spatial basin can also end the identity interpretation before the field branch reaches marginality. Indefinitely extensible stable branches remain allowed.
 
 ---
 
@@ -1556,7 +1518,7 @@ $$
 
 The spatial Hessian acts on physical-space directions at a critical point of $C$. The continuation Hessian acts on perturbations of the whole field configuration. They are not the same operator.
 
-Their roles can be ordered:
+One possible route from a perturbed unstable field to an interior basin birth is
 
 $$
 \boxed{
@@ -1574,7 +1536,7 @@ $$
 }
 $$
 
-and, if the number of spatial minima changes,
+and, if the number of interior spatial minima changes with all relevant critical points confined to a compact interior region,
 
 $$
 \Downarrow
@@ -1588,9 +1550,9 @@ $$
 }
 $$
 
-at the basin-birth transition.
+at the critical-point transition.
 
-The spatial degeneracy is a necessary geometric signature of changing critical-point topology. It does not by itself prove that the RC dynamics must arrive there. The continuation spectrum supplies the missing upstream stability question.
+For a smooth family on a fixed compact boundaryless domain, a nondegenerate spatial critical point continues locally with the same index. Compactness excludes a critical point arriving from elsewhere without a limiting critical point. The same argument applies on a domain with boundary if all relevant critical points stay in a compact subset of its interior. A boundary crossing has a different signature. On $[0,1]$, $C_t(x)=1+(x-t)^2$ acquires an interior minimum as $t$ passes through zero, although $\partial_x^2 C_t=2$ throughout. A spatially constant offset can keep the total mass fixed in this example. Calling an interior minimum a new RC basin additionally requires the correspondence between minima and attracting basins assumed in the inherited spark theorem.
 
 ## 7.5 Spark forms a continuation that did not previously exist as a stable basin
 
@@ -1627,6 +1589,18 @@ The refined statement is:
 > RC supports stable identity basins, state-dependent hardening and softening, finite-band instability, and spark-mediated creation of new basins. The current equations do not yet prove that every identity must eventually spark or that basin count increases monotonically.
 
 This does not remove abundance as a possible RC regime. It relocates its burden of proof into the evolution of the low continuation spectrum.
+
+Concrete realizations put these limits in context. On $C>0$, the distance
+investigation gives the explicit metric $g=K/(\lambda_C C)$ using an
+auxiliary metric and ordinary coherence flux for $j$. Its choice illustrates
+the geometric input a continuation calculation needs. In the graph work,
+GRC9V3 verification found bounded neutral-coordinate persistence and left
+native read-back and write-back unestablished. GRCv4 Candidate C supplies
+a retained Hodge response, and the November 2026 GRC9V4 results record one
+additional local child in each of ten specified spark profiles. The latter
+gives examples of basin formation under declared graph laws. Whether a given
+continuum branch reaches marginality, and how its read-back gain couples to
+relaxation, remain open. [Continuum metric](../investigations/2026-01-RC-Distance-v4.md) · [GRC9V3 verification][v3-verification] · [GRCv4, §9][v4-candidate] · [GRC9V4 spark results][v4-sparks]
 
 ---
 
@@ -1779,7 +1753,7 @@ $$
 
 Yet one relation remains unresolved.
 
-The continuation spectrum tells us that some modes are slow enough to persist. It does not yet explain how slowly retained continuation returns into present flux as an active influence, nor how present flux writes selectively back into those retained modes. Retention is not yet read-back. Slow structure is not yet a closed participatory loop.
+On the gradient-flow branch, the relaxation spectrum tests whether a perturbation has a component slow enough to persist at the chosen horizon. When such a component exists, a further constitutive question remains. How does it enter present flux, and under what conditions can that flux change what is retained?
 
 That necessity creates the next core question:
 
@@ -1806,7 +1780,7 @@ $$
 
 identifies principal directions of possible next continuation and the restoring curvature with which the present formation receives them. This is not the Laplace spectrum already used by RC to classify spatial scale. It is not the pointwise spatial Hessian used in the spark definition. It is not the finite attractor repertoire. It is the local geometry of becoming in coherence-configuration space.
 
-The inherited positive gradient term makes increasingly fine continuations costly under a regular induced-geometry branch. Conservation removes the uniform total-coherence direction and leaves redistribution modes. The low spectrum remains state-dependent. Local potential curvature, support geometry, boundary, and metric back-reaction can harden or soften it.
+The inherited positive gradient term makes increasingly fine continuations costly under the relative bound of Section 4.2. Conservation selects variations preserving total coherence, including the induced-volume contribution. The low spectrum remains state-dependent. Local potential curvature, support geometry, boundary, and metric back-reaction can harden or soften it.
 
 On the conserved-measure gradient-flow branch, structural continuation becomes temporal response. With
 
@@ -1825,11 +1799,11 @@ $$
 \mathscr A_{\rho,\ast}^{1/2}.
 $$
 
-Fast and slow behavior emerge from the relation among moving-volume kinematics, mobility, and continuation stiffness. Fine modes are typically rapid and hard. Broad or structurally soft modes form the slow sector. Under nondegenerate density and mobility maps, a continuation approaching structural marginality exhibits critical slowing. The earlier $\mathscr A_{\ast}^{1/2}\mathscr H_{\ast}\mathscr A_{\ast}^{1/2}$ formula remains the fixed-volume limit.
+Moving-volume kinematics, mobility, and continuation stiffness determine the relaxation rates. In the stable homogeneous diagnostic, fine modes decay faster than broad ones. A nonzero slow sector on an observation horizon requires an admissible mode below or at the chosen rate threshold. Under uniformly nondegenerate density and mobility maps on the approaching soft sector, structural marginality gives critical slowing.
 
-Because $C$ writes the geometry that enters $\mathscr H_{\ast}$, the spectrum itself moves. That gives a precise form to continuous forming: RC does not merely evolve a field through a fixed space of possibilities. Its present participation changes the local curvature of what can happen next.
+Because $C$ enters the geometry that defines $\mathscr H_{\ast}$, field redistribution can change the local curvature of what happens next. The spectral drift formula quantifies that dependence along a tracked branch.
 
-A positive gap gives a stable accommodation neighborhood through which the identity can change continuously while remaining itself. It does not make the current organization final. If a finite branch boundary is crossed while regularity remains intact, a continuation mode must become marginal. The current equations do not prove that every identity reaches such a boundary.
+Under the regularity and invertibility hypotheses of Section 6.4, the stationary field continues through nearby parameter values. Persistence of the same identity also requires persistence of its associated spatial basin. If a stable field branch converges to an admissible endpoint satisfying Section 6.5 and stable continuation fails there, the lowest stiffness reaches zero. The current equations also allow stable branches to continue indefinitely.
 
 The resulting picture is neither maximum stability nor maximum diversity. It is a formed spectrum with a protected fine sector and a movable low sector. Persistence, plasticity, regime change, collapse, spark, merge, and dissolution are different nonlinear unfoldings of that structure.
 
@@ -1837,13 +1811,13 @@ The central result can therefore be stated compactly:
 
 $$
 \boxed{
-\text{A formed RC identity carries a structured local repertoire of possible next continuations.}
+\text{The constrained Hessian measures local continuation stiffness.}
 }
 $$
 
 $$
 \boxed{
-\text{Participation changes that repertoire because it changes the geometry from which continuation is measured.}
+\text{Redistribution can change the geometry that determines later continuation.}
 }
 $$
 
@@ -1903,7 +1877,7 @@ DQ[C_{\ast}]u
 \end{aligned}
 $$
 
-The tangent space is the kernel of this linear functional.
+At a regular strictly positive interior state on the fixed support of Section 2.2, the tangent space is the kernel of this linear functional. This kernel alone would miss the inequality constraint at vacuum.
 
 ## A.2 Second variation of a reduced functional
 
@@ -2061,7 +2035,7 @@ u +
 \right).
 $$
 
-At a constrained no-flux state, $\nabla\mu_{\rho,\ast}=0$. Let $\mathscr H_{\rho,\ast}$ represent the constrained continuation form in the $r$ coordinate and define
+Assume the background is a constrained critical point, so $\mu_{\rho,\ast}=\eta$ and $\nabla\mu_{\rho,\ast}=0$. A stationary no-flux solution with semidefinite mobility requires the kernel condition in Section 5.2 to infer this from stationarity alone. Let $\mathscr H_{\rho,\ast}$ represent the constrained continuation form in the $r$ coordinate and define
 
 $$
 \mathscr A_{\rho,\ast} =
@@ -2106,7 +2080,8 @@ T_{\ast}^{-1}
 T_{\ast}.
 $$
 
-When $dV_h$ is fixed, $L_{\ast}=I$ and this reduces to the earlier $T_{\ast}=\mathscr A_{\ast}^{-1/2}$ construction.
+When $dV_h$ is fixed and $d\nu=dV_h$, $L_{\ast}=I$ and
+$T_{\ast}=\mathscr A_{\ast}^{-1/2}$.
 
 ---
 
@@ -2129,23 +2104,21 @@ At a solution $(C_{\ast},\eta_{\ast};\theta_{\ast})$, the derivative with respec
 $$
 D_{(C,\eta)}\mathcal E =
 \begin{pmatrix}
-D_C^2\mathcal F & -D_CQ
+D_C^2\mathcal F & -(D_CQ)^{\ast}
 \\
-(D_CQ)^{\ast} & 0
+D_CQ & 0
 \end{pmatrix}.
 $$
 
-Assume the declared function spaces make the constrained Hessian coercive on the tangent space, give it a positive spectral gap, and make its associated linear map an isomorphism onto the chosen dual space. If the constraint is also regular, the bordered operator is invertible. The implicit-function theorem then gives neighborhoods of $\theta_{\ast}$ and a unique smooth branch
+Here $D_CQ$ maps a field variation to its scalar charge variation, and $(D_CQ)^{\ast}$ maps a scalar multiplier to the corresponding linear functional. Assume $\mathcal E$ is smooth on the positive fixed-support branch, the constraint is regular, and the constrained Hessian is coercive and induces an isomorphism onto the chosen tangent dual, with a positive spectral gap. The bordered operator is then invertible. The implicit-function theorem gives neighborhoods of $\theta_{\ast}$ and a unique smooth branch
 
 $$
 \theta\mapsto(C_{\ast}(\theta),\eta(\theta)).
 $$
 
-Thus local stability implies local accommodation.
+This branch consists of stationary fields and their multipliers. Persistence of a spatial identity basin along it is an additional dynamical condition.
 
-Conversely, if a regular bounded branch cannot be continued through a finite $\theta_{\ast}$, the bordered operator must lose invertibility or another stated assumption must fail. If the constraint and constitutive closure remain regular, loss of invertibility implies that the constrained Hessian develops a zero mode.
-
-This theorem is local and conditional. It does not establish that every RC identity branch terminates at finite $\theta$.
+For the endpoint statement assume the fields and multipliers converge in these spaces to an admissible solution at a finite interior parameter value. Retain the regularity of $\mathcal E$ and $Q$, the index-zero Fredholm property of the constrained Hessian, its self-adjoint compact-resolvent representation, and continuity of its lowest eigenvalue as in Section 6.5. A positive limiting gap makes the tangent and bordered operators invertible and gives a local stable extension. Failure of stable extension under these assumptions therefore forces a zero eigenvalue at the limit. A field bound alone does not give the convergence used in this argument.
 
 ---
 
@@ -2156,8 +2129,8 @@ This theorem is local and conditional. It does not establish that every RC ident
 | $(C,J_C)$, continuity, $K[C]$, induced geometry | Inherited | Core RC state and reflexive loop |
 | $\varrho=C\thinspace{}dV_{h[C]}$ and $\partial_t\varrho+d(\iota_{J_C}dV_h)=0$ | Derived clarification | Geometrically conservative representation of the inherited continuity claim |
 | Laplace–Beltrami spectrum $\lambda_k$ | Inherited | Spatial scale decomposition already used for fast/memory mapping |
-| Constrained critical point $D(\widehat{\mathcal P}-\eta Q)=0$ | Derived clarification | Correct stationary condition for conserved gradient flow |
-| Continuation operator $\mathscr H_{\ast}$ | Derived on a reduced current branch | Constrained second variation on a no-current, frozen-current, or smoothly slaved-current branch |
+| Constrained critical point $D(\widehat{\mathcal P}-\eta Q)=0$ | Equilibrium hypothesis | Gives constant chemical potential. Flow stationarity implies it when only constants lie in the mobility operator's kernel |
+| Continuation operator $\mathscr H_{\ast}$ | Derived on a reduced current branch | Constrained second variation on a fixed support with inactive positivity constraint and no current, frozen current, or smoothly slaved current |
 | Joint $(C,J_C)$ continuation operator | Open | Required in general for active recurrent states with independent current and geometric perturbations |
 | Continuation reading of $u_n,\alpha_n$ | Interpretive | Local directions and restoring curvature of possible next continuation |
 | Hard fine sector | Derived conditionally | Requires positive elliptic principal part, compact constrained form embedding, and the min-max principle |
@@ -2165,11 +2138,13 @@ This theorem is local and conditional. It does not establish that every RC ident
 | Every large mono-basin must split | Not established | Large forms have softer long modes, but need a destabilizing contribution |
 | Relaxation operator $\widetilde{\mathscr G}_{\ast}$ | Derived under the assumed conserved-density gradient-flow branch | Determines temporal decay or growth in the fixed reference representation; not yet unified with explicit read-back gain |
 | $\mathscr A_{\ast}^{1/2}\mathscr H_{\ast}\mathscr A_{\ast}^{1/2}$ | Diagnostic special case | Fixed-volume limit of the relaxation construction |
-| Critical slowing near $\alpha_n=0$ | Derived conditionally | Requires nondegenerate density map and positive mobility |
-| Local accommodation neighborhood | Derived conditionally | Requires a regular constraint, coercive gapped Hessian, and an isomorphism on the declared function spaces |
+| Critical slowing near $\alpha_n=0$ | Derived conditionally | Requires uniformly nondegenerate density and mobility maps on the approaching soft sector |
+| Retention on a specified horizon | Diagnostic | The slow projector can have rank zero. Persistence requires a populated mode within the rate cutoff |
+| Local accommodation of a stationary field | Derived conditionally | Regular constraint and coercive, invertible constrained Hessian. Identity continuity additionally requires persistence of the associated spatial basin |
+| Zero mode at an endpoint of stable field continuation | Derived conditionally | Requires a convergent admissible endpoint and the Fredholm and spectral continuity hypotheses of Section 6.5 |
 | Every identity has finite accommodation | Open | Not implied by current RC equations |
 | $\alpha_n=0$ equals spark | False in general | Structural marginality is broader than basin birth |
-| Spatial Hessian degeneracy during basin birth | Inherited/necessary condition | Applies when spatial critical-point topology changes |
+| Spatial Hessian degeneracy at interior minimum birth | Inherited/necessary condition | Smooth family with compact interior control of critical points and no boundary crossings. Basin birth also requires a dynamical association with the new minimum |
 | FRC scale continuation | Inherited extension plus derived mapping | Continuation on $(x,\sigma)$ with fine-scale regularization |
 | Read-back mechanism for retained continuation | Open next step | Not reconstructed in this paper |
 | Unified generator carrying both $\gamma_n$ and $\beta_a$ | Open | Requires a constitutive closure combining conserved gradient flow with explicit read-back current |
@@ -2185,3 +2160,7 @@ This theorem is local and conditional. It does not establish that every RC ident
 - **Jovanovič, U.** (2025). [*Reflexive Coherence: A Geometric Theory of Identity, Choice, and Abundance*](./2025-11-RC-IdentityChoiceAbundance.md).
 - **Jovanovič, U.** (2025). [*Fractal Reflexive Coherence*](./2025-11-FractalReflexiveCoherence.md).
 - **Jovanovič, U.** (2026). [*Read-Back*](./2026-08-ReadBack.md).
+
+[v3-verification]: https://github.com/urosj/graph-reflexive-coherence/blob/89055aec9357b3263c60047f0bf2fa54c7255039/experiments/2026-08-B1-GR-grc9v3-continuation-readback-verification/README.md
+[v4-candidate]: https://github.com/urosj/graph-reflexive-coherence/blob/89055aec9357b3263c60047f0bf2fa54c7255039/implementation/investigations/grc9v4-constitutive-design/drafts/2026-11-GRC-V4.md#9-constitutive-family-c-derived-c-sector-hodge-response
+[v4-sparks]: https://github.com/urosj/graph-reflexive-coherence/blob/89055aec9357b3263c60047f0bf2fa54c7255039/implementation/phase-9-grcv4/tranche-10/P9-10.6-ReleaseDisposition.md

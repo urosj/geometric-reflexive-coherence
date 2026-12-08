@@ -3,21 +3,19 @@
 ## How Retained Continuation Becomes Active in Reflexive Coherence
 
 **Date:** 2026-08-07  
-**Status:** Draft 2 — core reconstruction and mathematical investigation  
+**Status:** Draft 3 — core reconstruction and mathematical investigation (revised 2026-12-08)
 
 Copyright © 2026 Uroš Jovanovič, CC BY-SA 4.0.
 
 ## Abstract
 
 [*The Continuation Spectrum*](./2026-08-TheContinuationSpectrum.md)
-established that a formed Reflexive Coherence identity is not exhausted by its
-present configuration. Its continuation spectrum distinguishes resisted,
-soft, marginal, and unstable directions, while its relaxation spectrum
-distinguishes rapidly changing continuations from those retained long enough
-to remain constitutive of later identity. Retention, however, is not yet
-participation. Prior formation participates only when it changes present
-activity, and the relation becomes reflexive only when present activity can
-change what will later be retained.
+distinguishes stiff, soft, marginal, and energetically unstable directions around a
+constrained equilibrium. On its conserved-density gradient-flow branch, the
+relaxation rates test whether an excited perturbation persists over a chosen
+observation time. The corresponding slow sector can be empty. Where a trace
+does persist, two questions remain. How does it change present activity, and
+under what conditions does that activity change what will later be retained?
 
 Mature coherence-only RC defines the primitive state as
 
@@ -28,9 +26,10 @@ $$
 yet retains a separate read-back current $j$ in the coherence tensor and the
 constitutive current law without completing an equation that reconstructs
 $j$ from the permitted state. This paper addresses that closure problem. The
-developmental lineage constrains read-back to arise from retained coherence,
-require present activity, remain directional and compatibility-selective, and
-close a write path into later retention. These constraints define the
+developmental lineage calls for a directional, compatibility-selective response
+to present activity, conditioned on retained coherence. Reflexivity further
+requires a path by which the resulting current can change later retention.
+These requirements motivate the
 reconstructed class
 
 $$
@@ -43,12 +42,11 @@ $$
 }
 $$
 
-where $\mathcal T_M=(C_M^{(\Delta)},u_M^{(\mathrm{dyn})})$ keeps the inherited
-broad spatial component distinct from the dynamically slow perturbation around
-a formed identity. The class $\mathfrak R_M$ is reconstructed rather than
-derived uniquely. A Hodge-spectral realization is developed as a candidate;
-the exact nonlinear closure remains open. Around a fixed retained state, its
-linear response is
+where $\mathcal T_M=(C_M^{(\Delta)},u_M^{(\mathrm{dyn})})$ records the broad
+spatial component and, when used, the slow projection of a first variation
+around a selected equilibrium. The lineage constrains a class of responses.
+A Hodge-spectral realization supplies one candidate. Holding retention and
+geometry fixed gives the partial current response
 
 $$
 \boxed{
@@ -57,27 +55,27 @@ $$
 }
 $$
 
-In the zero-background-current or frozen $K$ diagnostic, this gives
+With the background field, tensor, and metrics frozen, add a small probe
+one-form $\delta\mathbf f$ to the current law. In the retained metric's
+one-form space the resulting current perturbation obeys
 
 $$
 \boxed{
-(I-\zeta_C\mathcal R_{M,\ast})\delta J_C^\flat =
-\delta J_0^\flat.
+(I-\zeta_C\mathcal R_{M,\ast})\delta\mathbf J_C =
+\delta\mathbf f.
 }
 $$
 
-Its modal gains $\beta_a=\zeta_Cr_a$ measure how strongly retained formation
-supports or suppresses current enactment. They define a kinetic spectrum,
+Its modal gains $\beta_a=\zeta_Cr_a$ determine the driven susceptibility
+$1/(1-\beta_a)$ wherever the frozen inverse exists. They define a kinetic spectrum,
 distinct from continuation stiffness $\alpha_n$ and relaxation rate $\gamma_n$.
-These are related analytical structures, not yet three spectra of one closed
-generator: $\alpha_n$ belongs to the reduced constrained functional,
-$\gamma_n$ to the conserved-density gradient-flow branch, and $\beta_a$ to
-the explicit read-back-current branch developed here. Their joint dynamics
-require a unified constitutive closure.
-At an established current $j_{\ast}\neq0$, variation of $j\otimes j$ adds feedback
-through the coherence tensor and induced metric. The full threshold therefore
-belongs to an effective operator $\mathcal B_{\mathrm{rb},\ast}^{\mathrm{eff}}$,
-not necessarily to $\zeta_C\mathcal R_M$ alone.
+Here $\alpha_n$ belongs to the reduced constrained functional, $\gamma_n$ to
+the conserved-density gradient-flow branch, and $\beta_a$ to the explicit
+read-back-current branch. A common continuum generator remains open. With an
+established current $j_{\ast}\neq0$ and responsive geometry, the linearization
+couples current, retention, and metric variations. A threshold expressed through
+a current-only effective operator requires that the other variables can be
+eliminated locally.
 
 The write path follows from measure-valued continuity. For
 $C_M^{(\Delta)}=P_M^{(\Delta)}[C]C$, it is
@@ -90,26 +88,22 @@ D_t^{\mathrm{vol}}C_M^{(\Delta)} =
 }
 $$
 
-for a closed system, with an additional projected source under boundary
-exchange. The volume-covariant derivative accounts for the changing induced
+for a closed system. A bulk source contributes its projection, and a prescribed
+normal boundary flux enters the weak balance through its boundary integral.
+The volume-covariant derivative accounts for the changing induced
 measure. The write derivative $\mathcal D_t^{\mathrm{write}}P$ combines
 transport to a fixed Hilbert space with the commutator required by the
 volume-covariant product rule. The two terms distinguish changes in retained
 amplitudes from changes in the retained basis.
 
-Read-back consequently has two temporal effects. Its linear entry into the
-current law changes how readily a continuation can be enacted; its quadratic
-entry into the coherence tensor can, through repetition, change the geometry
-of continuation itself. These are kinetic and structural cultivation. They
-support elastic, plastic, and formative participation regimes, while keeping
-kinetic read-back thresholds, continuation marginality, and basin birth as
-mathematically distinct events.
-
-The central result is not that RC maximizes memory, stability, differentiation, or diversity. It is that retention becomes participatory through a closed read/write relation:
-
-> **What has formed changes how present coherence can move; present movement changes what remains formed; and what remains formed changes what can become next.**
-
-This closes an important gap in coherence-only RC and provides the immediate mathematical inheritance required for later investigations of participation ecology and plural ecology.
+The write equation gives a test for a return into retention. On fixed geometry
+a divergence-free current can activate read-back while leaving every retained
+scalar amplitude unchanged. Near $j_{\ast}=0$ the direct read-back term is
+linear in current amplitude and the tensor contribution is quadratic.
+How long a structural change persists depends on the dynamics. The
+reconstruction thus identifies how retained formation can modulate present
+current and the conditions under which that current writes back into later
+retention.
 
 ---
 
@@ -167,7 +161,9 @@ $$
 w=T_{\ast}u,
 $$
 
-whose eigenvalues $\gamma_n$ determine linear relaxation or growth. These equations establish that low spatial scale, low structural stiffness, and slow temporal response are related but not identical.
+whose eigenvalues $\gamma_n$ determine linear relaxation or growth on the
+declared branch. Whether a spatially broad perturbation persists depends on
+the curvature, the mobility, and the time over which it is observed.
 
 The closure boundary is equally important. Continuation stiffness $\alpha_n$
 is obtained from the constrained functional on the reduced branch declared in
@@ -200,10 +196,11 @@ P_{M,u} =
 T_{\ast}^{-1}\widetilde P_MT_{\ast}.
 $$
 
-This is branch-relative. It depends on the selected formed state $C_{\ast}(t)$,
-the tangent coordinate $u=C-C_{\ast}$, and the relaxation branch used to define
-$T_{\ast}$ and $\widetilde P_M$. It is not intrinsic state data on the same footing
-as $C_M^{(\Delta)}$.
+Here $u=\delta C$ is a first variation along a mass-preserving family through
+$C_{\ast}(t)$. The inherited linearization assumes fixed support and an
+interior positive equilibrium. The slow projection depends on that branch,
+its mobility, and the observation horizon. It vanishes when the rate cutoff
+selects no admissible mode.
 
 They are related only in regimes where the spatial and relaxation representations align. Any retained projector used below must be derived from the coherence state and induced geometry, remain separated by a spectral gap when differentiated, and vary covariantly along the regular branch being studied.
 
@@ -236,7 +233,21 @@ historically relevant information needed for read-back. Coherence-only RC
 intends such compression, but the reconstruction does not prove it. A failed
 Markov assumption would require explicit history, delay, or additional state.
 
-Finally, the exact metric closure $g[K]$ remains underdefined in the current core. The paper can derive that read-back changes the objects entering geometry and continuation. It cannot derive a universal sign for that structural change. Reinforcement, inhibition, relaxation, and reorganization remain regime-dependent unless additional constitutive assumptions are supplied.
+One explicit continuum metric is $g=K/(\lambda_C C)$ on $C>0$. The distance
+investigation builds $K$ from an auxiliary metric and uses the ordinary flux
+for its stress-bearing current. A retained, selective response requires a
+further constitutive choice, and its effect on continuation stiffness depends
+on that choice. [*RC Distance v4*, §§3.1–3.3](../investigations/2026-01-RC-Distance-v4.md)
+
+The graph investigations provide two concrete comparisons. Verification of
+GRC9V3 found bounded persistence of a neutral coordinate, leaving native
+read-back and write-back unestablished. In GRCv4, Candidate C constructs a
+retained-sector Hodge response and updates the scalar resource through the
+resulting current. November 2026 GRC9V4 results also document completed sparks
+on ten specified graph profiles. These examples depend on the graph laws
+and profiles used. The general nonlinear continuum response and a generator
+combining its gain with relaxation remain open.
+[GRC9V3 verification][v3-verification] · [GRCv4, §9][v4-candidate] · [GRC9V4 spark results][v4-sparks]
 
 ---
 
@@ -274,7 +285,10 @@ $$
 \mathscr H_{\ast}u_n=\alpha_nu_n
 $$
 
-describes how the current formation receives possible next deformations. The relaxation operator supplies the actual rate at which coupled deformations decay or grow. Some low modes can therefore remain present over long intervals.
+describes the curvature along admissible deformations. On the specified
+gradient-flow branch the relaxation operator gives their linear decay or
+growth rates. An excited slow mode can carry a perturbation across the
+observation interval.
 
 But none of those facts alone says how a retained mode influences current flux.
 
@@ -446,7 +460,9 @@ F(t)=\lbrace{}c_k:\lambda_k>\Lambda\rbrace{},
 M(t)=\lbrace{}c_k:\lambda_k\le\Lambda\rbrace{}.
 $$
 
-The preceding paper refines the temporal meaning of that split: low spatial eigenvalue is not by itself enough to establish slow response, but broad or structurally soft continuations naturally create a slow sector through the relaxation spectrum.
+The preceding paper tests the temporal meaning of that split. The relaxation
+spectrum determines whether any admissible modes persist on the chosen time
+horizon, including whether the broad spatial sector contains such modes.
 
 Despite this scalar compression, mature RC still writes
 
@@ -489,7 +505,7 @@ No independent memory or read-back field may be added to the primitive state. An
 
 ### It must be conditioned by retention
 
-The relation must change when the slowly retained continuation geometry changes. Otherwise it is ordinary transport, not read-back.
+At least some change in retained formation must be capable of changing the response to a given current. A particular current can be insensitive to that change.
 
 ### It must require present activity
 
@@ -511,7 +527,7 @@ The output is a current one-form. It must retain more than scalar intensity beca
 
 ### It must be reflexive
 
-Read-back must alter present current, and present current must alter the retained state on which later read-back depends.
+A realization of the closed loop must admit activity for which retained formation alters present current and that current writes into a retained input of later read-back. Section 6 identifies which currents can write in a given realization.
 
 ### It must admit a bounded passive regime
 
@@ -535,12 +551,11 @@ $$
 
 collapses activity and activity-through-retention into one object. It can be a simplifying limit, but it removes the relation the lineage was trying to express.
 
-The minimal reconstructed class is therefore nonlinear in general:
-
 Unless another metric is declared, $J_C^\flat=h[C]^\flat J_C$ denotes the
 physical current lowered with the instantaneous spatial metric. When the
 read-back operator acts in the retained-geometry one-form space, the
 reconstruction includes the bundle identification defined in Section 4.2.
+The reconstructed class allows nonlinear response,
 
 $$
 \boxed{
@@ -552,7 +567,7 @@ $$
 }
 $$
 
-Around a fixed slow state and current branch, its linear response to current is
+At a reference current, hold the retained inputs, the metrics, and the identifications of one-form spaces fixed. The partial linear response to current is
 
 $$
 \boxed{
@@ -599,19 +614,27 @@ $$
 
 The notation inherits the old word *memory*, but $C_M^{(\Delta)}$ is not an independent field. It is the broad spatial component of the same coherence state and is therefore a state-level retained field. This field-level definition is the one used in the spatial write equation derived below.
 
-[*The Continuation Spectrum*](./2026-08-TheContinuationSpectrum.md) shows why spatial breadth alone does not establish temporal retention. Around a tracked formed state $C_{\ast}(t)$, let
+[*The Continuation Spectrum*](./2026-08-TheContinuationSpectrum.md) tests temporal retention on a declared relaxation branch. Let $C_\varepsilon(t)$ be a smooth family in the regular fixed-mass manifold with $C_0(t)=C_{\ast}(t)$. Its first variation
 
 $$
-u=C-C_{\ast}
+u(t)=\left.\partial_\varepsilon C_\varepsilon(t)\right|_{\varepsilon=0},
+\qquad DQ[C_{\ast}(t)]u(t)=0,
 $$
 
-be an admissible perturbation. The continuation paper maps it to the self-adjoint relaxation representation by
+is a tangent vector at the tracked formed state. A finite difference between two fields of equal mass generally has a normal component when $Q[C]=\int C\,dV_{h[C]}$ is nonlinear. For example, on a positive branch with $dV_{h[C]}=C\,d\nu$, equal mass gives
+
+$$
+DQ[C_{\ast}](C-C_{\ast})=2\int C_{\ast}(C-C_{\ast})\,d\nu
+=-\int(C-C_{\ast})^2\,d\nu.
+$$
+
+For distinct fields this difference lies outside the tangent space. The continuation paper maps the first variation to the self-adjoint relaxation representation by
 
 $$
 w=T_{\ast}u.
 $$
 
-Define the low-rate projector on $w$ and inherit its physical action by conjugation:
+For an observation interval of length $\tau$, a rate cutoff $\Gamma=1/\tau$ selects neutral modes and decaying modes with an e-folding time of at least $\tau$. For a declared cutoff define
 
 $$
 \widetilde P_M =
@@ -633,35 +656,21 @@ P_{M,u}u.
 }
 $$
 
-This projector acts on the constrained tangent space around $C_{\ast}$, not on the full field $C$. The resulting $u_M^{(\mathrm{dyn})}$ is a local analytical object relative to the tracked branch, not an intrinsic functional of the instantaneous primitive state alone. With $D_t^{\mathcal H}$ denoting the Hilbert-bundle covariant derivative inherited from the continuation paper,
-
-$$
-D_t^{\mathcal H}u =
-D_t^{\mathcal H}C -
-D_t^{\mathcal H}C_{\ast}.
-$$
-
-Its tracked-branch write equation is therefore
+The selected space can be empty, and a particular perturbation can have zero projection into a nonempty space. A dynamically retained trace requires a nonzero component that persists on the observation interval. To track it smoothly, assume that the selected spectral cluster stays isolated and the branch stays regular. Use a smooth identification of the constrained tangent spaces along $C_{\ast}(t)$ and denote the resulting vector and operator derivatives by $D_t^{\mathcal H}$. The first-variation write equation is the product rule
 
 $$
 \boxed{
 D_t^{\mathcal H}u_M^{(\mathrm{dyn})} =
 (D_t^{\mathcal H}P_{M,u})u +
-P_{M,u}
-\left(
-D_t^{\mathcal H}C -
-D_t^{\mathcal H}C_{\ast}
-\right).
+P_{M,u}D_t^{\mathcal H}u.
 }
 $$
 
-In a fixed representation, the forcing in parentheses reduces to the familiar
-$D_tC-\dot C_{\ast}$. Thus the dynamical retained sector is specified only after
-the motion of the reference branch has also been supplied.
+Here $D_t^{\mathcal H}u$ tracks the first variation along the chosen reference branch. The derivative of $P_{M,u}=T_{\ast}^{-1}\widetilde P_MT_{\ast}$ differentiates both coordinate maps as well as the spectral projector. Thus the dynamical retained perturbation depends on the reference branch, its relaxation law, and the observation interval.
 
 The spatial and dynamical retained sectors need not coincide. A broad spatial mode can relax quickly if its structural stiffness is large. A finer deformation can remain slow if moving-volume kinematics, mobility, or continuation curvature makes it so. A concrete RC realization must therefore declare whether read-back is conditioned by $C_M^{(\Delta)}$, by $u_M^{(\mathrm{dyn})}$, or by a justified mapping between them. The undifferentiated symbol $P_M$ is not used to identify these distinct operators.
 
-The retained component changes the geometry through which current is interpreted. Denote the corresponding slow or coarse geometry schematically by
+For a candidate that uses retained formation to define the geometry seen by current, denote the slow or coarse geometry schematically by
 
 $$
 h_M=h[C_M^{(\Delta)},u_M^{(\mathrm{dyn})};C].
@@ -700,7 +709,7 @@ branch these identifications are fixed and can be absorbed into the linear
 response operator $\mathcal R_M$. We retain the shorter symbol $j^\flat$ for
 $j_M^\flat$ in the displayed reconstruction formulas.
 
-At one point, a parity-even covariant one-form built algebraically only from $h_M$, $m$, and $\mathbf J_C$ lies in the span of $m$ and $\mathbf J_C$. A general local form therefore has the structure
+At one point, consider a parity-even covariant response **linear in** $\mathbf J_C$, with $m$ the only distinguished covector. At fixed retained state, orthogonal changes of frame that leave $m$ invariant permit separate responses along $m$ and perpendicular to it. The local law has the form
 
 $$
 \boxed{
@@ -710,17 +719,7 @@ b\thinspace{}\langle\mathbf J_C,m\rangle_{h_M}\thinspace{}m,
 }
 $$
 
-where $a$ and $b$ may depend on invariants such as
-
-$$
-C_M^{(\Delta)},
-\quad
-|m|^2,
-\quad
-|\mathbf J_C|^2,
-\quad
-\langle\mathbf J_C,m\rangle.
-$$
+where $a$ and $b$ depend on retained scalar data such as $C_M^{(\Delta)}$ and $|m|^2$. At $m=0$ only the isotropic response survives. A nonlinear local response can also include $|\mathbf J_C|^2m$. This term is covariant, parity-even, and vanishes at zero current. For nonzero $\mathbf J_C$ perpendicular to $m$, it points along $m$, a direction the displayed linear law cannot produce for that input.
 
 This class recovers two important lineage limits.
 
@@ -787,7 +786,7 @@ $$
 r_M(\Delta_1^{(M)})
 $$
 
-is a special case in which the response coefficient depends only on the Hodge eigenvalue. A more general retained geometry can assign different weights inside degenerate or nearly degenerate subspaces, and nonlinear response can make the weights depend on current amplitude and context.
+is a special case in which the response coefficient depends only on the Hodge eigenvalue. To assign unequal weights within a degenerate Hodge eigenspace, a realization must supply a retained-state operator or splitting that selects those directions independently of the arbitrary eigenbasis. Nonlinear response can also make the weights depend on current amplitude and context.
 
 This construction is a candidate, not a theorem of current RC. Its attraction is structural.
 
@@ -802,7 +801,7 @@ $$
 
 where the terms are respectively gradient-like, circulation-like, and harmonic/topologically persistent under the chosen boundary conditions. A one-form response can therefore preserve the loop and circulation structures already invoked in *Seeds of Life* without adding another directional memory field.
 
-The slow geometry carries the directional organization; the present current activates it.
+If the retained geometry encodes a directional organization, a present current with a component in the corresponding response modes can activate it.
 
 ## 4.4 Compatibility can become a derived relation
 
@@ -835,7 +834,7 @@ $$
 
 Its meaning is direct:
 
-> What fraction of present current lies in directions that the retained geometry can read back?
+> What is the average response weight of the present current, weighted by its squared modal amplitudes?
 
 This is not proposed as a universal replacement for every earlier compatibility quantity. It is available under a passive positive-response assumption. If read-back contains delay, inhibition, rotation, or non-normal amplification, $\mathcal R_M$ need not be self-adjoint or positive, and compatibility must be characterized through its symmetric part, singular values, or full transfer response.
 
@@ -843,14 +842,14 @@ The important result is more basic: compatibility need not remain another primit
 
 ---
 
-# 5. Read-Back Closes Present Flow
+# 5. When the Present Current Equation Closes
 
 Lower the inherited current law with $h[C]$ and then transport the full equation into the retained-geometry one-form space with $\mathsf I_{h\to h_M}$. On a frozen metric branch it can be written
 
 $$
 \mathbf J_C =
 \mathbf J_0 +
-\zeta_Cj^\flat,
+\zeta_Cj^\flat.
 $$
 
 Here
@@ -884,19 +883,7 @@ K_{\mu\nu}^{(0)} +
 \zeta_Cj_\mu j_\nu.
 $$
 
-The simple inverse therefore belongs to a declared diagnostic. Freeze
-
-$$
-C=C_{\ast},
-\qquad
-h=h_{\ast},
-\qquad
-K=K_{\ast},
-\qquad
-\mathcal R_M=\mathcal R_{M,\ast},
-$$
-
-and either linearize around $j_{\ast}=0$ or impose $\delta K^{(j)}=0$ at the order being studied. Then
+To measure the direct response, add a prescribed probe one-form $\mathbf f$ to the right-hand side of the current law and linearize at $\mathbf f=0$. Hold $C$, the retained inputs, $h$, $h_M$, and $K$ fixed. The baseline then has $\delta\mathbf J_0=0$ and the imposed drive is $\delta\mathbf f$. Freezing the explicit tensor term $\zeta_C j\otimes j$ is automatic to first order at $j_{\ast}=0$. At an established current, holding $K$ fixed isolates the direct response by assumption. In these frozen one-form coordinates,
 
 $$
 \delta j^\flat =
@@ -909,11 +896,11 @@ $$
 \boxed{
 (I-\zeta_C\mathcal R_{M,\ast})
 \delta\mathbf J_C =
-\delta\mathbf J_0.
+\delta\mathbf f.
 }
 $$
 
-This zero-background-current or frozen $K$ diagnostic makes the direct feedback loop mathematically visible without silently discarding the quadratic dependence of $K$.
+The probe measures constitutive susceptibility. The original, unforced equation is recovered at $\mathbf f=0$.
 
 If
 
@@ -927,7 +914,7 @@ $$
 \boxed{
 \delta\mathbf J_C =
 (I-\zeta_C\mathcal R_{M,\ast})^{-1}
-\delta\mathbf J_0.
+\delta\mathbf f.
 }
 $$
 
@@ -942,16 +929,16 @@ Then the inverse has the Neumann expansion
 $$
 \boxed{
 \delta\mathbf J_C =
-\delta\mathbf J_0 +
-\zeta_C\mathcal R_{M,\ast}\delta\mathbf J_0 +
-(\zeta_C\mathcal R_{M,\ast})^2\delta\mathbf J_0 +
+\delta\mathbf f +
+\zeta_C\mathcal R_{M,\ast}\delta\mathbf f +
+(\zeta_C\mathcal R_{M,\ast})^2\delta\mathbf f +
 \cdots.
 }
 $$
 
 Each term is another traversal of the frozen read-back loop.
 
-If $\mathcal R_{M,\ast}\psi_a=r_a\psi_a$ and $\delta\mathbf J_0$ is resolved in the same mode, define
+For the self-adjoint candidate, let $\mathcal R_{M,\ast}\psi_a=r_a\psi_a$ and resolve the probe into the same orthonormal eigenbasis. Define
 
 $$
 \boxed{
@@ -964,7 +951,7 @@ Then
 $$
 \boxed{
 \delta J_a =
-\frac{\delta J_{0a}}{1-\beta_a}.
+\frac{\delta f_a}{1-\beta_a}.
 }
 $$
 
@@ -984,7 +971,7 @@ $$
 \beta_a<0,
 $$
 
-it suppresses or redirects it in the linear basis.
+the magnitude of that modal response is reduced.
 
 As
 
@@ -992,7 +979,7 @@ $$
 \beta_a\to1^-,
 $$
 
-the frozen linear response becomes large. At
+the response to a fixed nonzero probe component grows. At
 
 $$
 \beta_a=1,
@@ -1000,59 +987,55 @@ $$
 
 the linear closure is singular and nonlinear saturation, geometry change, time dependence, or another branch must resolve the response.
 
-This is the kinetic threshold of the zero-background-current or frozen $K$ diagnostic. It does not by itself say that the identity’s continuation operator has lost positivity, that another attractor basin has formed, or that the current organization has changed identity.
+This is the singular threshold for the frozen current equation. The
+continuation stiffness and the existence of an attracting basin require
+separate structural and dynamical tests.
 
-Around an established read-back current $j_{\ast}\neq0$, the tensor contributes at first order:
+When the metric and retained state are allowed to respond, work in a fixed local representation of their bundles. Around an established current $j_{\ast}\neq0$, the physical read-back one-form contributes to the tensor at first order,
 
 $$
-D_jK\big|_{\ast}[\delta j] =
+\delta K^{(j)} =
 \zeta_C
 \left(
-j_{\ast}\otimes\delta j +
-\delta j\otimes j_{\ast}
+j_{\ast}^{\flat_h}\otimes\delta j^{\flat_h} +
+\delta j^{\flat_h}\otimes j_{\ast}^{\flat_h}
 \right).
 $$
 
-Since $\delta j=\mathcal R_{M,\ast}\delta\mathbf J_C$, this creates another feedback path through $K$, the induced metric, and the part of the current law collected in $\mathbf J_0$. Write the complete first-order closure schematically as
+Here $j^{\flat_h}=h^\flat j$ is the physical one-form entering $K$. Write $z$ for the branch variables determined together with current, including $K$, $h$, $h_M$ and the declared retained inputs as applicable. Denote the read-back law in retained one-form coordinates by $\mathfrak R_M^{(M)}(z;\mathbf J_C)$. Its full variation in those coordinates is
 
 $$
 \boxed{
-(I-\mathcal B_{\mathrm{rb},\ast}^{\mathrm{eff}})
-\delta\mathbf J_C =
-\delta\mathbf J_{\mathrm{ext}},
+\delta j_M^\flat =
+D_J\mathfrak R_M^{(M)}[\delta\mathbf J_C]
++D_z\mathfrak R_M^{(M)}[\delta z].
 }
 $$
 
-with
+Differentiating $j^{\flat_h}=\mathsf I_{h\to h_M}^{-1}j_M^\flat$ also differentiates the inverse identification. The same rule applies to the transported baseline current. Let $G(\mathbf J_C,z)=\mathbf J_0(z)+\zeta_C\mathfrak R_M^{(M)}(z;\mathbf J_C)$ and let $E(\mathbf J_C,z)=0$ denote the constitutive equations for $z$ on a specified instantaneous branch. At fixed field and control parameters, the response to the probe is governed by the coupled derivative
 
 $$
-\begin{aligned}
-\mathcal B_{\mathrm{rb},\ast}^{\mathrm{eff}}
-={}&
-\zeta_C\mathcal R_{M,\ast}
-\\
-&+
-D_KJ_0\big|_{\ast}
-\circ
-D_jK\big|_{\ast}
-\circ
-\mathcal R_{M,\ast} +
-\mathcal B_{g,\ast} +
-\cdots .
-\end{aligned}
+\begin{pmatrix}
+I-G_J & -G_z\\
+E_J & E_z
+\end{pmatrix}_{\ast}
+\begin{pmatrix}\delta\mathbf J_C\\ \delta z\end{pmatrix}
+=
+\begin{pmatrix}\delta\mathbf f\\ 0\end{pmatrix}.
 $$
 
-Here $\mathcal B_{g,\ast}$ collects the first-order metric response and the omitted terms collect any other declared constitutive dependence. The full established-current threshold is
+Assume the derivatives are defined on the declared branch spaces and $E_z$ has a bounded inverse there. Eliminating $\delta z$ gives the reduced current equation
 
 $$
-1\in
-\mathrm{Spec}
-\left(
-\mathcal B_{\mathrm{rb},\ast}^{\mathrm{eff}}
-\right),
+\boxed{
+(I-\mathcal B_{\mathrm{rb},\ast}^{\mathrm{eff}})\delta\mathbf J_C=\delta\mathbf f,
+\qquad
+\mathcal B_{\mathrm{rb},\ast}^{\mathrm{eff}}=
+\left(G_J-G_z E_z^{-1}E_J\right)_{\ast}.
+}
 $$
 
-not necessarily $\beta_a=1$. This strengthens the order distinction developed later: an already formed current axis changes the effective loop gain at first order, while a new axis enters $K$ only at second order around $j_{\ast}=0$.
+Under that assumption the coupled derivative loses invertibility exactly when $1\in\mathrm{Spec}(\mathcal B_{\mathrm{rb},\ast}^{\mathrm{eff}})$. If the auxiliary equations cannot be solved this way, local linear solvability must be tested on the full coupled derivative. Either test concerns the instantaneous constitutive equations. Temporal growth requires an evolution law.
 
 The distinction is central:
 
@@ -1078,9 +1061,9 @@ This is the first form of cultivation the reconstructed current reveals: **kinet
 
 ---
 
-# 6. Flow Writes What Will Be Retained
+# 6. When Flow Writes into Retained Coherence
 
-Read-back alone would make retained geometry a fixed controller. Reflexive participation requires the return path.
+For read-back to close a reflexive loop, the resulting current must be able to change what will be read later. Projecting the continuity equation gives a test for this return path.
 
 Let
 
@@ -1161,7 +1144,7 @@ D_t^{\mathrm{vol}}(PC) =
 P D_t^{\mathrm{vol}}C.
 $$
 
-The measure-valued continuity law gives
+On a fixed spatial domain with evolving metric, the source-free measure-valued continuity law gives
 
 $$
 D_t^{\mathrm{vol}}C =
@@ -1178,7 +1161,7 @@ D_t^{\mathrm{vol}}C_M^{(\Delta)} =
 }
 $$
 
-With a retained source or boundary exchange term $S_{\mathrm{coh}}$, it becomes
+With a bulk source $S_{\mathrm{coh}}$ per unit induced volume, it becomes
 
 $$
 \boxed{
@@ -1189,9 +1172,9 @@ P_M^{(\Delta)}S_{\mathrm{coh}} +
 }
 $$
 
-The two internal terms describe two different kinds of write-back.
+The two internal terms give a test for spatial write-back. Their sum is the instantaneous covariant change due to redistribution and projector transport. Either contribution may vanish, and the two can cancel.
 
-## Current changes retained amplitudes
+## Writing retained amplitudes
 
 The term
 
@@ -1199,18 +1182,23 @@ $$
 -P_M^{(\Delta)}\nabla\cdot J_C
 $$
 
-projects current redistribution into the retained sector. It changes how much coherence occupies the modes already classified as slow.
+projects current redistribution into the broad spatial sector. A nonzero projection changes retained amplitudes on fixed geometry.
 
-Under fixed geometry and no-flux boundary conditions, the coefficient of a retained scalar mode $\phi_m$ changes through
+On fixed geometry, the current contribution to the coefficient of a retained scalar mode $\phi_m$ satisfies
 
 $$
 \langle\phi_m,-\nabla\cdot J_C\rangle =
-\langle d\phi_m,J_C^\flat\rangle.
+\langle d\phi_m,J_C^\flat\rangle
+-\int_{\partial\Sigma}\phi_m\,h(J_C,n)\,dS_h,
 $$
 
-Thus current writes a retained mode when its divergence has the corresponding low-sector projection. Repeated activity does not become memory merely because it is repeated; it becomes retained when its cumulative redistribution enters a mode whose subsequent relaxation is slow enough to persist.
+where $n$ is the outward unit normal. The boundary term vanishes under no-flux conditions. With boundary exchange it already accounts for the normal current. A bulk source contributes the separate term $\langle\phi_m,S_{\mathrm{coh}}\rangle$.
 
-## Current changes the basis of retention
+A current can activate read-back while leaving every scalar retained coefficient unchanged. For example, take a constant current on a flat periodic domain in the frozen, driven diagnostic of Section 5. Its divergence vanishes. If the read-back operator has nonzero response on that current, $j^\flat=\mathcal R_M\mathbf J_C\ne0$, yet the source-free continuity law gives $\partial_t C=0$. With fixed geometry and cutoff the projector is constant, so $\partial_t C_M^{(\Delta)}=0$ as well.
+
+For activity to leave a dynamical trace over a chosen observation interval, its cumulative write must reach a component that persists over that interval. Projecting onto a broad spatial mode establishes only the spatial part of this test.
+
+## Changes in the retained subspace
 
 The term
 
@@ -1220,14 +1208,9 @@ $$
 
 has a different meaning. Since $P_M^{(\Delta)}$ depends on the induced geometry, present participation can change the very modes classified as spatially retained. The corresponding tangent-space statement uses $D_t^{\mathcal H}P_{M,u}$ in the write equation for $u_M^{(\mathrm{dyn})}$.
 
-Retention is therefore not only a vector of coefficients in a permanent basis. Participation can:
+A retained subspace can rotate as the geometry changes. Its projector measures changes of the subspace itself and is invariant under a choice of basis within it. A sharp cutoff can also reclassify a mode as its eigenvalue crosses the cutoff.
 
-- rotate the retained basis;
-- mix formerly distinct modes;
-- move a mode into or out of the retained cluster;
-- change the spatial or structural form of what can persist.
-
-When a retained cluster is spectrally isolated, choose the unitary transport $U_t:\mathcal H_t\to\mathcal H_0$ inherited from the continuation paper and define
+On an interval where the selected cluster stays separated from the rest of the spectrum and the transported resolvent is differentiable, choose the unitary transport $U_t:\mathcal H_t\to\mathcal H_0$ inherited from the continuation paper and define
 
 $$
 \overline{\mathscr S}(t) =
@@ -1239,7 +1222,7 @@ U_t\mathscr S(t)U_t^{-1},
 (z-\overline{\mathscr S}(t))^{-1}dz.
 $$
 
-Here $\mathscr S$ is the declared spatial or dynamical spectral operator and $\Gamma$ encloses the retained cluster. Differentiating on the fixed Hilbert space gives
+Here $\mathscr S$ is the spatial operator or the self-adjoint relaxation representative. The same contour $\Gamma$ must enclose the selected cluster throughout the interval. Differentiating on the fixed Hilbert space gives
 
 $$
 \boxed{
@@ -1253,7 +1236,7 @@ $$
 }
 $$
 
-and the physical derivative is
+and transport back to the instantaneous Hilbert space gives
 
 $$
 \boxed{
@@ -1264,21 +1247,17 @@ U_t.
 }
 $$
 
-For the field-level write law, this Hilbert-bundle derivative is converted to
-$\mathcal D_t^{\mathrm{write}}P_M$ by the volume-connection commutator above.
-The formula fails to remain regular if the spectral gap closes, precisely when
-the identity of the retained sector itself is changing. A bare
-$\partial_tP_M$ is not used across changing scalar or one-form Hilbert spaces.
+For the field-level write law, the volume-connection commutator above converts this derivative to $\mathcal D_t^{\mathrm{write}}P_M$. For the dynamical projector on coherence perturbations, the conjugation $P_{M,u}=T_\ast^{-1}\widetilde P_M T_\ast$ in Section 4.1 must also be differentiated, including the variation of $T_\ast$. At a cutoff crossing, the projector selected by the fixed threshold may jump. The smooth cluster derivative applies on intervals of unchanged spectral membership.
 
 ## Retention can weaken without erasing history
 
-Suppose a stable retained dynamical mode has relaxation rate
+The rate cutoff can select an empty sector on the admissible tangent space. In that case $P_{M,u}=0$ and the dynamical construction supplies no retained perturbation at the chosen horizon. Suppose instead that the selected sector contains an excited, stable mode of relaxation rate
 
 $$
 \gamma_m>0.
 $$
 
-In the absence of continuing forcing and basis drift, its amplitude obeys locally
+On the frozen linear gradient-flow branch, in the absence of continuing forcing and basis drift, its amplitude obeys
 
 $$
 \dot m_m=-\gamma_m m_m,
@@ -1293,9 +1272,7 @@ m_m(t_0)e^{-\gamma_m(t-t_0)}.
 }
 $$
 
-A slow mode is slow, not necessarily permanent.
-
-If $\gamma_m=0$, the mode is neutral or invariant under the approximation and does not decay. If $\gamma_m$ is small, it carries long-lived history. If later participation changes the basis, the old mode may be redistributed even without simple amplitude decay.
+Over an observation interval of duration $H$, the surviving fraction is $e^{-\gamma_m H}$. For $\gamma_m H\ll1$ appreciable amplitude can persist. A zero rate gives a neutral mode in this linear approximation. A later change of the basis can redistribute the original perturbation across the new modes.
 
 This gives three native routes by which an earlier cultivation can weaken:
 
@@ -1311,7 +1288,7 @@ This distinction repairs an ambiguity in the later language of learning as non-r
 
 # 7. From Kinetic Reuse to Structural Cultivation
 
-The reconstructed loop now contains two different ways that prior formation changes later becoming.
+The reconstruction identifies two ways in which prior formation can affect later continuation.
 
 The first has already appeared in the current closure. Read-back gain $\beta_a$ changes the immediate amount of current enacted through an existing mode.
 
@@ -1332,7 +1309,7 @@ $$
 
 recurrent read-back can change the geometry that defines both later current and the continuation operator.
 
-## 7.1 The tensor order creates a natural temporal separation
+## 7.1 Linear current response and quadratic tensor response
 
 Suppose the system begins near a state with
 
@@ -1358,7 +1335,7 @@ $$
 j\otimes j=O(\varepsilon^2).
 $$
 
-Thus an ecology can use a continuation before that use significantly restructures the ecology.
+These estimates compare amplitudes at the same instant. An active response can affect the current at first order while its direct contribution through $j\otimes j$ is of second order. Other changes in $C$ or geometry can already enter at first order.
 
 Once an established read-back current exists,
 
@@ -1374,21 +1351,19 @@ j_{\ast}\otimes\delta j +
 \delta j\otimes j_{\ast},
 $$
 
-which is first order. Existing cultivated structure is therefore more sensitive to modification than a new structural axis is to creation from an inactive state.
-
-This is not a universal timescale theorem, because coefficients and metric response still matter. It is a robust order distinction inherited from the linear and quadratic appearances of $j$.
+which can transmit a first-order change in the tensor to the metric. Both the size and the sign of the resulting effect on a continuation depend on the constitutive response. The duration of any inscription requires an evolution law and an estimate of persistence after the current changes or ceases.
 
 ## 7.2 Read-back gain itself is cultivated
 
-The operator $\mathcal R_M$ depends on the retained state and geometry. For a simple normalized eigenmode
+The operator $\mathcal R_M$ depends on the retained state and geometry. Consider a differentiable family on a regular branch with constant $\zeta_C$, transported to a fixed Hilbert space. For the passive self-adjoint candidate, let $q_a$ be a normalized eigenmode with simple isolated eigenvalue
 
 $$
 \mathcal R_Mq_a=r_aq_a,
 \qquad
-\beta_a=\zeta_Cr_a,
+\beta_a=\zeta_Cr_a.
 $$
 
-transport the changing Hilbert structure to a fixed reference representation. The eigenvalue derivative is then schematically
+The gain derivative is
 
 $$
 \boxed{
@@ -1398,7 +1373,16 @@ $$
 }
 $$
 
-And
+For a non-normal response, take a simple isolated eigenvalue of algebraic multiplicity one. Let $q_a$ be its right eigenvector and $p_a$ a left eigenvector, normalized by $\langle p_a,q_a\rangle=1$. Differentiating the eigenvalue equation and pairing with $p_a$ gives
+
+$$
+\boxed{
+\dot\beta_a =
+\zeta_C\langle p_a,(D_t\mathcal R_M)q_a\rangle.
+}
+$$
+
+The distinction between the two eigenvectors matters even for finite-dimensional response matrices (Greenbaum, Li and Overton, 2020). Along a declared differentiable constitutive branch,
 
 $$
 D_t\mathcal R_M =
@@ -1407,29 +1391,32 @@ D_h\mathcal R_M[\dot h] +
 \cdots.
 $$
 
-Since $D_t\mathcal T_M$ is supplied by current redistribution, relaxation, and transported basis drift, present activity changes its own future read-back gain.
+Current redistribution and motion of the retained subspace can change the future gain if they change $\mathcal R_M$ and the derivative has a nonzero matrix element in the indicated eigenvectors. Even a changing operator can leave a particular gain fixed.
 
-The sign is not fixed.
+A real modal gain may increase under compatible use or decrease during relaxation. Competing participation may redistribute the retained geometry and suppress the old mode. Geometry can also rotate the read-back basis while leaving its eigenvalues fixed.
 
-Compatible use may increase $\beta_a$. Non-use and relaxation may decrease it. Competing participation may redistribute the retained geometry and suppress the old mode. Geometry can rotate the read-back basis rather than merely strengthen or weaken one coefficient.
-
-Kinetic cultivation is therefore not a universal reinforcement rule. It is the slow change of current accessibility through the read-back relation.
+Kinetic cultivation describes this change in current accessibility. Its rate depends on how quickly the retained inputs and their response evolve.
 
 ## 7.3 Structural cultivation moves the continuation spectrum
 
-In the linear reconstruction regime,
+In the linear reconstruction regime, express the read-back law in the
+physical one-form coordinates entering $K$. With the identification of
+Section 4.2, its operator is
+$\mathcal R_M^{(h)}=\mathsf I_{h\to h_M}^{-1}\mathcal R_M\mathsf I_{h\to h_M}$.
+Then
 
 $$
-j=\mathcal R_MJ_C.
+j^{\flat_h}=\mathcal R_M^{(h)}J_C^{\flat_h}.
 $$
 
-Differentiate:
+In a fixed local representation, $D_t\mathcal R_M^{(h)}$ includes the changing
+identifications. The product rule gives
 
 $$
 \boxed{
-D_t j =
-(D_t\mathcal R_M) J_C +
-\mathcal R_M D_tJ_C.
+D_t j^{\flat_h} =
+(D_t\mathcal R_M^{(h)}) J_C^{\flat_h} +
+\mathcal R_M^{(h)} D_tJ_C^{\flat_h}.
 }
 $$
 
@@ -1440,8 +1427,8 @@ $$
 D_t K^{(j)} =
 \zeta_C
 \left(
-(D_tj)\otimes j +
-j\otimes(D_tj)
+(D_tj^{\flat_h})\otimes j^{\flat_h} +
+j^{\flat_h}\otimes(D_tj^{\flat_h})
 \right).
 }
 $$
@@ -1471,7 +1458,7 @@ $$
 }
 $$
 
-The full slow structural route is therefore
+Along a reduced branch on which these derivatives exist, a possible route for structural change is
 
 $$
 \boxed{
@@ -1493,9 +1480,11 @@ g
 }
 $$
 
-This is **structural cultivation**: present participation changes not merely how readily an existing continuation is enacted, but the local geometry of what can coherently become next.
+**Structural cultivation** occurs when present participation changes the local geometry of later continuation. Each arrow requires a nonzero response in the relevant direction for a change to propagate along the entire route.
 
-Because $g[K]$ remains constitutively incomplete, RC does not yet determine whether a given recurrent current must harden, soften, or rotate a continuation mode. The reconstruction locates the mechanism and the variables whose signs matter. It does not manufacture a universal reinforcement law.
+On the general continuum branch, the derivative of the metric law $g[K]$
+is still unspecified. A realization must supply it to determine whether a
+given recurrent current hardens, softens, or rotates a continuation mode.
 
 ## 7.4 Direction of flow and structural axis are different
 
@@ -1512,7 +1501,7 @@ $$
 j\otimes j.
 $$
 
-The equations therefore distinguish present direction from retained structural axis.
+The instantaneous tensor therefore encodes a structural axis. For a response linear in the driving current at fixed retained inputs, reversing that current also reverses $j$. Persistence of the axis after use depends on the retained-state and metric dynamics.
 
 A route used repeatedly in both directions can remain structurally important. Reversing current does not automatically erase the pathway. Weakening generally requires relaxation, redistribution into other modes, change of geometry, or loss of the slow classification.
 
@@ -1552,7 +1541,7 @@ $$
 \Delta\mathcal T_M\neq0.
 $$
 
-Later kinetic accessibility changes,
+Later kinetic accessibility changes. For example, a tracked gain may satisfy
 
 $$
 \Delta\beta_a\neq0,
@@ -1564,21 +1553,19 @@ $$
 \Delta\alpha_n\neq0,
 $$
 
-while identity-breaking directions remain restoring:
+while relevant directions of the tracked equilibrium remain restoring,
 
 $$
 \alpha_n>0
 $$
 
-on the relevant identity boundary.
-
-The identity continues, but the same later event no longer encounters the same ecology. Learning, habituation, route reinforcement, sensitization, role stabilization, and forgetting belong here only when a concrete domain mapping supports the relation.
+at that equilibrium. To classify this as plasticity of the *same* identity, the associated spatial basin must also retain its attraction, invariance, and reflexive closure. Learning, habituation, route reinforcement, sensitization, role stabilization, and forgetting belong here only when a concrete domain mapping supports the relation.
 
 Plasticity need not be permanent. A retained mode can relax, be counter-written, or leave the slow basis.
 
 ## Formative participation
 
-Slow structural drift reaches
+A tracked structural mode becomes marginal when its stiffness reaches
 
 $$
 \boxed{
@@ -1586,9 +1573,9 @@ $$
 }
 $$
 
-The present organization loses local restoring adequacy along continuation $u_n$. Under the positive-mobility gradient-flow closure, the associated relaxation rate also approaches zero, producing critical slowing before instability.
+At this point the quadratic restoring curvature vanishes along $u_n$. On the conserved-density gradient-flow branch, a stiffness approaching zero from above gives critical slowing under the companion paper's assumptions on the density map and mobility on the relevant spectral subspace.
 
-If $\alpha_n$ becomes negative, nonlinear reorganization follows. The result may be another realization of the same identity, a phase change, relocation, merge, split, dissolution, or another topology of continuation. A structural threshold is formative because it changes what organization can coherently continue, not because every such event creates another basin.
+On that branch, negative constrained curvature gives a linearly growing component for perturbations with a projection onto the unstable dynamical subspace. An exact unperturbed equilibrium remains a solution. If a trajectory leaves its neighborhood, the nonlinear dynamics determine whether that departure leads to a different realization of the same identity, a phase change, relocation, merge, split, or dissolution.
 
 The distinction among the three regimes is therefore one of participatory depth:
 
@@ -1646,9 +1633,9 @@ $$
 }
 $$
 
-Here the present identity loses restoring curvature along one structural continuation.
+Here the reduced equilibrium has zero quadratic restoring curvature along one admissible field variation.
 
-The later RC spark theorem concerns another condition. If the nonlinear resolution changes the number of spatial attractor minima, the transition must pass through
+The spatial test in the RC spark theorem concerns an interior birth of minima. Consider a smooth family on a fixed compact boundaryless domain, or a family with the relevant critical points confined to a compact interior region and no critical points entering or leaving through its boundary. Nondegenerate critical points continue locally with the same index. For the number of interior minima to change, the family must therefore pass through a point satisfying
 
 $$
 \boxed{
@@ -1658,17 +1645,18 @@ $$
 }
 $$
 
-The three events can be related without being identified:
+If an interior minimum enters through a boundary, its Hessian can remain positive throughout the crossing. Applying the interior test to an RC basin also requires the model's correspondence between spatial minima and attracting, invariant basins of the current dynamics.
+
+One possible relation among the three events is
 
 $$
 \boxed{
+\begin{gathered}
 \text{read-back closure marginality}
-\longrightarrow
-\text{slow structural writing}
-\longrightarrow
-\text{continuation marginality}
-\longrightarrow
-\text{basin birth, conditionally}.
+\longrightarrow \text{structural writing}\\
+\longrightarrow \text{continuation marginality}
+\longrightarrow \text{basin birth, conditionally}.
+\end{gathered}
 }
 $$
 
@@ -1724,13 +1712,13 @@ up to coupling normalization: every present coherence current is treated as read
 
 That identification may be adequate for a scale-transfer derivation in which the distinction is not being studied. It should not be used retroactively as a derivation that ordinary activity and activity-through-retention are always identical.
 
-FRC also provides a second direction of retention. Slow variation can occur not only through physical-space continuations but through redistribution across scale. A future extension can construct a scale-resolved read-back operator on the position–scale manifold. The present paper does not need that extension to close ordinary RC read-back.
+FRC also provides a second direction in which a trace could persist, through redistribution across scale. A scale-resolved read-back operator would require a separate construction on the position–scale manifold. The candidate in this paper acts on a spatial slice.
 
 ---
 
 # 11. A Trace Can Exist Without Being Read
 
-The companion draft *The Ant Colony as an Ecology of Participation* supplies a useful realization boundary because it separates retained medium from current activity without requiring a central controller.
+The August 2026 ant-colony companion illustrates the difference between a retained medium and the activity that reuses it. It interprets pheromone deposition and trail following as an instance of this relation. An ant-specific operator or spectrum would require a separate model. [*The Ant Colony as an Ecology of Participation*](https://github.com/urosj/reflexive-coherence-agentic-ecology/blob/main/papers/2026-08-AntColonyAsEcologyOfParticipation.md)
 
 A pheromone trail may remain while no ant traverses it:
 
@@ -1750,7 +1738,7 @@ $$
 J_C\neq0,
 $$
 
-and aligns with the retained route geometry, the read-back relation becomes active:
+and has a component on which the retained route geometry gives nonzero response, read-back becomes active in the linear candidate:
 
 $$
 j=\mathcal R_MJ_C.
@@ -1758,20 +1746,20 @@ $$
 
 Repeated use can write into the retained sector. Non-use can permit relaxation. Other traffic can redistribute the trace. Changed geometry can make a formerly retained route cease to be a slow or compatible continuation.
 
-The example does not prove that pheromone concentration is literally one RC mode, nor that every ant-colony relation uses this exact operator. It supplies a boundary that the core reconstruction must respect:
+The trail example illustrates four conditions for interpreting the candidate in a concrete ecology.
 
 - retained history can exist without present read-back;
 - activity can occur without strong support from retained history;
 - compatible reuse can change later accessibility;
 - a cultivated bias can weaken without undoing the fact that it once formed.
 
-The same distinction can later be tested against role migration, nest architecture, developmental organization, trophallactic circulation, production pathways, resource regimes, and other ecologies. Those mappings belong to the participation-ecology investigation. The core relation established here is substrate-independent.
+The same distinction can later be tested against role migration, nest architecture, developmental organization, trophallactic circulation, production pathways, resource regimes, and other ecologies. Each mapping requires evidence for what persists, how activity reads it, and how use changes its later effect.
 
 ---
 
 # 12. Unfolding, Capacity, and Cultivation
 
-The continuation paper gave the three simultaneous aspects of becoming an initial mathematical form. Read-back now closes them more fully.
+The continuation paper gave the three simultaneous aspects of becoming an initial mathematical form. The read-back reconstruction specifies how they can be related when the constitutive response and write path are active.
 
 ## Unfolding
 
@@ -1801,7 +1789,7 @@ $$
 \boxed{\lbrace{}\gamma_n\rbrace{}}
 $$
 
-describes how those continuations respond through current mobility.
+describes decay or growth on the conserved-density gradient-flow branch.
 
 The read-back spectrum
 
@@ -1809,7 +1797,7 @@ $$
 \boxed{\lbrace{}\beta_a\rbrace{}}
 $$
 
-describes how retained formation supports or inhibits enactment of present current modes.
+describes how retained formation supports or inhibits enactment of present current modes in the frozen explicit-current diagnostic.
 
 Finite attractor basins describe nonlinear continuations already formed beyond the local spectrum.
 
@@ -1841,7 +1829,7 @@ $$
 }
 $$
 
-It is not an objective selected outside RC. Present unfolding enters retained formation, retained formation returns through read-back, and the returned current changes later continuation.
+When the projected write changes retained formation and the read-back response depends on that change, present activity can alter the conditions encountered by later activity.
 
 The triplet therefore organizes the analytical handoff as
 
@@ -1870,7 +1858,10 @@ Read-back makes the meaning of participation exact enough to carry forward:
 
 The coherence-only reduction did not simply eliminate the fast–slow loop of ROM. It compressed the slow state into coherence and left the return relation unfinished.
 
-[*The Continuation Spectrum*](./2026-08-TheContinuationSpectrum.md) supplied the missing account of retention. A formed identity carries a local spectrum of possible next continuations. On its conserved-density gradient-flow branch, some of those continuations are fast, others slow, and some critically slow as structural marginality approaches. The slow sector can therefore remain constitutive of later identity without being introduced as another primitive field.
+[*The Continuation Spectrum*](./2026-08-TheContinuationSpectrum.md) gives a
+test for temporal retention around an interior constrained equilibrium. A
+perturbation carries a trace over a chosen interval when it excites a mode
+that persists on that interval. Both its decay rate and its amplitude matter.
 
 But a slow continuation is not yet participatory merely because it persists.
 
@@ -1887,7 +1878,7 @@ $$
 }
 $$
 
-Its zero-background-current or frozen $K$ linear diagnostic is
+At fixed retained input and geometry its partial current response is
 
 $$
 \boxed{
@@ -1896,16 +1887,23 @@ $$
 }
 $$
 
-with a mode-selective one-form response as a canonical candidate. This gives a read-back spectrum $\beta_a$ distinct from structural continuation stiffness $\alpha_n$ and temporal relaxation $\gamma_n$. The distinction is analytical rather than a claim that all three belong to one generator: $\gamma_n$ and $\beta_a$ remain branch-specific until a unified current closure is derived.
+with a mode-selective one-form operator as one candidate. The modal gain
+$\beta_a$ determines the amplification of a current probe. The stiffness $\alpha_n$
+measures structural curvature, and $\gamma_n$ measures temporal relaxation
+on the conserved-density gradient-flow branch.
 
-Under those diagnostic assumptions, the inherited current law closes as
+With the background field, tensor, and metrics frozen, the response to an
+additive probe $\delta\mathbf f$ in the retained one-form space obeys
 
 $$
-(I-\zeta_C\mathcal R_{M,\ast})\delta J_C^\flat =
-\delta J_0^\flat,
+(I-\zeta_C\mathcal R_{M,\ast})\delta\mathbf J_C =
+\delta\mathbf f.
 $$
 
-while an established current uses the full effective operator $\mathcal B_{\mathrm{rb},\ast}^{\mathrm{eff}}$. Measure-valued continuity supplies the field-level write path
+With responsive geometry, local solvability depends on the coupled
+constitutive equations. A current-only threshold follows when the auxiliary
+linearized equations can be solved for their variations. Measure-valued
+continuity gives a separate, exact test for the spatial write
 
 $$
 D_t^{\mathrm{vol}}C_M^{(\Delta)} =
@@ -1913,31 +1911,33 @@ D_t^{\mathrm{vol}}C_M^{(\Delta)} =
 (\mathcal D_t^{\mathrm{write}}P_M^{(\Delta)})C,
 $$
 
-showing how present enactment changes both retained amplitudes and the basis of retention itself.
+where projected redistribution and motion of the projector can each contribute.
+Even a brief write can leave a trace if the change it produces persists over
+the interval of interest. Fixed geometry, a fixed cutoff, and a divergence-free current give zero on
+the right even when retained structure modulates that current.
 
-Because $j$ enters current linearly and geometry quadratically, the same loop distinguishes immediate reuse from slower inscription. A continuation can become easy to enact before the identity’s possibility landscape is substantially changed. Repeated read-back can then change $K$, geometry, and continuation stiffness. Existing cultivated structure can relax, be counter-written, or be reclassified as the spectral basis moves.
+Near zero read-back current the direct contribution to flow is first order
+in amplitude and the contribution $j\otimes j$ is second order. Around an
+established current even the tensor can respond at first order. Predicting
+the duration or sign of structural cultivation requires the metric and
+evolution laws of the realization.
 
-The result is neither permanent memory nor inevitable reinforcement. It is a formed read/write relation:
+When a retained trace modulates current, the current writes into retention,
+and that change affects a later response, the read/write loop closes:
 
 $$
 \boxed{
-\text{present activity}
-\longrightarrow
-\text{retained continuation}
-\longrightarrow
-\text{read-back}
-\longrightarrow
-\text{changed present activity}
-\longrightarrow
-\text{changed future continuation}.
+\begin{gathered}
+\text{retained continuation}\longrightarrow\text{modulated current}\\
+\longrightarrow\text{lasting write}\longrightarrow\text{changed later response}.
+\end{gathered}
 }
 $$
 
-The central proposition can be stated in words:
-
-> **What remains of prior participation returns through present activity; by returning, it changes that activity; and the changed activity reforms what will remain.**
-
-This closes the core mechanism needed before plural ecology can be investigated. The next question is no longer how one continuation becomes retained and read. It is what happens when several cultivated continuations, identities, and read-back geometries become mutually consequential through one ecology.
+This gives participation ecology a concrete question for each realization.
+Which trace changes present flow, which part of that flow writes into
+retention, and what difference does that write make when the trace is next
+read?
 
 ---
 
@@ -1957,11 +1957,11 @@ Section 2 contains the developmental argument. This appendix records only its so
 
 # Appendix B: Frozen Linear Current Closure
 
-Let $H_1=L^2(\Omega^1(\Sigma),h_M)$, and suppose $\mathcal R_{M,\ast}:H_1\to H_1$ is bounded. Here $\delta\mathbf J_C=\mathsf I_{h_{\ast}\to h_{M,\ast}}\delta J_C^\flat$, with the frozen metric identification absorbed into $\mathcal R_{M,\ast}$. Freeze $C_{\ast}$, $h_{\ast}$, $K_{\ast}$, and $\mathcal R_{M,\ast}$, and either take $j_{\ast}=0$ or impose $\delta K^{(j)}=0$. The first-order inherited current equation is
+Let $H_1=L^2(\Omega^1(\Sigma),h_M)$, and suppose $\mathcal R_{M,\ast}:H_1\to H_1$ is bounded. Hold $C$, the retained inputs, $h$, $h_M$, and $K$ fixed as in Section 5. Then $\delta\mathbf J_C=\mathsf I_{h_{\ast}\to h_{M,\ast}}\delta J_C^\flat$ and $\delta\mathbf J_0=0$. For an additive probe $\mathbf f\in H_1$ with background value zero, the first-order current equation is
 
 $$
 \delta\mathbf J_C =
-\delta\mathbf J_0 +
+\delta\mathbf f +
 \zeta_C\mathcal R_{M,\ast}\delta\mathbf J_C.
 $$
 
@@ -1969,7 +1969,7 @@ Therefore
 
 $$
 (I-\zeta_C\mathcal R_{M,\ast})\delta\mathbf J_C =
-\delta\mathbf J_0.
+\delta\mathbf f.
 $$
 
 If
@@ -1992,7 +1992,7 @@ $$
 (\zeta_C\mathcal R_{M,\ast})^n.
 $$
 
-For a self-adjoint eigenmode $\psi_a$,
+For an eigenmode $\psi_a$ of the self-adjoint candidate,
 
 $$
 \mathcal R_{M,\ast}\psi_a=r_a\psi_a,
@@ -2002,7 +2002,7 @@ and
 
 $$
 \delta J_a =
-\frac{\delta J_{0a}}{1-\zeta_Cr_a}.
+\frac{\delta f_a}{1-\zeta_Cr_a}.
 $$
 
 The linear closure becomes singular when
@@ -2011,28 +2011,7 @@ $$
 \zeta_Cr_a=1.
 $$
 
-This is a failure of the zero-background-current or frozen $K$ response, not by itself a proof of structural or topological re-formation.
-
-For $j_{\ast}\neq0$ with geometric response enabled,
-
-$$
-D_jK\big|_{\ast}[\delta j] =
-\zeta_C
-\left(
-j_{\ast}\otimes\delta j +
-\delta j\otimes j_{\ast}
-\right),
-$$
-
-and the complete first-order equation has the form
-
-$$
-(I-\mathcal B_{\mathrm{rb},\ast}^{\mathrm{eff}})
-\delta\mathbf J_C =
-\delta\mathbf J_{\mathrm{ext}}.
-$$
-
-Its singular threshold belongs to the spectrum of $\mathcal B_{\mathrm{rb},\ast}^{\mathrm{eff}}$, which includes the direct read-back response, the route through $K$, and the induced metric response.
+At this eigenvalue a probe with nonzero component along $\psi_a$ has no solution in the frozen linear model. A zero probe component leaves the response in that direction undetermined. When a smooth constitutive branch allows the retained inputs and metrics to vary, Section 5 gives the corresponding coupled derivative. A bounded inverse of its auxiliary block $E_z$ permits reduction to $I-\mathcal B_{\mathrm{rb},\ast}^{\mathrm{eff}}$.
 
 ---
 
@@ -2116,7 +2095,7 @@ D_t^{\mathcal H}P_M +
 }
 $$
 
-For canonical volume transport, $\Theta_t=\theta_h/2$. This establishes that basis drift is a first-class part of the write path whenever the operator defining retention changes. If the spectral gap closes, the contour cannot be held fixed and the retained sector itself is undergoing reclassification.
+For canonical volume transport, $\Theta_t=\theta_h/2$. A change of spectral operator can leave its selected subspace fixed, in which case $D_t^{\mathcal H}P_M=0$. The contour formula holds on intervals where the same isolated cluster represents the selection and the transported resolvent is differentiable. At a sharp cutoff crossing, one must check the new spectral membership before applying the write equation on the next regular interval.
 
 ---
 
@@ -2142,6 +2121,8 @@ $$
 \mathcal R_M =
 \sum_ar_a|\psi_a\rangle\langle\psi_a|.
 $$
+
+The modes are orthonormal in the retained one-form space. Unequal weights within a degenerate Hodge eigenspace require a splitting specified by retained data.
 
 The simplest isotropic candidate is
 
@@ -2186,18 +2167,18 @@ A general RC read-back law may need non-self-adjoint response to represent delay
 | Continuation stiffness $\alpha_n$ | Inherited from preceding derived paper | Reduced constrained functional; independent of the selected temporal closure |
 | Conserved-density transformation $T_{\ast}$ and relaxation rate $\gamma_n$ | Inherited from preceding derived paper | Specific to the assumed conserved-density gradient-flow branch |
 | $C_M^{(\Delta)}=P_M^{(\Delta)}C$ | State-level retained field | Instantaneous functional of the declared state, geometry, and cutoff |
-| $u_M^{(\mathrm{dyn})}=P_{M,u}(C-C_{\ast})$ | Branch-relative analytical object | Requires a tracked formed branch and its relaxation representation |
+| $u_M^{(\mathrm{dyn})}=P_{M,u}\,\delta C$ | Branch-relative analytical object | First variation tangent to the mass constraint. The chosen rate cutoff can select an empty sector. |
 | $\mathcal T_M=(C_M^{(\Delta)},u_M^{(\mathrm{dyn})})$ | Bookkeeping tuple | Does not make both entries primitive or globally intrinsic state data |
 | $j^\flat=\mathfrak R_M(\mathcal T_M,h;J_C^\flat)$ | Reconstructed class | Lineage and closure contract |
-| $j^\flat=\mathcal R_MJ_C^\flat$ | Reconstructed linear regime | Linearization/frozen slow state |
+| $\delta j^\flat=\mathcal R_M\,\delta J_C^\flat$ | Partial current response | Retained inputs and geometry are held fixed. The corresponding finite relation assumes linearity in current. |
 | Hodge spectral response for $\mathcal R_M$ | Candidate | Canonical covariant one-form construction |
 | $\mathbf J_C^{(M)}=h_M^\flat J_C=\mathsf I_{h\to h_M}J_C^\flat$ | Declared bundle identification | Places the physical current in the retained-geometry Hodge space |
-| $(I-\zeta_C\mathcal R_{M,\ast})\delta J_C^\flat=\delta J_0^\flat$ | Diagnostic derivation | Requires $j_{\ast}=0$ or frozen $K$ and metric |
-| $(I-\mathcal B_{\mathrm{rb},\ast}^{\mathrm{eff}})\delta J_C=\delta J_{\mathrm{ext}}$ | General linearized form | Includes established-current tensor and metric feedback |
+| $(I-\zeta_C\mathcal R_{M,\ast})\delta\mathbf J_C=\delta\mathbf f$ | Driven diagnostic | Prescribed probe at fixed field, retained input, tensor, and metrics |
+| Current-only threshold $1\in\mathrm{Spec}(\mathcal B_{\mathrm{rb},\ast}^{\mathrm{eff}})$ | Conditional reduction | Requires an invertible auxiliary block in the coupled linearization |
 | $D_t^{\mathrm{vol}}C_M^{(\Delta)}=-P_M^{(\Delta)}\nabla\cdot J_C+(\mathcal D_t^{\mathrm{write}}P_M^{(\Delta)})C$ | Derived | Product rule + measure-valued continuity + Hilbert-bundle transport and volume-connection correction |
-| Read-back gain $\beta_a=\zeta_Cr_a$ | Derived in common eigenmode regime | Zero-background-current or frozen $K$ diagnostic |
+| Read-back gain $\beta_a=\zeta_Cr_a$ | Frozen modal diagnostic | An additive probe in this eigenmode has susceptibility $1/(1-\beta_a)$ for $\beta_a\ne1$. |
 | $1\in\mathrm{Spec}(\zeta_C\mathcal R_M)$ | Diagnostic singularity condition | General frozen constitutive threshold; spectral-radius form requires a positive self-adjoint leading mode |
-| Kinetic versus structural cultivation | Interpretive distinction grounded in linear versus quadratic appearances of $j$ | Sections 5–7 |
+| Kinetic versus structural cultivation | Amplitude-order distinction at $j_{\ast}=0$ | A lasting change requires a nonzero write that persists and affects later response. |
 | Elastic/plastic/formative participation | Interpretive classification | Section 8 |
 | Universal reinforcement, universal forgetting, or inevitable spark | Not established | Sign depends on retained and metric closure |
 | Exact nonlinear form of $\mathfrak R_M$ | Open | Not fixed by current RC |
@@ -2212,6 +2193,7 @@ A general RC read-back law may need non-self-adjoint response to represent delay
 # Bibliography
 
 - **Kato, T.** (1995). *Perturbation Theory for Linear Operators* (2nd ed.). Springer.
+- **Greenbaum, A., Li, R.-C., & Overton, M. L.** (2020). First-order perturbation theory for eigenvalues and eigenvectors. *SIAM Review*, 62(2), 463–482. [Article and Theorem 1](https://doi.org/10.1137/19M124784X).
 - **Schwarz, G.** (1995). *Hodge Decomposition: A Method for Solving Boundary Value Problems*. Springer.
 - **Jovanovič, U.** (2025). [*Reflexive Organism Model*](./2025-08-ReflexiveOrganismModel.md).
 - **Jovanovič, U.** (2025). [*Seeds of Life*](./2025-11-SeedsOfLife.md).
@@ -2220,3 +2202,8 @@ A general RC read-back law may need non-self-adjoint response to represent delay
 - **Jovanovič, U.** (2025). [*Reflexive Coherence: A Geometric Theory of Identity, Choice, and Abundance*](./2025-11-RC-IdentityChoiceAbundance.md).
 - **Jovanovič, U.** (2025). [*Fractal Reflexive Coherence*](./2025-11-FractalReflexiveCoherence.md).
 - **Jovanovič, U.** (2026). [*The Continuation Spectrum*](./2026-08-TheContinuationSpectrum.md).
+- **Jovanovič, U.** (2026). [*The Ant Colony as an Ecology of Participation*](https://github.com/urosj/reflexive-coherence-agentic-ecology/blob/main/papers/2026-08-AntColonyAsEcologyOfParticipation.md).
+
+[v3-verification]: https://github.com/urosj/graph-reflexive-coherence/blob/89055aec9357b3263c60047f0bf2fa54c7255039/experiments/2026-08-B1-GR-grc9v3-continuation-readback-verification/README.md
+[v4-candidate]: https://github.com/urosj/graph-reflexive-coherence/blob/89055aec9357b3263c60047f0bf2fa54c7255039/implementation/investigations/grc9v4-constitutive-design/drafts/2026-11-GRC-V4.md#9-constitutive-family-c-derived-c-sector-hodge-response
+[v4-sparks]: https://github.com/urosj/graph-reflexive-coherence/blob/89055aec9357b3263c60047f0bf2fa54c7255039/implementation/phase-9-grcv4/tranche-10/P9-10.6-ReleaseDisposition.md

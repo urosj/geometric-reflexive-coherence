@@ -439,8 +439,8 @@ File: [2026-08-TheContinuationSpectrum.md](2026-08-TheContinuationSpectrum.md)
 
 ### From Formed Identity To Continuation Geometry
 
-The paper treats a formed state as a constrained critical point at fixed total
-coherence. Its constrained second variation defines a local continuation
+The paper studies a positive interior equilibrium on fixed support and at
+fixed total coherence. Its constrained second variation defines a local continuation
 operator whose eigenvectors are admissible directions of deformation and whose
 eigenvalues $\alpha_n$ measure restoring stiffness.
 
@@ -462,7 +462,7 @@ sector without claiming maximum stability or inevitable differentiation.
 The conserved object is written as $C\,dV_{h[C]}$ and transformed to a fixed
 reference density. On an explicitly assumed conserved-density gradient-flow
 branch, mobility and continuation curvature produce relaxation rates
-$\gamma_n$ and a dynamically slow projector.
+$\gamma_n$. The slow projector can be empty at the chosen rate cutoff.
 
 **Contribution:** separates structural accessibility from temporal response and
 repairs the relation between coherence conservation and moving induced volume.
@@ -470,9 +470,10 @@ repairs the relation between coherence conservation and moving induced volume.
 ### Spectral Drift, Accommodation, And Transformation
 
 Along a tracked formed branch, participation can change continuation
-eigenvalues and rotate their basis. A positive gap supplies a conditional local
-accommodation neighborhood. Structural marginality, collapse, and basin birth
-are related but non-identical events.
+eigenvalues and rotate their basis. The implicit-function theorem continues a
+regular equilibrium locally. Identity continuity additionally requires the
+associated attracting, invariant spatial basin to persist. Interior birth of a
+spatial minimum involves a distinct spatial Hessian test.
 
 **Contribution:** locates cultivation as movement of capacity while preserving
 the distinction between deformation, collapse, phase change, and spark.
@@ -517,11 +518,11 @@ keeping its exact nonlinear form and Markov sufficiency open.
 
 ### Current Closure And Read-Back Gain
 
-The zero-background-current or frozen-geometry diagnostic yields an algebraic
-read-back gain $\beta_a$. Established current adds first-order tensor and metric
-feedback through a wider effective operator. The general frozen singularity is
-$1\in\mathrm{Spec}(\zeta_C\mathcal R_M)$, not spectral radius one without
-additional positivity assumptions.
+An additive current probe on a frozen background yields an algebraic read-back
+gain $\beta_a$. With responsive geometry, local solvability depends on the
+coupled derivative. Eliminating its auxiliary variables requires an invertible
+auxiliary block. The frozen singularity occurs at
+$1\in\mathrm{Spec}(\zeta_C\mathcal R_M)$.
 
 **Contribution:** distinguishes kinetic accessibility from structural
 continuation stiffness and from temporal relaxation on the separate
@@ -529,13 +530,13 @@ gradient-flow branch.
 
 ### Flow Writes Retention
 
-Measure-valued continuity produces a volume-covariant write equation. Present
-flow changes retained amplitudes, while operator transport changes the basis of
-what is retained. Retention may also weaken through relaxation, counter-writing,
-or basis drift.
+Measure-valued continuity produces a volume-covariant write equation. Projected
+redistribution and changes in the retained basis can each contribute. On fixed
+geometry a divergence-free current can activate read-back while leaving every
+retained scalar amplitude unchanged.
 
-**Contribution:** closes the read/write relation without making every retained
-trace permanent or every repeated action reinforcing.
+**Contribution:** identifies when modulated flow writes a trace that can affect
+a later response.
 
 ### Cultivation And Participatory Depth
 
