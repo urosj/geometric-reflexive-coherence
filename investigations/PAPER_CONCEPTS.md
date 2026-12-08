@@ -11,6 +11,7 @@ This file is a compressed concept map for the `investigations/` directory.
 | [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md) | How do distance, proper time, and growth emerge from RC? | Basin clocks, hierarchical distance, flux shortcuts, spacetime refinement, FRC extension | Provides the narrative bridge from RC distance to proper time and scale. |
 | [Distances in GRC-v4 (December)](2026-12-GRC-V4-Distances/2026-12-GRC-V4-Distances.md) | Which sites are close by geometry, by flow, or by timed response? | Structural Hodge, occupied-edge paths, accumulated current, sampled intervention response | Computes all three on one admitted graph and exhibits a reversal of the geometric and functional rankings. |
 | [Geometric energy in GRC-v4](2026-12-GRC-V4-Geometric-Energy/2026-12-GRC-V4-Geometric-Energy.md) | What does it cost to maintain a difference between two sites, and where does that cost fall? | Scalar energy, endpoint contrast, local energy budgets, nine-port row readings | Recovers scalar energy from all pairwise Hodge distances and shows how the local allocation changes the largest contrast allowed by per-site budgets. |
+| [Interfaces and contact in GRC9v4](2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md) | When can compatible free ports touch? | Three-site triangle, nearest-site regions, port compatibility, interface gap | For the chosen supports, derives an exact contact test from three Hodge distances and shows contact after one beat with the same two bonds. |
 
 ## Distance in the field and on the graph
 
@@ -38,6 +39,10 @@ January lets current contribute to the field's metric. December follows that fee
 | Recovering scalar energy from all pairwise Hodge distances | [What the full distance table determines](2026-12-GRC-V4-Geometric-Energy/2026-12-GRC-V4-Geometric-Energy.md#2-what-the-full-distance-table-determines) |
 | Energy budgets at individual sites | [Where the energy is assigned](2026-12-GRC-V4-Geometric-Energy/2026-12-GRC-V4-Geometric-Energy.md#3-where-the-energy-is-assigned) |
 | Which nine-port row readings a scalar field can realize | [Directional probes and their costs](2026-12-GRC-V4-Geometric-Energy/2026-12-GRC-V4-Geometric-Energy.md#6-which-row-readings-a-scalar-field-can-realize) |
+| Interface supports and the gap between them | [Where two interfaces meet](2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md#2-where-two-interfaces-meet) |
+| Which free slots can pair on a nine-port graph | [Port compatibility](2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md#3-which-free-ports-can-use-these-interfaces) |
+| Contact between ports whose sites have no common neighbor | [A proposed rule and a four-site example](2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md#appendix-b-contact-without-a-common-neighbor) |
+| Contact and the material available for a new bond | [What a new bond would require](2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md#6-what-a-new-bond-would-require) |
 | Basin-local clocks | [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md) |
 | Hierarchical distances | [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md) |
 | Flux-induced shortcuts | [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md) |
@@ -54,6 +59,7 @@ For a **geometry first pass**:
 2. [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md)
 3. [Distances in GRC-v4](2026-12-GRC-V4-Distances/2026-12-GRC-V4-Distances.md)
 4. [Geometric energy in GRC-v4](2026-12-GRC-V4-Geometric-Energy/2026-12-GRC-V4-Geometric-Energy.md)
+5. [Interfaces and contact in GRC9v4](2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md)
 
 For a **typed-experience first pass**:
 

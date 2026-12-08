@@ -447,7 +447,8 @@ assign them geometric supports and specify when the supports are compatible.
 Creating a bond would additionally require a rule for changing the graph.
 The measurements here apply at named stages on fixed topology. Claims about
 physical length or energy per unit volume would also require calibration and
-a measure.
+a measure. The next investigation uses this triangle to follow two free
+ports through their first contact on a three-site path. [Interfaces and contact in GRC9v4](../2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md)
 
 This edition draws on the November 2026 investigation *Energy geometry in
 GRCV4*. Its fixed-graph results concern structural test-field energy.

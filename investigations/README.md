@@ -8,7 +8,7 @@ precise.
 The current investigations focus on two themes:
 
 ```text
-support-derived space, distance, and geometric energy
+support-derived space, distance, geometric energy, and interface contact
 typed experience and operational language
 ```
 
@@ -37,6 +37,14 @@ The bonds have the same lengths in two geometries, yet the minimum energy
 differs. Knowing the direct Hodge distance between *every pair*
 of sites is enough to recover the cost of any scalar test field on the
 component. [Geometric energy in GRC-v4](2026-12-GRC-V4-Geometric-Energy/2026-12-GRC-V4-Geometric-Energy.md)
+
+**Can two free ports meet while the sites that carry them move farther
+apart?** Take the three-site path again. Draw the triangle whose sides are
+the distances between its sites. Give each point to the nearest site,
+including ties. The boundaries shared with the middle site give the two
+outer ports their interfaces in this construction. One ordinary beat
+changes the triangle enough for those boundaries to meet, even as all
+three sides grow longer. [Interfaces and contact in GRC9v4](2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md)
 
 For basin clocks, shortcuts, and growth by refinement, see [Distance and Spacetime in Reflexive Coherence](2026-01-RC-Distance-Spacetime.md).
 For the observations that qualify a pattern as an identity, spark, or split, see [RCL: A Minimal Calculus for Typed Experience](2025-12-22-RCL-iteration3.md).
@@ -90,6 +98,15 @@ the geometry, making the same endpoint difference more costly on the next
 read. When the paper divides the energy among sites and gives each site a
 unit budget, the middle site sets the limit. [One beat on a three-site path](2026-12-GRC-V4-Geometric-Energy/2026-12-GRC-V4-Geometric-Energy.md#5-one-beat-on-a-three-site-path)
 
+### [Interfaces and contact in GRC9v4](2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md)
+
+The paper specifies which free ports can pair and uses the graph's geometry
+to decide when their interfaces touch. Its worked example changes just the
+initial resource distribution to test what drives contact. With uniform
+resource the gap shrinks toward zero and stays positive at every finite
+beat. A separate state has exact contact and zero material available from
+the carrier to fund a new bond. [How one beat brings the interfaces together](2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md#4-one-beat-that-brings-the-interfaces-into-contact) · [What a new bond would require](2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md#6-what-a-new-bond-would-require)
+
 ## Conceptual Progression
 
 The investigations can be read as support material for public readers who ask:
@@ -98,6 +115,7 @@ The investigations can be read as support material for public readers who ask:
 - What kind of distance is being measured?
 - Why are geodesic, operational, and graph distance different?
 - When a current changes the geometry, which site sets the cost of the same contrast on the next beat?
+- What can bring two free ports into contact, and what would it take to form a bond?
 - How can experience labels become operationally recognizable?
 - How can GRC traces instantiate typed RC phenomena?
 
