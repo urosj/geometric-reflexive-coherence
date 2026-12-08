@@ -8,12 +8,12 @@ Use pressure-protocol.json to see the choices made before running these checks.
 
 Paper sections (paths relative to this script):
   Distance §2, dual metric and occupied-edge lengths:
-    ../README.md#2-geometric-distance-from-the-structural-hodge
+    ../2026-12-GRC-V4-Distances.md#2-geometric-distance-from-the-structural-hodge
   Distance §3, per-edge throughput:
-    ../README.md#3-functional-distance-from-observed-current
+    ../2026-12-GRC-V4-Distances.md#3-functional-distance-from-observed-current
   Distance §§4–5, response, censoring and the one-beat comparison:
-    ../README.md#4-operational-separation-from-a-sampled-response
-    ../README.md#5-worked-example-on-one-nine-port-graph
+    ../2026-12-GRC-V4-Distances.md#4-operational-separation-from-a-sampled-response
+    ../2026-12-GRC-V4-Distances.md#5-worked-example-on-one-nine-port-graph
   GRC-v4 Appendix H, the Candidate C read, PC writer, admission domain,
   graph and reset resources:
     ../../../substrates/2026-11-GRC-V4/appendix-h-spark-certificates.md

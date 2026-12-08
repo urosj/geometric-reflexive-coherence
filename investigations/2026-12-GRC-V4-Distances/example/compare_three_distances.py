@@ -8,10 +8,10 @@ or rational bounds. Only the columns printed for inspection use floating point.
 
 Reading alongside the code (paths from this directory):
 
-* [Distance §2: direct and occupied-path Hodge distances](../README.md#2-geometric-distance-from-the-structural-hodge)
-* [Distance §3: functional distance](../README.md#3-functional-distance-from-observed-current)
-* [Distance §4: sampled response](../README.md#4-operational-separation-from-a-sampled-response)
-* [Distance §5: protocol, comparison and controls](../README.md#5-worked-example-on-one-nine-port-graph)
+* [Distance §2: direct and occupied-path Hodge distances](../2026-12-GRC-V4-Distances.md#2-geometric-distance-from-the-structural-hodge)
+* [Distance §3: functional distance](../2026-12-GRC-V4-Distances.md#3-functional-distance-from-observed-current)
+* [Distance §4: sampled response](../2026-12-GRC-V4-Distances.md#4-operational-separation-from-a-sampled-response)
+* [Distance §5: protocol, comparison and controls](../2026-12-GRC-V4-Distances.md#5-worked-example-on-one-nine-port-graph)
 * [January RC Geometry §§10.3–10.4: choice of weights and their path costs](../../2026-01-RC-Distance-v4.md#103-edge-weights-intrinsic-length-vs-operational-time)
 * [V4 Appendix H.4.1: Candidate C equations](../../../substrates/2026-11-GRC-V4/appendix-h-spark-certificates.md#h41-candidate-c-read-at-fixed-h)
 * [V4 Appendix H.5: persistent-carrier update](../../../substrates/2026-11-GRC-V4/appendix-h-spark-certificates.md#h5-the-five-complete-ordinary-maps)

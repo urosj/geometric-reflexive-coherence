@@ -28,7 +28,7 @@ takes up January's distinction between geometry, flow, and timing on a
 fifteen-site GRC-v4 graph. With every bond held fixed, one target is closer
 by geometry and the other by the current carried during a beat. To measure
 response, the paper moves a little resource and observes when a change
-registers at the target. [Geometric, functional, and operational distance in GRC-v4](2026-12-GRC-V4-Distances/README.md)
+registers at the target. [Geometric, functional, and operational distance in GRC-v4](2026-12-GRC-V4-Distances/2026-12-GRC-V4-Distances.md)
 
 For basin clocks, shortcuts, and growth by refinement, see [Distance and Spacetime in Reflexive Coherence](2026-01-RC-Distance-Spacetime.md).
 For the observations that qualify a pattern as an identity, spark, or split, see [RCL: A Minimal Calculus for Typed Experience](2025-12-22-RCL-iteration3.md).
@@ -65,14 +65,14 @@ Its main contribution is an accessible conceptual bridge: distance, proper
 time, and growth are not independent primitives, but consequences of coherence,
 support, flux, and basin hierarchy.
 
-### [Geometric, functional, and operational distance in GRC-v4](2026-12-GRC-V4-Distances/README.md)
+### [Geometric, functional, and operational distance in GRC-v4](2026-12-GRC-V4-Distances/2026-12-GRC-V4-Distances.md)
 
 December starts from a graph with its own structural geometry. Changing which
 site supplies a small transfer can reverse the direction in which a response
 is detected. The graph's own current also reshapes its geometry during a
 beat, bringing a pair of sites measurably closer at the next read.
 Whether these graph distances approach January's continuum geodesic distance
-under refinement remains open. [Worked example and code](2026-12-GRC-V4-Distances/example/README.md) · [Geometric feedback and limits](2026-12-GRC-V4-Distances/README.md#6-what-these-distances-can-tell-us)
+under refinement remains open. [Worked example and code](2026-12-GRC-V4-Distances/example/README.md) · [Geometric feedback and limits](2026-12-GRC-V4-Distances/2026-12-GRC-V4-Distances.md#6-what-these-distances-can-tell-us)
 
 ## Conceptual Progression
 

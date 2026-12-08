@@ -8,10 +8,10 @@ supply the change in H and measure its effect on the pair (r, n2).
 
 Read alongside these sections (paths relative to this file):
 
-* Geometric distance and its dual: ../README.md#2-geometric-distance-from-the-structural-hodge
-* Finite changes and cycle directions: ../README.md#what-the-path-lengths-leave-out
-* Nine-port experiment: ../README.md#5-worked-example-on-one-nine-port-graph
-* Next-beat distance bound: ../README.md#6-what-these-distances-can-tell-us
+* Geometric distance and its dual: ../2026-12-GRC-V4-Distances.md#2-geometric-distance-from-the-structural-hodge
+* Finite changes and cycle directions: ../2026-12-GRC-V4-Distances.md#what-the-path-lengths-leave-out
+* Nine-port experiment: ../2026-12-GRC-V4-Distances.md#5-worked-example-on-one-nine-port-graph
+* Next-beat distance bound: ../2026-12-GRC-V4-Distances.md#6-what-these-distances-can-tell-us
 * Substrate equations and inputs: ../../../substrates/2026-11-GRC-V4/appendix-h-spark-certificates.md
   See §§H.4.1 (Candidate C read), H.5 (carrier write), H.7 (bonds and reset
   transfer), and H.13.1 (exact resource table).

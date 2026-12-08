@@ -9,7 +9,7 @@ This file is a compressed concept map for the `investigations/` directory.
 | [RCL](2025-12-22-RCL-iteration3.md) | Can RC experience be typed operationally? | Pattern witness, interface, semantic quotient, `identity`, `spark`, `split`, recognizers | Defines a minimal calculus for typed experience and GRC trace interpretation. |
 | [RC Geometry (January)](2026-01-RC-Distance-v4.md) | How does coherence determine where a path can exist and how long it is? | Support, induced metric, geodesics, travel time, basin graphs | Derives distance from a coherence field and gives three ways to weight a graph of its basins. |
 | [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md) | How do distance, proper time, and growth emerge from RC? | Basin clocks, hierarchical distance, flux shortcuts, spacetime refinement, FRC extension | Provides the narrative bridge from RC distance to proper time and scale. |
-| [Distances in GRC-v4 (December)](2026-12-GRC-V4-Distances/README.md) | Which sites are close by geometry, by flow, or by timed response? | Structural Hodge, occupied-edge paths, accumulated current, sampled intervention response | Computes all three on one admitted graph and exhibits a reversal of the geometric and functional rankings. |
+| [Distances in GRC-v4 (December)](2026-12-GRC-V4-Distances/2026-12-GRC-V4-Distances.md) | Which sites are close by geometry, by flow, or by timed response? | Structural Hodge, occupied-edge paths, accumulated current, sampled intervention response | Computes all three on one admitted graph and exhibits a reversal of the geometric and functional rankings. |
 
 ## Distance in the field and on the graph
 
@@ -21,7 +21,7 @@ January starts with a coherence field. Its support determines where paths can ex
 | Flow coupling | Weight an edge by inverse accumulated flux across a basin interface, with a positive floor. | Weight each occupied bond by inverse normalized throughput during a specified window. If every path includes a bond that carried zero current throughout the window, the functional distance is infinite. |
 | Operational time | Find the fastest path given a speed law. | Evolve a reference state and a state with a small resource transfer. Record the first sampled threshold crossing at the target. An observation can end before any crossing. |
 
-January lets current contribute to the field's metric. December follows that feedback through one beat. The current updates the geometry, and the next read places two sites closer with the same bonds. Identifying this finite-graph distance with a continuum geodesic under refinement remains open. [January's coherence tensor](2026-01-RC-Distance-v4.md#32-definition-and-motivation-of-the-coherence-tensor) · [December's one-beat calculation](2026-12-GRC-V4-Distances/README.md#6-what-these-distances-can-tell-us)
+January lets current contribute to the field's metric. December follows that feedback through one beat. The current updates the geometry, and the next read places two sites closer with the same bonds. Identifying this finite-graph distance with a continuum geodesic under refinement remains open. [January's coherence tensor](2026-01-RC-Distance-v4.md#32-definition-and-motivation-of-the-coherence-tensor) · [December's one-beat calculation](2026-12-GRC-V4-Distances/2026-12-GRC-V4-Distances.md#6-what-these-distances-can-tell-us)
 
 ## Find Concepts Quickly
 
@@ -32,8 +32,8 @@ January lets current contribute to the field's metric. December follows that fee
 | Geodesic distance | [RC Distance v4](2026-01-RC-Distance-v4.md) |
 | Operational travel-time distance | [RC Distance v4](2026-01-RC-Distance-v4.md) |
 | Graph distance bridge | [RC Distance v4](2026-01-RC-Distance-v4.md) |
-| Hodge distance and occupied-edge length in GRC-v4 | [Geometric distance from the structural Hodge](2026-12-GRC-V4-Distances/README.md#2-geometric-distance-from-the-structural-hodge) |
-| Inverse-throughput distance and threshold response on one graph | [Nine-port worked example](2026-12-GRC-V4-Distances/README.md#5-worked-example-on-one-nine-port-graph) |
+| Hodge distance and occupied-edge length in GRC-v4 | [Geometric distance from the structural Hodge](2026-12-GRC-V4-Distances/2026-12-GRC-V4-Distances.md#2-geometric-distance-from-the-structural-hodge) |
+| Inverse-throughput distance and threshold response on one graph | [Nine-port worked example](2026-12-GRC-V4-Distances/2026-12-GRC-V4-Distances.md#5-worked-example-on-one-nine-port-graph) |
 | Basin-local clocks | [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md) |
 | Hierarchical distances | [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md) |
 | Flux-induced shortcuts | [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md) |
@@ -48,7 +48,7 @@ For a **geometry first pass**:
 
 1. [RC Distance v4](2026-01-RC-Distance-v4.md)
 2. [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md)
-3. [Distances in GRC-v4](2026-12-GRC-V4-Distances/README.md)
+3. [Distances in GRC-v4](2026-12-GRC-V4-Distances/2026-12-GRC-V4-Distances.md)
 
 For a **typed-experience first pass**:
 
