@@ -59,7 +59,8 @@ January lets current contribute to the field's metric. December follows that fee
 
 ## Minimal Reading By Goal
 
-For a **geometry first pass**:
+To follow **geometry and changing graph topology**, start with space and
+distance, then follow a pair of free ports from contact to a new bond.
 
 1. [RC Distance v4](2026-01-RC-Distance-v4.md)
 2. [Distance and Spacetime](2026-01-RC-Distance-Spacetime.md)
@@ -69,6 +70,9 @@ For a **geometry first pass**:
 6. [From contact to bond formation in GRC9v4](2026-12-GRC-V4-Bond-Formation/2026-12-GRC-V4-Bond-Formation.md)
 7. [When does a bond let go? Edge removal in GRC9v4](2026-12-GRC-V4-Edge-Removal/2026-12-GRC-V4-Edge-Removal.md)
 8. [Which way does a site split? Split handedness in GRC9v4](2026-12-GRC-V4-Split-Handedness/2026-12-GRC-V4-Split-Handedness.md)
+
+The last two papers test proposed rules for release and for choosing a
+split's wiring. [Open questions about pruning and split handedness](README.md#open-questions-about-pruning-and-split-handedness)
 
 For a **typed-experience first pass**:
 

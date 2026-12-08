@@ -131,6 +131,16 @@ Across ten specified examples, ordinary dynamics after expansion sustained
 one additional local child. The reset comparison gained zero.
 [GRC-v3](substrates/2026-02-GRC-V3.md) · [GRC-v4 paper](substrates/2026-11-GRC-V4.md) · [Nine-port completion evidence](substrates/2026-11-GRC-V4/15-17-spark-and-claims.md#156-accepted-witnesses)
 
+How can flow change which sites are neighbors? On a three-site path,
+one beat can change the distances enough for two free ports to meet.
+The wiring is still the same. In the bond-formation example, stored
+history pays for a bond between the ports, and the next current has a
+direct route. This is where changing geometry leads into **graph
+topology**. The series also asks what could make a bond let go and
+how the wiring chosen at one split can change which daughters become
+neighbors at the next.
+[From geometry to topology](investigations/README.md#from-geometry-to-topology)
+
 The later tracks follow consequences that the core leaves open. The Arc of
 Becoming asks how an embedded observer can inquire without knowing the next
 important class. Reflexive Coherence Development asks how conditions for native
@@ -173,7 +183,7 @@ establish the experiential or ecological interpretation proposed for it.
 | [`orientation/`](orientation/README.md) | Program-level introductions and research entry points |
 | [`docs/`](docs/README.md) | Cross-program orientation for participation, continuation, and the research ecology |
 | [`core/`](core/README.md) | ROM, RC, identity and abundance, FRC, continuation, and read-back foundations |
-| [`investigations/`](investigations/README.md) | Distance, support-derived space, and typed experience constructions |
+| [`investigations/`](investigations/README.md) | Support-derived space, distance and energy, changes in graph topology, and typed experience |
 | [`substrates/`](substrates/README.md) | Continuum and graph constructions, including GRC-v4 retention and Read-Back, nine-port spark completion, and Lorentzian graph dynamics |
 | [`observations/`](observations/README.md) | Experimental and conceptual corrections from the research path |
 | [`arc-of-becoming/`](arc-of-becoming/README.md) | Phenomenology and methodology for irreducible becoming |

@@ -1,16 +1,11 @@
 # Investigations
 
-The `investigations/` directory contains focused research notes that refine
-specific parts of Geometric Reflexive Coherence. These are not the main theory
-sequence; they are supporting constructions that make particular ideas more
-precise.
-
-The current investigations focus on two themes:
-
-```text
-support-derived space, distance, geometric energy, contact, bond formation and removal, split handedness
-typed experience and operational language
-```
+These papers take up questions from Reflexive Coherence that can be worked
+through in particular examples. The geometry papers start with how the field
+defines a space, then follow six graph examples into questions about changing
+connections. A separate investigation asks which observations let us recognize
+an identity, a spark, or a split.
+[From geometry to topology](#from-geometry-to-topology) · [Open questions about pruning and split handedness](#open-questions-about-pruning-and-split-handedness) · [A minimal calculus for typed experience](2025-12-22-RCL-iteration3.md)
 
 ## Suggested Reading Order
 
@@ -22,6 +17,19 @@ coherence in a narrow bridge between two regions. As the bridge disappears,
 so does the route between them. While the bridge exists, even a short route
 can take a long time to traverse if coherence moves slowly there.
 [RC Geometry: Induced Distance and Support-Derived Space](2026-01-RC-Distance-v4.md)
+
+For basin clocks, shortcuts, and growth by refinement, see [Distance and Spacetime in Reflexive Coherence](2026-01-RC-Distance-Spacetime.md).
+
+### From geometry to topology
+
+On an ordinary beat, the same bonds can give different distances as
+coherence flows. The first three graph papers use those distances to
+measure separation, calculate geometric energy, and ask whether two
+free ports can meet. Contact still leaves both ports free. The next
+three papers study events that change the graph itself. Forming a bond
+adds a direct route, pruning removes one, and splitting a site passes
+its bonds to daughters. The papers use separate worked examples to
+trace how such a change can affect later flow.
 
 **Once the graph exists, which of two sites is closer?** The December paper
 takes up January's distinction between geometry, flow, and timing on a
@@ -66,8 +74,21 @@ for those three bonds. Follow the current entering just one old port and
 ask which socket it could favor on the daughter that inherits it.
 [Which way does a site split? Split handedness in GRC9v4](2026-12-GRC-V4-Split-Handedness/2026-12-GRC-V4-Split-Handedness.md)
 
-For basin clocks, shortcuts, and growth by refinement, see [Distance and Spacetime in Reflexive Coherence](2026-01-RC-Distance-Spacetime.md).
-For the observations that qualify a pattern as an identity, spark, or split, see [RCL: A Minimal Calculus for Typed Experience](2025-12-22-RCL-iteration3.md).
+### Open questions about pruning and split handedness
+
+**Pruning.** On the four-site path, the reversal rule releases a bond when
+its current changes direction. Keeping the same bond lets it carry resource
+back on the next beat. What property of the attachment would make it yield
+at that reversal? [What the reversing bond would have carried](2026-12-GRC-V4-Edge-Removal/2026-12-GRC-V4-Edge-Removal.md#4-what-would-the-reversing-bond-have-carried)
+
+**Split handedness.** Two ways of coupling the same incoming current to
+a daughter's free sockets respect the split's mirror symmetry and select
+opposite wirings. Which new socket does the old current actually load?
+The comparison with a fixed hand traces a later change in neighbors to
+the wiring chosen at the first split. All fifteen splits under the current
+rule chose the same hand, leaving open whether related sites can come
+to use both hands as the graph grows.
+[How a current chooses a wiring](2026-12-GRC-V4-Split-Handedness/2026-12-GRC-V4-Split-Handedness.md#2-how-can-one-current-choose-three-bonds) · [The two-generation comparison](2026-12-GRC-V4-Split-Handedness/2026-12-GRC-V4-Split-Handedness.md#4-where-does-the-choice-show-up-two-decisions-later)
 
 ## Paper Summaries
 
