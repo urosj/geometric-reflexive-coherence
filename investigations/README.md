@@ -16,15 +16,22 @@ typed experience and operational language
 
 For a quick comparison of the constructions, see the [concept index](PAPER_CONCEPTS.md).
 
-For distance and self-defined space:
+**How does coherence give rise to a space in which two places can be near or
+far?** Start with the January paper. Its worked example varies the amount of
+coherence in a narrow bridge between two regions. As the bridge disappears,
+so does the route between them. While the bridge exists, even a short route
+can take a long time to traverse if coherence moves slowly there.
+[RC Geometry: Induced Distance and Support-Derived Space](2026-01-RC-Distance-v4.md)
 
-1. Construct the space on which distance is measured from the region where coherence is positive. [RC Geometry: Induced Distance and Support-Derived Space](2026-01-RC-Distance-v4.md#22-emergent-spatial-support)
-2. Follow the implications for travel time, shortcuts, and refinement. [Distance and Spacetime in Reflexive Coherence](2026-01-RC-Distance-Spacetime.md)
-3. Measure three kinds of separation on one graph and see which site each ranks closer. [Geometric, functional, and operational distance in GRC-v4](2026-12-GRC-V4-Distances/README.md)
+**Once the graph exists, which of two sites is closer?** The December paper
+takes up January's distinction between geometry, flow, and timing on a
+fifteen-site GRC-v4 graph. With every bond held fixed, one target is closer
+by geometry and the other by the current carried during a beat. To measure
+response, the paper moves a little resource and observes when a change
+registers at the target. [Geometric, functional, and operational distance in GRC-v4](2026-12-GRC-V4-Distances/README.md)
 
-For typed experience and operational language:
-
-See what graph observations would qualify as an identity, spark, or split. [RCL: A Minimal Calculus for Typed Experience](2025-12-22-RCL-iteration3.md)
+For basin clocks, shortcuts, and growth by refinement, see [Distance and Spacetime in Reflexive Coherence](2026-01-RC-Distance-Spacetime.md).
+For the observations that qualify a pattern as an identity, spark, or split, see [RCL: A Minimal Calculus for Typed Experience](2025-12-22-RCL-iteration3.md).
 
 ## Paper Summaries
 
@@ -41,15 +48,11 @@ interfaces, recognizers, supports, and graph traces.
 
 ### [RC Geometry: Induced Distance and Support-Derived Space](2026-01-RC-Distance-v4.md)
 
-This investigation gives the rigorous distance construction for RC. It defines
-space as the support of coherence, constructs a positive-definite induced
-metric from the coherence tensor, distinguishes geodesic distance from
-operational travel-time distance, and bridges continuum distance to graph
-distance.
-
-Its main contribution is the claim that RC does not place organisms into a
-fixed background space. Space, geometry, distance, refinement, and motion are
-derived from the coherence field and its induced metric.
+The field determines both where a path can exist and what it costs to follow
+it. Coherence, its gradient, and its flux determine a metric wherever coherence
+is positive. The paper then represents basins as graph vertices and shows how
+the choice of edge weights encodes geometric length, modeled travel time, or
+inverse accumulated flux. [From basin geometry to graph distance](2026-01-RC-Distance-v4.md#103-edge-weights-intrinsic-length-vs-operational-time)
 
 ### [Distance and Spacetime in Reflexive Coherence](2026-01-RC-Distance-Spacetime.md)
 
@@ -64,11 +67,12 @@ support, flux, and basin hierarchy.
 
 ### [Geometric, functional, and operational distance in GRC-v4](2026-12-GRC-V4-Distances/README.md)
 
-On a fifteen-site graph, one target is closer by structural geometry and
-another is closer by the current carried during a single beat. A third
-measurement asks how soon a small transfer of resource registers at a target.
-Changing which site supplies the transfer reverses the detected direction.
-The [worked example](2026-12-GRC-V4-Distances/example/README.md) reproduces the comparison in standard-library Python.
+December starts from a graph with its own structural geometry. Changing which
+site supplies a small transfer can reverse the direction in which a response
+is detected. The graph's own current also reshapes its geometry during a
+beat, bringing a pair of sites measurably closer at the next read.
+Whether these graph distances approach January's continuum geodesic distance
+under refinement remains open. [Worked example and code](2026-12-GRC-V4-Distances/example/README.md) · [Geometric feedback and limits](2026-12-GRC-V4-Distances/README.md#6-what-these-distances-can-tell-us)
 
 ## Conceptual Progression
 
