@@ -276,8 +276,13 @@ write history. The argument covers a first adjacency through a common
 neighbor under the persistent Candidate C rule. The four-anchor construction
 in the previous appendix gives more distant ports a contact geometry.
 A corresponding donor, funding rule and target map for those ports remain
-open. Whether a formed bond persists or is later removed is a further
-topology question. [Contact without a common neighbor](../2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md#appendix-b-contact-without-a-common-neighbor)
+open. [Contact without a common neighbor](../2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md#appendix-b-contact-without-a-common-neighbor)
+
+Return once more to our triangle, just before its first ordinary beat.
+Suppose we remove the new bond and keep the history left on the two arms.
+Slots 2 at $u$ and $v$ are free again. Would their interfaces still meet?
+The next investigation starts with that cut, then asks what could make
+an occupied bond let go. [When does a bond let go? Edge removal in GRC9v4](../2026-12-GRC-V4-Edge-Removal/2026-12-GRC-V4-Edge-Removal.md)
 
 ## Appendix A. How much can a direction supply on a larger graph?
 

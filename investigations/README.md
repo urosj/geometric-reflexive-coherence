@@ -8,7 +8,7 @@ precise.
 The current investigations focus on two themes:
 
 ```text
-support-derived space, distance, geometric energy, contact, and bond formation
+support-derived space, distance, geometric energy, contact, bond formation and removal
 typed experience and operational language
 ```
 
@@ -52,6 +52,12 @@ that brought the ports together. They identify where to draw on the
 graph's stored history. Once that history pays for a bond, the current
 has a direct route between sites it used to reach by going through their
 neighbor. [From contact to bond formation in GRC9v4](2026-12-GRC-V4-Bond-Formation/2026-12-GRC-V4-Bond-Formation.md)
+
+**Suppose we cut the bond we just formed. Would the two ports still
+touch?** Both ports are free again. If we leave the old arms with the
+history they still hold, a gap opens between the interfaces. On a
+four-site path we can ask a second question. If the current turns back,
+should the bond let go or carry resource the other way? [When does a bond let go? Edge removal in GRC9v4](2026-12-GRC-V4-Edge-Removal/2026-12-GRC-V4-Edge-Removal.md)
 
 For basin clocks, shortcuts, and growth by refinement, see [Distance and Spacetime in Reflexive Coherence](2026-01-RC-Distance-Spacetime.md).
 For the observations that qualify a pattern as an identity, spark, or split, see [RCL: A Minimal Calculus for Typed Experience](2025-12-22-RCL-iteration3.md).
@@ -121,6 +127,15 @@ worked example keeps track of which ports it occupies, what history is
 left on the old bonds, and where the resource moves on the first beat
 with the new connection. [Worked example and code](2026-12-GRC-V4-Bond-Formation/example/README.md)
 
+### [When does a bond let go? Edge removal in GRC9v4](2026-12-GRC-V4-Edge-Removal/2026-12-GRC-V4-Edge-Removal.md)
+
+This first investigation of removal opens with a hypothetical cut in the
+formation paper's Candidate C example. It then tests one proposed rule in
+Candidate A that permits release when a bond's current reverses. On a
+four-site path, redistributing the same initial resource delays the cut
+by one beat. Keeping the reversing bond lets us measure how much resource
+it still carries back. [Worked examples and code](2026-12-GRC-V4-Edge-Removal/example/README.md)
+
 ## Conceptual Progression
 
 The investigations can be read as support material for public readers who ask:
@@ -131,6 +146,7 @@ The investigations can be read as support material for public readers who ask:
 - When a current changes the geometry, which site sets the cost of the same contrast on the next beat?
 - What can bring two free ports into contact?
 - What can pay for a bond between them, and how does the new route change the next beat?
+- When a current reverses, what would make its bond let go, and what can that bond still carry?
 - How can experience labels become operationally recognizable?
 - How can GRC traces instantiate typed RC phenomena?
 
