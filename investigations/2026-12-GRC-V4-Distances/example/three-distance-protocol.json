@@ -1,0 +1,69 @@
+{
+  "schema": "grc-three-distance-protocol-v1",
+  "declared_at": "2026-11-07T06:43:58.192847+00:00",
+  "source": "Exact 15-vertex, 16-edge C_PC reset-origin target from 01-02 section 6; same coefficients and ordinary step.",
+  "graph": [
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6",
+    "n7",
+    "n8",
+    "n9",
+    "p",
+    "r",
+    "o",
+    "s1",
+    "s2",
+    "s3"
+  ],
+  "geometric": {
+    "hodge_stage": "PC pre-read H=I",
+    "edge_cost": "full Hodge endpoint distance",
+    "path_domain": "occupied undirected graph"
+  },
+  "functional": {
+    "window_beats": 1,
+    "beat_duration": "32",
+    "coupling": "sum h_k*abs(J_e,k) / Q_ref",
+    "Q_ref": "21",
+    "regularizer": "0",
+    "zero_coupling": "infinite edge cost; use positive-coupling subgraph",
+    "current": "authoritative total current consumed by continuity"
+  },
+  "operational": {
+    "epsilon": "1/1024",
+    "threshold": "1/64",
+    "step_duration": "32",
+    "horizon_beats": 1,
+    "reservoir": "p",
+    "perturbation": "C + epsilon*(e_i-e_p); same H, carrier, graph, reference and profile",
+    "sources": "every vertex except p",
+    "targets": "every vertex outside source and reservoir",
+    "observable": "abs(C_perturbed[j]-C_baseline[j])/epsilon",
+    "censoring": "no hit by horizon means greater than 32, never inferred infinity",
+    "default_report_source": "r",
+    "default_report_targets": [
+      "n1",
+      "n2",
+      "n3",
+      "o",
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "reciprocal_check": [
+      "r",
+      "n2"
+    ]
+  },
+  "control": {
+    "kind": "uniform resource C_i=21/15, same graph, H=I and zero carrier",
+    "purpose": "Separate zero actual flux from response to an admitted perturbation",
+    "protocol": "same epsilon, threshold, reservoir and one-beat horizon"
+  },
+  "selection": "Protocol and all-source scan frozen before calculation. Any reported ranking reversal is selected transparently from that complete table; no threshold fitting.",
+  "authority": "Derived analysis conventions only; no V4 law, specification, external repository or native runtime change."
+}

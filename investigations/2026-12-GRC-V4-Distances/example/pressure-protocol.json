@@ -1,0 +1,19 @@
+{
+  "schema": "grc-distance-pressure-protocol-v1",
+  "date": "2026-11-07",
+  "scope": "Adversarial extension of draft 2; the original comparison protocol stays unchanged.",
+  "graph_rule": "Every fixture must carry explicit unique endpoint ports in 1..9, stable edge IDs, the fixed three-by-three chart, a star-supported signed C_PC carrier with norm <=1/64, unit references, and a verified constant-sector gap. No unsupported expansion is executed.",
+  "dynamics": "The published 15-vertex graph, both chirality port assignments, Appendix H C_PC with h=32 and initial Z=0. Uniform static subjects on small port graphs test algebra; they do not assert historical spark completion or runtime support.",
+  "amplitudes": ["1/65536", "1/4096", "1/1024", "1/256", "1/64"],
+  "amplitude_signs": [1, -1],
+  "reservoir_sweep_epsilon": "1/1024",
+  "reservoirs": "All vertices other than the source; retain all inadmissible interventions as rejected, rather than as nondetections.",
+  "thresholds": ["1/65536", "1/4096", "1/1024", "1/256", "1/64", "1/32", "1/8"],
+  "baseline_reservoir": "p",
+  "backgrounds": ["published reset-origin C_PC target", "uniform C=21/15"],
+  "boundary_controls": ["uniform C=0", "uniform C=4"],
+  "linear_response": "Derive the exact cubic first-beat response polynomial and its epsilon-to-zero limit; compare with independent edge solves.",
+  "functional_robustness": "For every admitted perturbed state, recompute the one-beat functional distances from r to n1 and n3 using that state's own current, Q_ref=21 and zero floor. Retain every ordering result.",
+  "selection": "Record every source, reservoir, amplitude and eligible target; no parameter retuning. This is a retrospective scientific audit, not independent experimental replication.",
+  "exclusions": "No claim about an unobserved second beat, other complete profiles, passive tracers, native runtime conformance, continuum calibration or topology events."
+}

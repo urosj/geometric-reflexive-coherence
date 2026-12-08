@@ -120,6 +120,11 @@ V4’s models calculates that current, moves coherence between the nodes, and
 then updates the edge’s conductance for the following step. This is how the
 read-back loop from section 5 works on a graph. [GRC-v4](substrates/2026-11-GRC-V4.md)
 
+Suppose two sites are connected through a third. What would let them
+carry current directly between them on a later beat?
+The graph investigations follow the free ports into contact, then work
+out what it takes to form a bond. [From geometry to topology](investigations/README.md#from-geometry-to-topology)
+
 ## 8. Read The Arc Of Becoming As Method
 
 The Arc of Becoming papers explain how to study systems whose next important
