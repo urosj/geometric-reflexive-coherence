@@ -366,7 +366,9 @@ use a shared slot or shared material, and when the system commits to one.
 The successor must give the new bond two actual ports, assign its
 reference and history under the chosen profile, and admit the next
 ordinary read. That is the point at which the new wiring can change where
-current flows.
+current flows. The next paper works through a contact that can fund a bond.
+Starting from the same state, it follows the next beat once with the new
+bond and once with the ports still free. [From contact to bond formation in GRC9v4](../2026-12-GRC-V4-Bond-Formation/2026-12-GRC-V4-Bond-Formation.md)
 
 There is one geometric result we can already carry across such an event.
 Suppose an independently admitted change increases $L$ by $tbb^\top$,

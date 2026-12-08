@@ -8,7 +8,7 @@ precise.
 The current investigations focus on two themes:
 
 ```text
-support-derived space, distance, geometric energy, and interface contact
+support-derived space, distance, geometric energy, contact, and bond formation
 typed experience and operational language
 ```
 
@@ -45,6 +45,13 @@ including ties. The boundaries shared with the middle site give the two
 outer ports their interfaces in this construction. One ordinary beat
 changes the triangle enough for those boundaries to meet, even as all
 three sides grow longer. [Interfaces and contact in GRC9v4](2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md)
+
+**Two free ports touch. What would let current flow directly between them
+on the next beat?** The formation paper follows the two existing bonds
+that brought the ports together. They identify where to draw on the
+graph's stored history. Once that history pays for a bond, the current
+has a direct route between sites it used to reach by going through their
+neighbor. [From contact to bond formation in GRC9v4](2026-12-GRC-V4-Bond-Formation/2026-12-GRC-V4-Bond-Formation.md)
 
 For basin clocks, shortcuts, and growth by refinement, see [Distance and Spacetime in Reflexive Coherence](2026-01-RC-Distance-Spacetime.md).
 For the observations that qualify a pattern as an identity, spark, or split, see [RCL: A Minimal Calculus for Typed Experience](2025-12-22-RCL-iteration3.md).
@@ -107,6 +114,13 @@ resource the gap shrinks toward zero and stays positive at every finite
 beat. A separate state has exact contact and zero material available from
 the carrier to fund a new bond. [How one beat brings the interfaces together](2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md#4-one-beat-that-brings-the-interfaces-into-contact) · [What a new bond would require](2026-12-GRC-V4-Interface-Contact/2026-12-GRC-V4-Interface-Contact.md#6-what-a-new-bond-would-require)
 
+### [From contact to bond formation in GRC9v4](2026-12-GRC-V4-Bond-Formation/2026-12-GRC-V4-Bond-Formation.md)
+
+The paper gives one rule for forming a bond from stored history. The
+worked example keeps track of which ports it occupies, what history is
+left on the old bonds, and where the resource moves on the first beat
+with the new connection. [Worked example and code](2026-12-GRC-V4-Bond-Formation/example/README.md)
+
 ## Conceptual Progression
 
 The investigations can be read as support material for public readers who ask:
@@ -115,7 +129,8 @@ The investigations can be read as support material for public readers who ask:
 - What kind of distance is being measured?
 - Why are geodesic, operational, and graph distance different?
 - When a current changes the geometry, which site sets the cost of the same contrast on the next beat?
-- What can bring two free ports into contact, and what would it take to form a bond?
+- What can bring two free ports into contact?
+- What can pay for a bond between them, and how does the new route change the next beat?
 - How can experience labels become operationally recognizable?
 - How can GRC traces instantiate typed RC phenomena?
 
